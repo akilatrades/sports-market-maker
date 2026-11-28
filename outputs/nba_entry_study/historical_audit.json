@@ -3,7 +3,7 @@
     "invalid_settlement",
     "invalid_settlement"
   ],
-  "generated_at": "2026-11-28T03:27:18.308518+00:00",
+  "generated_at": "2026-11-28T20:27:54.638372+00:00",
   "limitations": [
     "Existing no_seller uses a model veto; it is not a model-free control.",
     "Different sizing and candidate baskets confound existing variant comparisons.",
@@ -12,84 +12,84 @@
   ],
   "rules": {
     "model_side": {
-      "actual_win_rate": 0.36477331943720687,
-      "contracts": 3838.0,
-      "forecast_win_probability": 0.5712982282438771,
-      "games": 114,
-      "net_pnl": -73.73,
-      "settled_orders": 369,
-      "without_best_game": -118.29,
-      "without_best_three_games": -174.05
+      "actual_win_rate": 0.3664259927797834,
+      "contracts": 3878.0,
+      "forecast_win_probability": 0.5717939143888602,
+      "games": 117,
+      "net_pnl": -69.18,
+      "settled_orders": 374,
+      "without_best_game": -113.74,
+      "without_best_three_games": -169.5
     },
     "no_seller": {
-      "actual_win_rate": 0.3562708102108768,
-      "contracts": 5406.0,
-      "forecast_win_probability": 0.5690782833888272,
-      "games": 116,
-      "net_pnl": -144.23,
-      "settled_orders": 590,
-      "without_best_game": -182.84,
-      "without_best_three_games": -246.3
+      "actual_win_rate": 0.3556331556699136,
+      "contracts": 5441.0,
+      "forecast_win_probability": 0.5699016357287263,
+      "games": 118,
+      "net_pnl": -152.04,
+      "settled_orders": 595,
+      "without_best_game": -190.65,
+      "without_best_three_games": -254.11
     },
     "no_seller_book_primary": {
-      "actual_win_rate": 0.39,
-      "contracts": 800.0,
-      "forecast_win_probability": 0.56841575,
-      "games": 20,
-      "net_pnl": -28.67,
-      "settled_orders": 81,
-      "without_best_game": -64.98,
-      "without_best_three_games": -84.03
+      "actual_win_rate": 0.3825265643447462,
+      "contracts": 847.0,
+      "forecast_win_probability": 0.5755324675324676,
+      "games": 22,
+      "net_pnl": -39.23,
+      "settled_orders": 86,
+      "without_best_game": -75.54,
+      "without_best_three_games": -94.59
     },
     "no_seller_bookline": {
-      "actual_win_rate": 0.2613853807883659,
-      "contracts": 5226.0,
-      "forecast_win_probability": 0.4561666475315729,
-      "games": 121,
-      "net_pnl": -241.7,
-      "settled_orders": 566,
-      "without_best_game": -274.12,
-      "without_best_three_games": -321.82
+      "actual_win_rate": 0.2605298265675624,
+      "contracts": 5247.0,
+      "forecast_win_probability": 0.45610771869639793,
+      "games": 123,
+      "net_pnl": -246.88,
+      "settled_orders": 570,
+      "without_best_game": -279.3,
+      "without_best_three_games": -327.0
     },
     "no_seller_edge_sized": {
-      "actual_win_rate": 0.376718140166299,
-      "contracts": 5893.0,
-      "forecast_win_probability": 0.5891963516035975,
-      "games": 100,
-      "net_pnl": -49.09,
-      "settled_orders": 395,
-      "without_best_game": -103.53,
-      "without_best_three_games": -210.78
+      "actual_win_rate": 0.37582529202640935,
+      "contracts": 5907.0,
+      "forecast_win_probability": 0.58968781107161,
+      "games": 102,
+      "net_pnl": -56.15,
+      "settled_orders": 397,
+      "without_best_game": -110.59,
+      "without_best_three_games": -217.84
     },
     "no_seller_late": {
-      "actual_win_rate": 0.30948988315759474,
-      "contracts": 3509.0,
-      "forecast_win_probability": 0.5558925334853234,
-      "games": 82,
-      "net_pnl": -257.04,
-      "settled_orders": 424,
-      "without_best_game": -286.53,
-      "without_best_three_games": -338.81
+      "actual_win_rate": 0.3102761172786792,
+      "contracts": 3513.0,
+      "forecast_win_probability": 0.5559491317961855,
+      "games": 83,
+      "net_pnl": -254.78,
+      "settled_orders": 425,
+      "without_best_game": -284.27,
+      "without_best_three_games": -336.55
     },
     "no_seller_stat_veto": {
-      "actual_win_rate": 0.3565361890694239,
-      "contracts": 5416.0,
-      "forecast_win_probability": 0.568797082717873,
-      "games": 117,
-      "net_pnl": -141.77,
-      "settled_orders": 588,
-      "without_best_game": -180.38,
-      "without_best_three_games": -243.84
+      "actual_win_rate": 0.35589800036690517,
+      "contracts": 5451.0,
+      "forecast_win_probability": 0.5696207301412585,
+      "games": 119,
+      "net_pnl": -149.58,
+      "settled_orders": 593,
+      "without_best_game": -188.19,
+      "without_best_three_games": -251.65
     },
     "no_seller_veto2": {
-      "actual_win_rate": 0.3565346168085894,
-      "contracts": 5402.0,
-      "forecast_win_probability": 0.569566364309515,
-      "games": 116,
-      "net_pnl": -144.21,
-      "settled_orders": 585,
-      "without_best_game": -182.82,
-      "without_best_three_games": -246.28
+      "actual_win_rate": 0.35589479492367115,
+      "contracts": 5437.0,
+      "forecast_win_probability": 0.5703871804303844,
+      "games": 118,
+      "net_pnl": -152.02,
+      "settled_orders": 590,
+      "without_best_game": -190.63,
+      "without_best_three_games": -254.09
     }
   }
 }
