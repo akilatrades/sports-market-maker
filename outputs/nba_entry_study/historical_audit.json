@@ -3,7 +3,7 @@
     "invalid_settlement",
     "invalid_settlement"
   ],
-  "generated_at": "2026-11-28T22:12:44.971509+00:00",
+  "generated_at": "2026-11-28T23:53:20.926871+00:00",
   "limitations": [
     "Existing no_seller uses a model veto; it is not a model-free control.",
     "Different sizing and candidate baskets confound existing variant comparisons.",
@@ -62,14 +62,14 @@
       "without_best_three_games": -217.84
     },
     "no_seller_late": {
-      "actual_win_rate": 0.3102761172786792,
-      "contracts": 3513.0,
-      "forecast_win_probability": 0.5559491317961855,
-      "games": 83,
-      "net_pnl": -254.78,
-      "settled_orders": 425,
-      "without_best_game": -284.27,
-      "without_best_three_games": -336.55
+      "actual_win_rate": 0.3094832481544577,
+      "contracts": 3522.0,
+      "forecast_win_probability": 0.5555846110164679,
+      "games": 84,
+      "net_pnl": -257.25,
+      "settled_orders": 426,
+      "without_best_game": -286.74,
+      "without_best_three_games": -339.02
     },
     "no_seller_stat_veto": {
       "actual_win_rate": 0.35589800036690517,
