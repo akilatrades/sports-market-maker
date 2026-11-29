@@ -15,7 +15,7 @@ import os
 import sys
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -375,20 +375,25 @@ def normalize_market(market: dict, observed_at: str) -> dict:
 
 
 def fetch_market_data(ticker: str, trade_limit: int, want_trades: bool) -> tuple:
-    """(orderbook payload or exception, trades payload or exception)."""
+    """Payloads and individual call envelopes, including limiter/retry time."""
+    book_started = now_iso()
     try:
         book = get_json(f"/markets/{ticker}/orderbook", {"depth": 10})
     except Exception as exc:  # noqa: BLE001 - reported by the caller
         book = exc
+    book_received = now_iso()
     trades: Any = {"trades": []}
+    trades_started = trades_received = None
     if want_trades:
+        trades_started = now_iso()
         try:
             trades = get_json(
                 "/markets/trades", {"ticker": ticker, "limit": trade_limit}
             )
         except Exception as exc:  # noqa: BLE001
             trades = exc
-    return book, trades
+        trades_received = now_iso()
+    return book, trades, book_started, book_received, trades_started, trades_received
 
 
 def dated(output: str, when: datetime) -> str:
@@ -414,7 +419,6 @@ def collect_once(
     collected = 0
     markets_count = books_count = trades_count = errors = 0
     now = datetime.now(timezone.utc)
-    path = dated(output, now)
     chosen = list(chosen_markets) if chosen_markets is not None else []
     for series in series_tickers if chosen_markets is None else []:
         try:
@@ -433,75 +437,95 @@ def collect_once(
             errors += 1
     chosen = [m for m in chosen if m.get("ticker")]
     with ThreadPoolExecutor(max(1, workers)) as pool:
-        fetched = list(
-            pool.map(
-                lambda m: fetch_market_data(m["ticker"], trade_limit, want_trades),
-                chosen,
-            )
-        )
-    for market, (book_payload, trades_payload) in zip(chosen, fetched):
-        ticker = market["ticker"]
-        observed = now_iso()
-        if write_market_snapshots:  # a stale listing is not re-written each minute
-            try:
-                collected += append_records(path, [normalize_market(market, observed)])
-                markets_count += 1
-            except Exception as exc:
-                print(f"[warn] market record {ticker}: {exc}")
+        pending = {
+            pool.submit(fetch_market_data, m["ticker"], trade_limit, want_trades): m
+            for m in chosen
+        }
+        for future in as_completed(pending):
+            market = pending.pop(future)
+            (
+                book_payload,
+                trades_payload,
+                book_started,
+                book_received,
+                trades_started,
+                trades_received,
+            ) = future.result()
+            ticker = market["ticker"]
+            observed = book_received
+            path = dated(output, datetime.fromisoformat(book_received))
+            if write_market_snapshots:  # a stale listing is not re-written each minute
+                try:
+                    collected += append_records(
+                        path, [normalize_market(market, observed)]
+                    )
+                    markets_count += 1
+                except Exception as exc:
+                    print(f"[warn] market record {ticker}: {exc}")
+                    errors += 1
+            if isinstance(book_payload, Exception):
+                print(f"[warn] orderbook {ticker}: {book_payload}")
                 errors += 1
-        if isinstance(book_payload, Exception):
-            print(f"[warn] orderbook {ticker}: {book_payload}")
-            errors += 1
-        else:
-            book = book_payload.get("orderbook", book_payload.get("orderbook_fp", {}))
-            levels = best_bid_levels(book)
-            book_record = {
-                "event_id": market.get("event_ticker", ticker),
-                "market_id": ticker,
-                "event_type": "book_snapshot",
-                "source_timestamp": observed,
-                "source": "kalshi_public_rest",
-                "snapshot_time_semantics": "collector_observation_time; exchange snapshot timestamp not provided",
-                "yes_bid_levels": levels["yes"],
-                "no_bid_levels": levels["no"],
-            }
-            try:
-                collected += append_records(path, [book_record])
-                books_count += 1
-            except Exception as exc:
-                print(f"[warn] book record {ticker}: {exc}")
+            else:
+                book = book_payload.get(
+                    "orderbook", book_payload.get("orderbook_fp", {})
+                )
+                levels = best_bid_levels(book)
+                book_record = {
+                    "event_id": market.get("event_ticker", ticker),
+                    "market_id": ticker,
+                    "event_type": "book_snapshot",
+                    "source_timestamp": observed,
+                    "source": "kalshi_public_rest",
+                    "snapshot_time_semantics": "individual REST receipt; exchange timestamp not provided",
+                    "request_started_at": book_started,
+                    "received_at": book_received,
+                    "yes_bid_levels": levels["yes"],
+                    "no_bid_levels": levels["no"],
+                }
+                try:
+                    collected += append_records(path, [book_record])
+                    books_count += 1
+                except Exception as exc:
+                    print(f"[warn] book record {ticker}: {exc}")
+                    errors += 1
+            if isinstance(trades_payload, Exception):
+                print(f"[warn] trades {ticker}: {trades_payload}")
                 errors += 1
-        if isinstance(trades_payload, Exception):
-            print(f"[warn] trades {ticker}: {trades_payload}")
-            errors += 1
-            continue
-        for trade in trades_payload.get("trades", []):
-            tid = str(trade.get("trade_id", trade.get("id", "")))
-            if tid and tid in seen_trade_ids:
                 continue
-            if tid:
-                seen_trade_ids.add(tid)
-            rec = {
-                "event_id": market.get("event_ticker", ticker),
-                "market_id": ticker,
-                "event_type": "public_trade",  # public tape, not personal fill
-                "source_timestamp": trade.get("created_time") or observed,
-                "observed_at": observed,
-                "source": "kalshi_public_trade_tape",
-                "trade_id": tid or None,
-                "public_trade": True,
-                "yes_price_dollars": trade.get(
-                    "yes_price_dollars", trade.get("yes_price")
-                ),
-                "count_fp": trade.get("count_fp", trade.get("count")),
-                "taker_outcome_side": trade.get("taker_outcome_side"),
-            }
-            try:
-                collected += append_records(path, [rec])
-                trades_count += 1
-            except Exception as exc:
-                print(f"[warn] trade record {ticker}: {exc}")
-                errors += 1
+            if trades_received is None:
+                continue
+            trade_path = dated(output, datetime.fromisoformat(trades_received))
+            for trade in trades_payload.get("trades", []):
+                tid = str(trade.get("trade_id", trade.get("id", "")))
+                if tid and tid in seen_trade_ids:
+                    continue
+                if tid:
+                    seen_trade_ids.add(tid)
+                rec = {
+                    "event_id": market.get("event_ticker", ticker),
+                    "market_id": ticker,
+                    "event_type": "public_trade",  # public tape, not personal fill
+                    "source_timestamp": trade.get("created_time") or trades_received,
+                    "observed_at": trades_received,
+                    "request_started_at": trades_started,
+                    "received_at": trades_received,
+                    "exchange_trade_time_provided": bool(trade.get("created_time")),
+                    "source": "kalshi_public_trade_tape",
+                    "trade_id": tid or None,
+                    "public_trade": True,
+                    "yes_price_dollars": trade.get(
+                        "yes_price_dollars", trade.get("yes_price")
+                    ),
+                    "count_fp": trade.get("count_fp", trade.get("count")),
+                    "taker_outcome_side": trade.get("taker_outcome_side"),
+                }
+                try:
+                    collected += append_records(trade_path, [rec])
+                    trades_count += 1
+                except Exception as exc:
+                    print(f"[warn] trade record {ticker}: {exc}")
+                    errors += 1
     return {
         "records": collected,
         "markets": markets_count,
