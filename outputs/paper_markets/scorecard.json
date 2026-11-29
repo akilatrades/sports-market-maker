@@ -2,13 +2,13 @@
   "KXITFMATCH": {
     "orders": 3076,
     "vetoed": 0,
-    "open": 14,
-    "fill_rate": 0.7423252775963423,
-    "fills_settled": 2273,
-    "bankroll": 185.98,
-    "cents_per_contract": -1.05,
+    "open": 4,
+    "fill_rate": 0.7431640625,
+    "fills_settled": 2283,
+    "bankroll": 187.41,
+    "cents_per_contract": -1.04,
     "t": -2.72,
-    "profit_dollars": -314.02
+    "profit_dollars": -312.59
   },
   "KXNASCARRACE": {
     "orders": 295,
@@ -22,9 +22,9 @@
     "profit_dollars": -0.23
   },
   "KXLIGAMXSPREAD": {
-    "orders": 331,
+    "orders": 339,
     "vetoed": 0,
-    "open": 0,
+    "open": 8,
     "fill_rate": 0.5619335347432024,
     "fills_settled": 186,
     "bankroll": 462.72,
@@ -52,9 +52,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS": {
-    "orders": 1651,
+    "orders": 1727,
     "vetoed": 0,
-    "open": 0,
+    "open": 76,
     "fill_rate": 0.5760145366444579,
     "fills_settled": 951,
     "bankroll": 149.5,
@@ -120,9 +120,9 @@
     "profit_dollars": -123.2
   },
   "KXNBA3D": {
-    "orders": 548,
+    "orders": 551,
     "vetoed": 0,
-    "open": 4,
+    "open": 7,
     "fill_rate": 0.5091911764705882,
     "fills_settled": 277,
     "bankroll": 553.57,
@@ -150,9 +150,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS+model": {
-    "orders": 1330,
-    "vetoed": 4236,
-    "open": 0,
+    "orders": 1388,
+    "vetoed": 4263,
+    "open": 58,
     "fill_rate": 0.5045112781954887,
     "fills_settled": 671,
     "bankroll": 276.43,
@@ -165,13 +165,13 @@
   "KXITFMATCH+no30": {
     "orders": 2543,
     "vetoed": 0,
-    "open": 18,
-    "fill_rate": 0.7548514851485149,
-    "fills_settled": 1906,
-    "bankroll": 258.95,
-    "cents_per_contract": -1.34,
+    "open": 8,
+    "fill_rate": 0.755818540433925,
+    "fills_settled": 1916,
+    "bankroll": 261.76,
+    "cents_per_contract": -1.33,
     "t": -2.03,
-    "profit_dollars": -241.05
+    "profit_dollars": -238.24
   },
-  "updated_utc": "2026-11-29T06:55+00:00"
+  "updated_utc": "2026-11-29T23:55+00:00"
 }
