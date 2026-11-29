@@ -395,3 +395,52 @@ def test_shared_slots_and_cooldown(tmp_path, monkeypatch):
     C._shared_slot()
     assert clock[0] == 105.5
     assert float(state.read_text()) == 106.0
+
+
+def test_individual_book_and_trade_receipt_times_across_midnight(tmp_path, monkeypatch):
+    import json
+
+    import research.live_kalshi_collector as C
+
+    stamps = iter(
+        [
+            "2026-11-28T23:59:58+00:00",
+            "2026-11-28T23:59:59+00:00",
+            "2026-11-29T00:00:00+00:00",
+            "2026-11-29T00:00:02+00:00",
+        ]
+    )
+    monkeypatch.setattr(C, "now_iso", lambda: next(stamps))
+
+    def fake(path, params):
+        if path.endswith("/orderbook"):
+            return {"orderbook_fp": {"yes_dollars": [["0.40", "1"]]}}
+        return {
+            "trades": [
+                {"trade_id": "t", "created_time": "2026-11-28T23:59:57+00:00"}
+            ]
+        }
+
+    monkeypatch.setattr(C, "get_json", fake)
+    stats = C.collect_once(
+        [],
+        str(tmp_path / "ev_{date}.jsonl"),
+        1,
+        100,
+        set(),
+        chosen_markets=[{"ticker": "M", "event_ticker": "E"}],
+    )
+    assert stats["books"] == stats["public_trades"] == 1
+    day1 = [
+        json.loads(line)
+        for line in (tmp_path / "ev_2026-11-28.jsonl").read_text().splitlines()
+    ]
+    book = day1[1]
+    assert book["source_timestamp"] == book["received_at"]
+    assert book["request_started_at"] == "2026-11-28T23:59:58+00:00"
+    assert book["received_at"] == "2026-11-28T23:59:59+00:00"
+    trade = json.loads((tmp_path / "ev_2026-11-29.jsonl").read_text())
+    assert trade["observed_at"] == trade["received_at"]
+    assert trade["received_at"] == "2026-11-29T00:00:02+00:00"
+    assert trade["source_timestamp"] == "2026-11-28T23:59:57+00:00"
+    assert trade["exchange_trade_time_provided"] is True
