@@ -416,9 +416,7 @@ def test_individual_book_and_trade_receipt_times_across_midnight(tmp_path, monke
         if path.endswith("/orderbook"):
             return {"orderbook_fp": {"yes_dollars": [["0.40", "1"]]}}
         return {
-            "trades": [
-                {"trade_id": "t", "created_time": "2026-11-28T23:59:57+00:00"}
-            ]
+            "trades": [{"trade_id": "t", "created_time": "2026-11-28T23:59:57+00:00"}]
         }
 
     monkeypatch.setattr(C, "get_json", fake)

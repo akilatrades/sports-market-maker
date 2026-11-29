@@ -456,7 +456,9 @@ def collect_once(
             path = dated(output, datetime.fromisoformat(book_received))
             if write_market_snapshots:  # a stale listing is not re-written each minute
                 try:
-                    collected += append_records(path, [normalize_market(market, observed)])
+                    collected += append_records(
+                        path, [normalize_market(market, observed)]
+                    )
                     markets_count += 1
                 except Exception as exc:
                     print(f"[warn] market record {ticker}: {exc}")
@@ -465,7 +467,9 @@ def collect_once(
                 print(f"[warn] orderbook {ticker}: {book_payload}")
                 errors += 1
             else:
-                book = book_payload.get("orderbook", book_payload.get("orderbook_fp", {}))
+                book = book_payload.get(
+                    "orderbook", book_payload.get("orderbook_fp", {})
+                )
                 levels = best_bid_levels(book)
                 book_record = {
                     "event_id": market.get("event_ticker", ticker),
