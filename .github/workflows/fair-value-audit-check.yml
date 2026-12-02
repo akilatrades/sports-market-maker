@@ -1,0 +1,47 @@
+name: Fair-value audit check
+
+on:
+  workflow_dispatch:
+    inputs:
+      family:
+        description: Market family to check
+        type: choice
+        required: true
+        default: ncaa-winners
+        options:
+          - ncaa-winners
+          - nba-props
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fair-value-audit-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    # The NCAA check spends Odds API credits.
+    if: >-
+      github.repository == 'akilatrades/sports-market-maker' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor == 'akilatrades' &&
+      github.triggering_actor == 'akilatrades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Check NCAA sportsbook and Kalshi capture
+        if: inputs.family == 'ncaa-winners'
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python -m research.fair_value_recorder record --family ncaa-winners --out "$RUNNER_TEMP/fair-value-audit"
+      - name: Check NBA pregame capture
+        if: inputs.family == 'nba-props'
+        run: python -m research.fair_value_recorder record --family nba-props --out "$RUNNER_TEMP/fair-value-audit"

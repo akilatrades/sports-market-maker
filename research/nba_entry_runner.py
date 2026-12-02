@@ -13,7 +13,7 @@ from research.spread_forward_core import EvidenceError, instant
 
 ROOT = Path("outputs/nba_entry_study")
 ROUTE = re.compile(
-    r"^/(?:markets/trades|historical/(?:trades|cutoff)|(?:historical/)?markets/[A-Za-z0-9_.-]+(?:/orderbook)?|series/[A-Za-z0-9_.-]+)$"
+    r"^/(?:markets|markets/trades|milestones|events/[A-Za-z0-9_.-]+|historical/(?:trades|cutoff)|(?:historical/)?markets/[A-Za-z0-9_.-]+(?:/orderbook)?|series/[A-Za-z0-9_.-]+)$"
 )
 
 

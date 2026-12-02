@@ -6537,3 +6537,105 @@ own news cancels did not do worse than other fills; they did better
   under it (first two fills in a game +2.6c with controls, t 2.4) **failed
   its live out-of-sample check**: on live fills the first two per game did
   worse, not better (-2.5 cents, t -1.0, 149 games). Not used.
+
+## 2026-12-02: Does the spread floor reject profitable entries? (prospective shadow plan)
+
+Use a fresh 30-day cohort of men's college basketball full-game winner
+markets (`KXNCAAMBGAME`, Odds API `basketball_ncaab`). Observe one
+deterministic team contract per event, 3 to 24 hours before its verified
+Kalshi basketball milestone. Record the first eligible two-sided book,
+including opportunities with no usable sportsbook quote. The old production
+league restriction is held outside this comparison. The baseline represents
+the old quoting logic applied to this new common universe.
+
+Three policies use the same two-contract size, prices one cent inside the
+displayed book, and a 65-minute window. Require a whole-cent book with at
+least a 3-cent spread so both quote prices can rest simultaneously.
+
+- Baseline. NO at 10 cents or wider and YES at 20 cents or wider.
+- Fair price with the old floors. Keep those side floors and require a
+  margin of at least 2 cents per contract after a conservative maker fee
+  bound. Fair value is de-vigged consensus from at least two distinct books
+  updated within 20 minutes, matched to both teams and to a start time
+  within 30 minutes of the Kalshi milestone.
+- Fair price with relaxed floors. Same fair-price rule on either side at
+  spreads of 3 cents or wider.
+
+Primary fill scenario requires 8 contracts of correctly directed,
+non-block tape strictly through the quote before two contracts are credited.
+A 2-contract strict trade-through scenario is a sensitivity. Neither
+scenario observes queue priority. Score each side to settlement, including
+scalar payouts, and account for both sides' costs if both fill. Use public
+tape with pagination and exchange market settlements. Allow a 7-day
+settlement and tape drain. No live orders or changes to NBA v9.
+
+Primary metric is net P&L per common opportunity, including skips and
+nonfills. Use paired game bootstrap intervals. Missing execution evidence
+is tracked as unknown and excluded from all paired arms. After the drain,
+require 100 scored events, 95% paired scoring coverage and 90% usable price
+coverage. The fair-price filter is supported if it beats the baseline with
+a positive 95% lower bound and positive net P&L. Relaxation is supported
+if it beats the same filter with the old floors on those same criteria.
+This is a shadow decision, with three policies and two execution scenarios.
+
+Run one read-only cycle with `python -m research.spread_selectivity_shadow
+cycle --out /path/outside/checkout` in an environment with `ODDS_API_KEY`
+configured. The first successful cycle starts the cohort. Run subsequent
+cycles on the existing research runner's cadence through the drain. Read the
+comparison with `python -m research.spread_selectivity_shadow report --out
+/path/outside/checkout`. The recorder stores derived probabilities and
+quote evidence locally. It does not store the raw sportsbook feed.
+
+## 2026-12-02: Fair-value and line-movement audit (prospective diagnostic)
+
+Use a new read-only cohort. Keep the spread selectivity and NBA v9 cohorts
+separate. Sample on a five-minute UTC cadence, keep recording after skips,
+and retain source timestamps, depth and signed public trades. NCAA uses one
+deterministic full-game winner per game, 3–24 hours before tip. NBA uses up
+to one deterministic player-threshold contract per stat per game, 1–6 hours
+before scheduled tip from the projection feed. Match both NBA teams after
+normalizing aliases and require the sportsbook start within 15 minutes,
+which covers the scheduled-versus-listed start offset in the saved feeds.
+Require a unique sportsbook event. Keep NBA exact-line and translated
+probabilities separate. Record benchmark coverage, per-book de-vigged probability and
+dispersion where available, and report absent per-book evidence. Facts
+observed after quote time never enter its benchmark.
+
+Look for isolated moves of at least 1 cent in either the sportsbook
+benchmark or Kalshi midpoint, with the other price moving by less than
+1 cent between successive observations no more than 10 minutes apart.
+Compare the other price's signed response at 5 and 15 minutes using the
+first observation within 5 minutes after each target. Keep changes in
+only one quote side visible as a distinct liquidity diagnostic. Missing
+targets and benchmark-source switches do not supply a response.
+
+Compare sportsbook and Kalshi midpoint Brier scores on the same first
+comparable snapshot per contract/source, against final public settlement.
+Brier scores use binary outcomes. Fractional payouts are valid for dollar
+accounting. Separately score passive research quotes against the full
+65-minute public tape, using a two-contract size, 2 cents after estimated
+maker fees as the selection rule, and both an 8-contract strict
+trade-through scenario and a 2-contract sensitivity. Joining also
+requires the displayed size at that bid in the conservative scenario.
+Score at most one quote per side and contract per arm. Baseline uses the
+first mechanically quotable snapshot. The filtered arm waits for the first
+snapshot passing the benchmark hurdle. Track nonfills, missing evidence
+and skips on the same denominator. Cluster comparisons by game. Report
+the evidence at 30 days plus up to seven days of settlement follow-up.
+The audit is exploratory and cannot authorize live trading changes.
+
+`python -m research.fair_value_recorder record --family ncaa-winners
+--out /private/audit/ncaa` uses `ODDS_API_KEY`. Use `--family nba-props
+--out /private/audit/nba` for NBA, with the existing projections and
+timestamped sportsbook consensus CSVs refreshed by their research feeds.
+`--nba-per-book` optionally takes a private CSV from the per-book logger.
+Cycle `record` every five minutes, then run `settle` on each state directory
+as outcomes become available. `report` reads local evidence only. State and
+reports stay outside the checkout. Record and settle call only public
+Kalshi endpoints. No funded settings or venue order endpoints are involved.
+
+The owner can run **Fair-value audit check** from GitHub Actions to verify one
+capture cycle. The NCAA check uses the existing `ODDS_API_KEY` repository
+secret. The NBA check reads the checked-in projection and consensus inputs.
+The workflow prints aggregate capture counts and keeps its temporary state
+on the runner. The check does not count toward the prospective cohort.
