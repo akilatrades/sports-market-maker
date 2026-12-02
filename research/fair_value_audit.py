@@ -21,6 +21,24 @@ def source(row):
     return benchmark["source"] if benchmark else "unpriced"
 
 
+def margin_bucket(row):
+    """Classify the best side's after-fee edge without changing quote eligibility."""
+    sides = ("no",) if row["family"] == "nba-props" else SIDES
+    quotes = row["quotes"]
+    edges = [quotes.get(side, {}).get("edge_cents_after_fee") for side in sides]
+    observed = [edge for edge in edges if edge is not None]
+    if not observed:
+        return None
+    best = max(observed)
+    if best < 0:
+        return "below_zero"
+    if best < 1:
+        return "zero_to_under_one_cent"
+    if best < 2:
+        return "one_to_under_two_cents"
+    return "two_cents_or_more"
+
+
 def moves(rows, tape=None):
     """One result per isolated move and horizon, with explicit missing coverage."""
     times = [instant(r["at"]) for r in rows]
@@ -122,6 +140,7 @@ def summarize(snapshots, evidence):
         paths[row["ticker"]].append(row)
     observations = Counter()
     benchmark_evidence = Counter()
+    margin_buckets = Counter()
     calibration = defaultdict(list)
     direction = defaultdict(list)
     p_and_l = defaultdict(dict)
@@ -132,6 +151,9 @@ def summarize(snapshots, evidence):
         payout, tape = final.get("payout_yes"), final.get("trades")
         observations.update((family, row["reason"]) for row in path)
         for row in path:
+            bucket = margin_bucket(row)
+            if bucket:
+                margin_buckets[(family, source(row), bucket)] += 1
             if row["benchmark"] is not None:
                 tag = (
                     "per_book_available"
@@ -180,6 +202,7 @@ def summarize(snapshots, evidence):
     output = {
         "snapshot_reasons": {" / ".join(k): v for k, v in observations.items()},
         "benchmark_evidence": {" / ".join(k): v for k, v in benchmark_evidence.items()},
+        "best_edge_buckets": {" / ".join(k): v for k, v in margin_buckets.items()},
         "calibration": {},
         "line_movement_cents": {},
         "execution_simulated": {},

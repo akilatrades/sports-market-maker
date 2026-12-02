@@ -185,3 +185,19 @@ def test_finalization_preserves_settlement_if_tape_request_fails(tmp_path):
             ]
             == 1
         )
+
+
+def test_margin_buckets_explain_skips_without_lowering_the_hurdle():
+    expected = {
+        0.535: "zero_to_under_one_cent",
+        0.545: "one_to_under_two_cents",
+        0.55: "two_cents_or_more",
+    }
+    for fair, bucket in expected.items():
+        row = recorder.snapshot(
+            "ncaa-winners", META, TIGHT, benchmark(fair), AT, AT, FEES, {}
+        )
+        assert audit.margin_bucket(row) == bucket
+        assert row["quotes"]["yes"]["qualifies"] == (fair >= 0.55)
+    unpriced = recorder.snapshot("ncaa-winners", META, TIGHT, None, AT, AT, FEES, {})
+    assert audit.margin_bucket(unpriced) is None

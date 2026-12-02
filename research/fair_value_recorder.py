@@ -85,6 +85,7 @@ def snapshot(family, market, payload, benchmark, requested, at, fees, event_fees
             "price": float(bid),
             "ahead": 0 if improve else float(amount(levels[side][0][1])),
             "fee": fee,
+            "edge_cents_after_fee": float(100 * edge) if edge is not None else None,
             "qualifies": edge is not None and edge >= 2 * TICK,
         }
     considered = ("no",) if family == "nba-props" else audit.SIDES
@@ -204,6 +205,7 @@ def collect(
     if (manifest["protocol"], manifest["family"]) != (PROTOCOL, family):
         raise EvidenceError("cohort_identity_mismatch")
     counts = Counter()
+    margins = Counter()
     series_fees, event_fees = {}, {}
     for market, opponent in panel:
         ticker = market["ticker"]
@@ -269,10 +271,18 @@ def collect(
             identity = f"{ticker}:{int(observed.timestamp()) // int(audit.CADENCE.total_seconds())}"
             store.put("snapshot", identity, row, observed)
             counts[row["reason"]] += 1
+            bucket = audit.margin_bucket(row)
+            if bucket:
+                margins[bucket] += 1
         except FAILURES as error:
             counts["unavailable_" + type(error).__name__] += 1
     cycle_id = int(at.timestamp()) // int(audit.CADENCE.total_seconds())
-    store.put("cycle", cycle_id, {"at": at.isoformat(), "counts": dict(counts)}, at)
+    store.put(
+        "cycle",
+        cycle_id,
+        {"at": at.isoformat(), "counts": dict(counts), "margins": dict(margins)},
+        at,
+    )
     return dict(counts)
 
 
@@ -387,7 +397,15 @@ def main():
                     nba_books=book_rows,
                     per_book=per_book,
                 )
-                print(json.dumps(counts))
+                last_cycle = list(store.iter_values("cycle"))[-1]
+                print(
+                    json.dumps(
+                        {
+                            "counts": counts,
+                            "best_edge_buckets": last_cycle.get("margins", {}),
+                        }
+                    )
+                )
                 return
             if args.action == "settle":
                 follow_up(store)
