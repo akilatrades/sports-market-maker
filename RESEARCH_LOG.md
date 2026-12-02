@@ -6633,3 +6633,9 @@ Cycle `record` every five minutes, then run `settle` on each state directory
 as outcomes become available. `report` reads local evidence only. State and
 reports stay outside the checkout. Record and settle call only public
 Kalshi endpoints. No funded settings or venue order endpoints are involved.
+
+The owner can run **Fair-value audit check** from GitHub Actions to verify one
+capture cycle. The NCAA check uses the existing `ODDS_API_KEY` repository
+secret. The NBA check reads the checked-in projection and consensus inputs.
+The workflow prints aggregate capture counts and keeps its temporary state
+on the runner. The check does not count toward the prospective cohort.
