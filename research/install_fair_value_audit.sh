@@ -3,11 +3,27 @@
 set -euo pipefail
 umask 077
 
-if [[ "$(id -u)" != 0 || "$(hostname -s)" != pm-recorder ]]; then
-    printf '%s\n' 'Run as root in the pm-recorder research server console.' >&2
+if [[ "$(id -u)" != 0 ]]; then
+    printf '%s\n' 'Run as root in the research droplet console.' >&2
     exit 1
 fi
-id pmbot >/dev/null
+
+# A DigitalOcean droplet name can differ from the Linux hostname. Verify
+# the known research recorder installation before changing anything.
+research_unit_matches() {
+    local unit="$1" directory="$2"
+    [[ "$(systemctl show --property=LoadState --value "$unit")" == loaded &&
+       "$(systemctl show --property=User --value "$unit")" == pmbot &&
+       "$(systemctl show --property=WorkingDirectory --value "$unit")" == "$directory" ]]
+}
+if ! id pmbot >/dev/null 2>&1 ||
+    ! research_unit_matches pm-recorder.service /opt/pm-recorder/app ||
+    ! research_unit_matches nba-collector.service /opt/pm-recorder/sports; then
+    printf '%s\n' \
+        'This console does not match the research droplet.' \
+        'Open the droplet with pm-recorder.service and nba-collector.service installed under pmbot.' >&2
+    exit 1
+fi
 revision="${1:-}"
 if [[ ! "$revision" =~ ^[0-9a-f]{40}$ ]]; then
     printf '%s\n' 'Pass the full sports-market-maker commit SHA to install.' >&2
