@@ -6585,3 +6585,51 @@ cycles on the existing research runner's cadence through the drain. Read the
 comparison with `python -m research.spread_selectivity_shadow report --out
 /path/outside/checkout`. The recorder stores derived probabilities and
 quote evidence locally. It does not store the raw sportsbook feed.
+
+## 2026-12-02: Fair-value and line-movement audit (prospective diagnostic)
+
+Use a new read-only cohort. Keep the spread selectivity and NBA v9 cohorts
+separate. Sample on a five-minute UTC cadence, keep recording after skips,
+and retain source timestamps, depth and signed public trades. NCAA uses one
+deterministic full-game winner per game, 3–24 hours before tip. NBA uses up
+to one deterministic player-threshold contract per stat per game, 1–6 hours
+before scheduled tip from the projection feed. Match both NBA teams after
+normalizing aliases and require the sportsbook start within 15 minutes,
+which covers the scheduled-versus-listed start offset in the saved feeds.
+Require a unique sportsbook event. Keep NBA exact-line and translated
+probabilities separate. Record benchmark coverage, per-book de-vigged probability and
+dispersion where available, and report absent per-book evidence. Facts
+observed after quote time never enter its benchmark.
+
+Look for isolated moves of at least 1 cent in either the sportsbook
+benchmark or Kalshi midpoint, with the other price moving by less than
+1 cent between successive observations no more than 10 minutes apart.
+Compare the other price's signed response at 5 and 15 minutes using the
+first observation within 5 minutes after each target. Keep changes in
+only one quote side visible as a distinct liquidity diagnostic. Missing
+targets and benchmark-source switches do not supply a response.
+
+Compare sportsbook and Kalshi midpoint Brier scores on the same first
+comparable snapshot per contract/source, against final public settlement.
+Brier scores use binary outcomes. Fractional payouts are valid for dollar
+accounting. Separately score passive research quotes against the full
+65-minute public tape, using a two-contract size, 2 cents after estimated
+maker fees as the selection rule, and both an 8-contract strict
+trade-through scenario and a 2-contract sensitivity. Joining also
+requires the displayed size at that bid in the conservative scenario.
+Score at most one quote per side and contract per arm. Baseline uses the
+first mechanically quotable snapshot. The filtered arm waits for the first
+snapshot passing the benchmark hurdle. Track nonfills, missing evidence
+and skips on the same denominator. Cluster comparisons by game. Report
+the evidence at 30 days plus up to seven days of settlement follow-up.
+The audit is exploratory and cannot authorize live trading changes.
+
+`python -m research.fair_value_recorder record --family ncaa-winners
+--out /private/audit/ncaa` uses `ODDS_API_KEY`. Use `--family nba-props
+--out /private/audit/nba` for NBA, with the existing projections and
+timestamped sportsbook consensus CSVs refreshed by their research feeds.
+`--nba-per-book` optionally takes a private CSV from the per-book logger.
+Cycle `record` every five minutes, then run `settle` on each state directory
+as outcomes become available. `report` reads local evidence only. State and
+reports stay outside the checkout. Record and settle call only public
+Kalshi endpoints. No funded settings or venue order endpoints are involved.
