@@ -6537,3 +6537,51 @@ own news cancels did not do worse than other fills; they did better
   under it (first two fills in a game +2.6c with controls, t 2.4) **failed
   its live out-of-sample check**: on live fills the first two per game did
   worse, not better (-2.5 cents, t -1.0, 149 games). Not used.
+
+## 2026-12-02: Does the spread floor reject profitable entries? (prospective shadow plan)
+
+Use a fresh 30-day cohort of men's college basketball full-game winner
+markets (`KXNCAAMBGAME`, Odds API `basketball_ncaab`). Observe one
+deterministic team contract per event, 3 to 24 hours before its verified
+Kalshi basketball milestone. Record the first eligible two-sided book,
+including opportunities with no usable sportsbook quote. The old production
+league restriction is held outside this comparison. The baseline represents
+the old quoting logic applied to this new common universe.
+
+Three policies use the same two-contract size, prices one cent inside the
+displayed book, and a 65-minute window. Require a whole-cent book with at
+least a 3-cent spread so both quote prices can rest simultaneously.
+
+- Baseline. NO at 10 cents or wider and YES at 20 cents or wider.
+- Fair price with the old floors. Keep those side floors and require a
+  margin of at least 2 cents per contract after a conservative maker fee
+  bound. Fair value is de-vigged consensus from at least two distinct books
+  updated within 20 minutes, matched to both teams and to a start time
+  within 30 minutes of the Kalshi milestone.
+- Fair price with relaxed floors. Same fair-price rule on either side at
+  spreads of 3 cents or wider.
+
+Primary fill scenario requires 8 contracts of correctly directed,
+non-block tape strictly through the quote before two contracts are credited.
+A 2-contract strict trade-through scenario is a sensitivity. Neither
+scenario observes queue priority. Score each side to settlement, including
+scalar payouts, and account for both sides' costs if both fill. Use public
+tape with pagination and exchange market settlements. Allow a 7-day
+settlement and tape drain. No live orders or changes to NBA v9.
+
+Primary metric is net P&L per common opportunity, including skips and
+nonfills. Use paired game bootstrap intervals. Missing execution evidence
+is tracked as unknown and excluded from all paired arms. After the drain,
+require 100 scored events, 95% paired scoring coverage and 90% usable price
+coverage. The fair-price filter is supported if it beats the baseline with
+a positive 95% lower bound and positive net P&L. Relaxation is supported
+if it beats the same filter with the old floors on those same criteria.
+This is a shadow decision, with three policies and two execution scenarios.
+
+Run one read-only cycle with `python -m research.spread_selectivity_shadow
+cycle --out /path/outside/checkout` in an environment with `ODDS_API_KEY`
+configured. The first successful cycle starts the cohort. Run subsequent
+cycles on the existing research runner's cadence through the drain. Read the
+comparison with `python -m research.spread_selectivity_shadow report --out
+/path/outside/checkout`. The recorder stores derived probabilities and
+quote evidence locally. It does not store the raw sportsbook feed.
