@@ -6639,3 +6639,12 @@ capture cycle. The NCAA check uses the existing `ODDS_API_KEY` repository
 secret. The NBA check reads the checked-in projection and consensus inputs.
 The workflow prints aggregate capture counts and keeps its temporary state
 on the runner. The check does not count toward the prospective cohort.
+
+For persistent collection on the separate `pm-recorder` droplet, run
+`sudo bash research/install_fair_value_audit.sh <full sports-market-maker commit SHA>`
+from its console. It keeps state under `/var/lib/pm-fair-value-audit` and
+runs research-only units. It can start NBA with public consensus files.
+NCAA uses a root-readable credential file configured from the console.
+Capture reports now count the best after-fee edge in four buckets: negative,
+zero to under 1 cent, 1 to under 2 cents, and 2 cents or more. The buckets
+are diagnostic and leave the predeclared eligibility rule in place.

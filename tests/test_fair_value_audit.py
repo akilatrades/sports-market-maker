@@ -185,3 +185,66 @@ def test_finalization_preserves_settlement_if_tape_request_fails(tmp_path):
             ]
             == 1
         )
+
+
+def test_margin_buckets_explain_skips_without_lowering_the_hurdle():
+    expected = {
+        0.535: "zero_to_under_one_cent",
+        0.545: "one_to_under_two_cents",
+        0.55: "two_cents_or_more",
+    }
+    for fair, bucket in expected.items():
+        row = recorder.snapshot(
+            "ncaa-winners", META, TIGHT, benchmark(fair), AT, AT, FEES, {}
+        )
+        assert audit.margin_bucket(row) == bucket
+        assert row["quotes"]["yes"]["qualifies"] == (fair >= 0.55)
+    unpriced = recorder.snapshot("ncaa-winners", META, TIGHT, None, AT, AT, FEES, {})
+    assert audit.margin_bucket(unpriced) is None
+
+
+@pytest.mark.parametrize(
+    ("unit_user", "expected"),
+    [
+        ("pmbot", "Pass the full sports-market-maker commit SHA"),
+        ("trader", "This console does not match the research droplet"),
+    ],
+)
+def test_installer_identifies_research_host_by_services(
+    tmp_path, monkeypatch, unit_user, expected
+):
+    import os
+    import subprocess
+    from pathlib import Path
+
+    repo = Path(__file__).resolve().parents[1]
+    scripts = {
+        "id": '#!/bin/sh\nif [ "$1" = "-u" ]; then echo 0; fi\n',
+        "hostname": "#!/bin/sh\necho generic-digitalocean-hostname\n",
+        "systemctl": """#!/bin/sh
+case "$2" in
+    --property=LoadState) echo loaded ;;
+    --property=User) echo "$UNIT_USER" ;;
+    --property=WorkingDirectory)
+        case "$4" in
+            pm-recorder.service) echo /opt/pm-recorder/app ;;
+            nba-collector.service) echo /opt/pm-recorder/sports ;;
+        esac ;;
+esac
+""",
+    }
+    for name, contents in scripts.items():
+        file = tmp_path / name
+        file.write_text(contents)
+        file.chmod(0o700)
+    monkeypatch.setenv("PATH", f"{tmp_path}:{os.environ['PATH']}")
+    monkeypatch.setenv("UNIT_USER", unit_user)
+    # With no revision the installer must exit before it can create files.
+    result = subprocess.run(
+        ["bash", str(repo / "research/install_fair_value_audit.sh")],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 1
+    assert expected in result.stderr
