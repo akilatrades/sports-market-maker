@@ -15,4 +15,4 @@ It goes to real money only after the test in RESEARCH_LOG.md is met.
 | t | -2.36 |
 | bankroll | 153.88 |
 | players who sat | 15 |
-| updated utc | 2026-12-03T15:14+00:00 |
+| updated utc | 2026-12-03T17:25+00:00 |
