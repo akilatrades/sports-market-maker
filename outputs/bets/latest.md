@@ -1,50 +1,40 @@
-# Bet card, 2026-12-05
+# Bet card, 2026-12-06
 
-**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $138.57.
+**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $126.57.
 
 | Tip-off (ET) | Player | Bet | Price | Model | Edge | Contracts | Risk | Mode |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| Sat 7:30 PM | Daniss Jenkins | NO 4+ assists | 28¢ | 46% | 16¢ | 4 | $1.18 | paper |
-| Sat 7:30 PM | Daniss Jenkins | NO 15+ points | 53¢ | 62% | 7¢ | 2 | $1.10 | paper |
-| Sat 7:30 PM | Derrick White | NO 10+ points | 33¢ | 41% | 7¢ | 4 | $1.39 | paper |
-| Sat 7:30 PM | Derrick White | NO 4+ assists | 42¢ | 49% | 5¢ | 3 | $1.32 | paper |
-| Sat 7:30 PM | Isaiah Joe | NO 4+ rebounds | 58¢ | 72% | 12¢ | 2 | $1.20 | paper |
-| Sat 7:30 PM | Isaiah Joe | NO 15+ points | 47¢ | 60% | 11¢ | 2 | $0.98 | paper |
-| Sat 7:30 PM | Isaiah Joe | NO 4+ assists | 70¢ | 81% | 9¢ | 1 | $0.72 | paper |
-| Sat 7:30 PM | Isaiah Joe | NO 2+ threes | 19¢ | 29% | 9¢ | 7 | $1.41 | paper |
-| Sat 7:30 PM | Jayson Tatum | NO 25+ points | 46¢ | 57% | 9¢ | 3 | $1.44 | paper |
-| Sat 7:30 PM | Jayson Tatum | NO 8+ assists | 64¢ | 73% | 7¢ | 2 | $1.32 | paper |
-| Sat 7:30 PM | Jayson Tatum | NO 3+ threes | 46¢ | 53% | 5¢ | 3 | $1.44 | paper |
-| Sat 7:30 PM | John Collins | YES 15+ points | 23¢ | 32% | 7¢ | 6 | $1.46 | paper |
-| Sat 7:30 PM | John Collins | NO 6+ rebounds | 53¢ | 61% | 7¢ | 2 | $1.10 | paper |
-| Sat 7:30 PM | Kevin Huerter | YES 2+ threes | 39¢ | 47% | 6¢ | 3 | $1.22 | paper |
-| Sat 7:30 PM | Neemias Queta | NO 2+ assists | 47¢ | 58% | 9¢ | 2 | $0.98 | paper |
-| Sat 7:30 PM | Neemias Queta | YES 8+ rebounds | 45¢ | 54% | 8¢ | 3 | $1.41 | paper |
-| Sat 7:30 PM | Neemias Queta | NO 1+ threes | 91¢ | 98% | 7¢ | 1 | $0.92 | paper |
-| Sat 7:30 PM | Neemias Queta | YES 15+ points | 16¢ | 23% | 7¢ | 8 | $1.36 | paper |
-| Sat 7:30 PM | Paul George | NO 20+ points | 60¢ | 70% | 8¢ | 2 | $1.24 | paper |
-| Sat 7:30 PM | Paul George | NO 3+ threes | 46¢ | 53% | 5¢ | 3 | $1.44 | paper |
-| Sat 7:30 PM | Paul George | NO 6+ rebounds | 61¢ | 68% | 6¢ | 2 | $1.26 | paper |
-| Sat 7:30 PM | Paul Reed | YES 15+ points | 18¢ | 26% | 7¢ | 7 | $1.34 | paper |
-| Sat 7:30 PM | Paul Reed | YES 1+ threes | 26¢ | 33% | 5¢ | 5 | $1.37 | paper |
-| Sat 7:30 PM | Payton Pritchard | NO 10+ points | 32¢ | 41% | 8¢ | 4 | $1.35 | paper |
-| Sat 7:30 PM | Payton Pritchard | NO 2+ threes | 33¢ | 41% | 7¢ | 4 | $1.39 | paper |
-| Sat 7:30 PM | Payton Pritchard | NO 4+ rebounds | 65¢ | 72% | 6¢ | 2 | $1.34 | paper |
-| Sat 10:00 PM | Cam Spencer | NO 2+ threes | 48¢ | 58% | 8¢ | 2 | $1.00 | paper |
-| Sat 10:00 PM | Cedric Coward | NO 4+ assists | 53¢ | 65% | 10¢ | 2 | $1.10 | paper |
-| Sat 10:00 PM | Cedric Coward | NO 15+ points | 36¢ | 45% | 8¢ | 3 | $1.13 | paper |
-| Sat 10:00 PM | Cedric Coward | NO 2+ threes | 39¢ | 47% | 6¢ | 3 | $1.22 | paper |
-| Sat 10:00 PM | Deni Avdija | NO 6+ rebounds | 28¢ | 36% | 7¢ | 4 | $1.18 | paper |
-| Sat 10:00 PM | Isaiah Stewart | NO 1+ threes | 44¢ | 65% | 19¢ | 3 | $1.38 | paper |
-| Sat 10:00 PM | Isaiah Stewart | NO 4+ rebounds | 42¢ | 52% | 8¢ | 3 | $1.32 | paper |
-| Sat 10:00 PM | Isaiah Stewart | NO 5+ points | 21¢ | 29% | 7¢ | 6 | $1.33 | paper |
-| Sat 10:00 PM | Ja Morant | YES 10+ assists | 18¢ | 28% | 9¢ | 7 | $1.34 | paper |
-| Sat 10:00 PM | Ja Morant | NO 4+ rebounds | 57¢ | 67% | 8¢ | 2 | $1.18 | paper |
-| Sat 10:00 PM | Kris Murray | NO 1+ threes | 42¢ | 65% | 21¢ | 3 | $1.32 | paper |
-| Sat 10:00 PM | Kris Murray | NO 4+ rebounds | 42¢ | 60% | 17¢ | 3 | $1.32 | paper |
-| Sat 10:00 PM | Kris Murray | NO 10+ points | 74¢ | 83% | 8¢ | 1 | $0.76 | paper |
-| Sat 10:00 PM | Scoot Henderson | NO 4+ assists | 61¢ | 73% | 10¢ | 2 | $1.26 | paper |
-| Sat 10:00 PM | Scoot Henderson | NO 15+ points | 45¢ | 53% | 7¢ | 3 | $1.41 | paper |
-| Sat 10:00 PM | Scoot Henderson | NO 4+ rebounds | 59¢ | 67% | 6¢ | 2 | $1.22 | paper |
-| Sat 10:00 PM | Sidy Cissoko | YES 15+ points | 12¢ | 19% | 6¢ | 11 | $1.41 | paper |
-| Sat 10:00 PM | Ty Jerome | NO 20+ points | 46¢ | 56% | 8¢ | 3 | $1.44 | paper |
+| Sun 6:00 PM | Anthony Black | YES 4+ rebounds | 53¢ | 64% | 10¢ | 2 | $1.10 | paper |
+| Sun 6:00 PM | Anthony Black | YES 6+ assists | 22¢ | 33% | 10¢ | 5 | $1.17 | paper |
+| Sun 6:00 PM | Anthony Davis | NO 1+ threes | 53¢ | 77% | 22¢ | 2 | $1.10 | paper |
+| Sun 6:00 PM | Goga Bitadze | NO 5+ points | 38¢ | 52% | 13¢ | 3 | $1.19 | paper |
+| Sun 6:00 PM | Goga Bitadze | NO 4+ rebounds | 19¢ | 28% | 8¢ | 1 | $0.21 | paper |
+| Sun 6:00 PM | Jalen Suggs | NO 10+ points | 43¢ | 55% | 10¢ | 2 | $0.90 | paper |
+| Sun 6:00 PM | Jaylon Tyson | NO 10+ points | 50¢ | 72% | 21¢ | 2 | $1.04 | paper |
+| Sun 6:00 PM | Jaylon Tyson | NO 4+ rebounds | 36¢ | 53% | 16¢ | 3 | $1.13 | paper |
+| Sun 6:00 PM | Jaylon Tyson | NO 2+ threes | 45¢ | 57% | 11¢ | 2 | $0.94 | paper |
+| Sun 7:00 PM | Alex Caruso | YES 10+ points | 35¢ | 50% | 13¢ | 3 | $1.10 | paper |
+| Sun 7:00 PM | Ayo Dosunmu | NO 4+ assists | 40¢ | 56% | 15¢ | 3 | $1.26 | paper |
+| Sun 7:00 PM | Ayo Dosunmu | NO 20+ points | 50¢ | 63% | 11¢ | 2 | $1.04 | paper |
+| Sun 7:00 PM | Ayo Dosunmu | NO 4+ rebounds | 39¢ | 51% | 10¢ | 3 | $1.22 | paper |
+| Sun 7:00 PM | Bones Hyland | NO 1+ threes | 12¢ | 24% | 12¢ | 10 | $1.28 | paper |
+| Sun 7:00 PM | Bones Hyland | NO 15+ points | 48¢ | 60% | 11¢ | 2 | $1.00 | paper |
+| Sun 7:00 PM | Bones Hyland | NO 2+ assists | 11¢ | 21% | 10¢ | 11 | $1.29 | paper |
+| Sun 7:00 PM | Bones Hyland | NO 2+ rebounds | 34¢ | 45% | 9¢ | 3 | $1.07 | paper |
+| Sun 7:00 PM | Brandon Ingram | NO 15+ points | 29¢ | 51% | 20¢ | 4 | $1.22 | paper |
+| Sun 7:00 PM | Brandon Ingram | NO 6+ rebounds | 55¢ | 69% | 12¢ | 2 | $1.14 | paper |
+| Sun 7:00 PM | Brandon Ingram | NO 2+ threes | 56¢ | 70% | 12¢ | 2 | $1.16 | paper |
+| Sun 7:00 PM | Darius Garland | NO 6+ assists | 39¢ | 60% | 19¢ | 3 | $1.22 | paper |
+| Sun 7:00 PM | Darius Garland | NO 20+ points | 60¢ | 74% | 12¢ | 2 | $1.24 | paper |
+| Sun 7:00 PM | Joan Beringer | YES 10+ points | 17¢ | 35% | 17¢ | 7 | $1.26 | paper |
+| Sun 7:00 PM | Joan Beringer | YES 8+ rebounds | 26¢ | 40% | 13¢ | 4 | $1.10 | paper |
+| Sun 7:00 PM | Jonathan Kuminga | NO 8+ rebounds | 69¢ | 81% | 11¢ | 1 | $0.71 | paper |
+| Sun 7:00 PM | Quentin Grimes | YES 4+ assists | 23¢ | 36% | 11¢ | 5 | $1.22 | paper |
+| Sun 7:00 PM | Rudy Gobert | NO 10+ rebounds | 41¢ | 59% | 16¢ | 3 | $1.29 | paper |
+| Sun 7:00 PM | Rudy Gobert | NO 5+ points | 14¢ | 26% | 12¢ | 9 | $1.34 | paper |
+| Sun 7:00 PM | Sandro Mamukelashvili | NO 5+ points | 27¢ | 39% | 10¢ | 4 | $1.14 | paper |
+| Sun 7:00 PM | Terrence Shannon Jr. | NO 4+ rebounds | 49¢ | 67% | 16¢ | 2 | $1.02 | paper |
+| Sun 7:00 PM | Terrence Shannon Jr. | NO 4+ assists | 56¢ | 73% | 15¢ | 2 | $1.16 | paper |
+| Sun 7:00 PM | Terrence Shannon Jr. | NO 15+ points | 41¢ | 56% | 13¢ | 3 | $1.29 | paper |
+| Sun 7:00 PM | Trey Lyles | NO 6+ rebounds | 63¢ | 75% | 11¢ | 2 | $1.30 | paper |
+| Sun 9:00 PM | Darius Acuff Jr. | NO 8+ assists | 52¢ | 70% | 16¢ | 2 | $1.08 | paper |
