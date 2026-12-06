@@ -37,4 +37,15 @@
 | Sun 7:00 PM | Terrence Shannon Jr. | NO 4+ assists | 56¢ | 73% | 15¢ | 2 | $1.16 | paper |
 | Sun 7:00 PM | Terrence Shannon Jr. | NO 15+ points | 41¢ | 56% | 13¢ | 3 | $1.29 | paper |
 | Sun 7:00 PM | Trey Lyles | NO 6+ rebounds | 63¢ | 75% | 11¢ | 2 | $1.30 | paper |
+| Sun 9:00 PM | Aaron Gordon | NO 10+ points | 33¢ | 43% | 8¢ | 3 | $1.04 | paper |
+| Sun 9:00 PM | Cameron Johnson | YES 4+ assists | 24¢ | 32% | 7¢ | 5 | $1.27 | paper |
+| Sun 9:00 PM | Christian Braun | YES 15+ points | 32¢ | 40% | 6¢ | 3 | $1.01 | paper |
+| Sun 9:00 PM | Christian Braun | YES 1+ threes | 73¢ | 80% | 5¢ | 1 | $0.75 | paper |
 | Sun 9:00 PM | Darius Acuff Jr. | NO 8+ assists | 52¢ | 70% | 16¢ | 2 | $1.08 | paper |
+| Sun 9:00 PM | Darius Acuff Jr. | NO 30+ points | 73¢ | 82% | 7¢ | 1 | $0.75 | paper |
+| Sun 9:00 PM | Darius Acuff Jr. | NO 3+ threes | 44¢ | 53% | 7¢ | 2 | $0.92 | paper |
+| Sun 9:00 PM | De'Andre Hunter | NO 15+ points | 49¢ | 59% | 8¢ | 2 | $1.02 | paper |
+| Sun 9:00 PM | Jamal Murray | NO 6+ assists | 52¢ | 60% | 6¢ | 2 | $1.08 | paper |
+| Sun 9:00 PM | Jamal Murray | YES 30+ points | 26¢ | 33% | 6¢ | 4 | $1.10 | paper |
+| Sun 9:00 PM | Julian Strawther | YES 10+ points | 36¢ | 45% | 7¢ | 3 | $1.13 | paper |
+| Sun 9:00 PM | Keegan Murray | NO 10+ points | 31¢ | 43% | 10¢ | 4 | $1.30 | paper |
