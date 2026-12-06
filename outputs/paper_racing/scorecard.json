@@ -1,21 +1,18 @@
 {
- "updated_utc": "2026-12-06T18:40+00:00",
- "series_checked": 40,
- "series_found_open": 16,
- "open_events_listed": 17981,
+ "updated_utc": "2026-12-06T19:35+00:00",
+ "series_checked": 37,
+ "series_found_open": 6,
+ "open_events_listed": 17848,
  "open_events_complete": true,
  "mentions_category_series": 0,
  "sports_talk_series_open": [],
  "series_added_since_plan": [
   "KXF1ACTION",
-  "KXF1BIGGESTMOVER",
   "KXF1CHINA",
   "KXF1EXACTFINISH",
   "KXF1FASTPIT",
-  "KXF1H2HLOTP",
   "KXF1NEXTTEAM",
-  "KXF1RETIRE",
-  "KXF1WINMARGIN"
+  "KXF1RETIRE"
  ],
  "series_with_markets": {
   "KXF1ACTION": {
@@ -23,136 +20,56 @@
    "posted": 0,
    "two_sided": 2,
    "in_window": 0,
-   "hours_to_expiry_min": 596.3,
-   "hours_to_expiry_median": 596.3
-  },
-  "KXF1BIGGESTMOVER": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
+   "hours_to_expiry_min": 595.4,
+   "hours_to_expiry_median": 595.4
   },
   "KXF1CHINA": {
    "open": 1,
    "posted": 0,
    "two_sided": 0,
    "in_window": 0,
-   "hours_to_expiry_min": 620.3,
-   "hours_to_expiry_median": 620.3
+   "hours_to_expiry_min": 619.4,
+   "hours_to_expiry_median": 619.4
   },
   "KXF1EXACTFINISH": {
    "open": 20,
    "posted": 0,
-   "two_sided": 2,
+   "two_sided": 1,
    "in_window": 0,
-   "hours_to_expiry_min": -3.7,
-   "hours_to_expiry_median": 20.3
-  },
-  "KXF1FASTLAP": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
+   "hours_to_expiry_min": -4.6,
+   "hours_to_expiry_median": 19.4
   },
   "KXF1FASTPIT": {
    "open": 11,
    "posted": 0,
    "two_sided": 1,
    "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
-  },
-  "KXF1H2H": {
-   "open": 18,
-   "posted": 0,
-   "two_sided": 1,
-   "in_window": 0,
-   "hours_to_expiry_min": -0.7,
-   "hours_to_expiry_median": -0.7
-  },
-  "KXF1H2HLOTP": {
-   "open": 8,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": -0.7,
-   "hours_to_expiry_median": -0.7
+   "hours_to_expiry_min": -0.6,
+   "hours_to_expiry_median": -0.6
   },
   "KXF1NEXTTEAM": {
    "open": 12,
    "posted": 0,
    "two_sided": 2,
    "in_window": 0,
-   "hours_to_expiry_min": 2300.3,
-   "hours_to_expiry_median": 2300.3
-  },
-  "KXF1RACE": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
-  },
-  "KXF1RACEPODIUM": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
+   "hours_to_expiry_min": 2299.4,
+   "hours_to_expiry_median": 2299.4
   },
   "KXF1RETIRE": {
    "open": 4,
    "posted": 0,
    "two_sided": 3,
    "in_window": 0,
-   "hours_to_expiry_min": 29083.3,
-   "hours_to_expiry_median": 29083.3
-  },
-  "KXF1TOP10": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
-  },
-  "KXF1TOP5": {
-   "open": 22,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
-  },
-  "KXF1TOPCONSTRUCTOR": {
-   "open": 11,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": 0.3,
-   "hours_to_expiry_median": 0.3
-  },
-  "KXF1WINMARGIN": {
-   "open": 4,
-   "posted": 0,
-   "two_sided": 0,
-   "in_window": 0,
-   "hours_to_expiry_min": -0.7,
-   "hours_to_expiry_median": -0.7
+   "hours_to_expiry_min": 29082.4,
+   "hours_to_expiry_median": 29082.4
   }
  },
  "kind": "PAPER (no orders sent); fills from public trades, first in line",
- "settled_orders": 151,
- "contracts": 1976,
- "events": 21,
- "dollars": -72.7,
- "cents_per_contract": -3.68,
- "t": -2.96,
+ "settled_orders": 229,
+ "contracts": 2924,
+ "events": 42,
+ "dollars": -116.01,
+ "cents_per_contract": -3.97,
+ "t": -3.43,
  "state": "stop"
 }
