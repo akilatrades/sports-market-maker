@@ -24,18 +24,18 @@
   "KXLIGAMXSPREAD": {
     "orders": 343,
     "vetoed": 0,
-    "open": 4,
-    "fill_rate": 0.56047197640118,
-    "fills_settled": 190,
-    "bankroll": 456.39,
-    "cents_per_contract": -4.37,
-    "t": -1.03,
-    "profit_dollars": -43.61
+    "open": 0,
+    "fill_rate": 0.565597667638484,
+    "fills_settled": 194,
+    "bankroll": 453.25,
+    "cents_per_contract": -4.46,
+    "t": -1.08,
+    "profit_dollars": -46.75
   },
   "KXLALIGASPREAD": {
-    "orders": 241,
+    "orders": 253,
     "vetoed": 0,
-    "open": 0,
+    "open": 12,
     "fill_rate": 0.46887966804979253,
     "fills_settled": 113,
     "bankroll": 505.3,
@@ -52,9 +52,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS": {
-    "orders": 1781,
+    "orders": 1822,
     "vetoed": 0,
-    "open": 0,
+    "open": 41,
     "fill_rate": 0.5884334643458731,
     "fills_settled": 1048,
     "bankroll": 111.53,
@@ -109,26 +109,26 @@
     "bankroll": 500.0
   },
   "KXNCAAMB1HSPREAD": {
-    "orders": 1021,
+    "orders": 1032,
     "vetoed": 0,
-    "open": 10,
-    "fill_rate": 0.18793273986152326,
-    "fills_settled": 190,
-    "bankroll": 390.47,
-    "cents_per_contract": -5.13,
-    "t": -1.19,
-    "profit_dollars": -109.53
+    "open": 11,
+    "fill_rate": 0.19196865817825662,
+    "fills_settled": 196,
+    "bankroll": 384.01,
+    "cents_per_contract": -5.54,
+    "t": -1.32,
+    "profit_dollars": -115.99
   },
   "KXNBA3D": {
     "orders": 577,
     "vetoed": 0,
-    "open": 7,
-    "fill_rate": 0.5070175438596491,
-    "fills_settled": 289,
-    "bankroll": 559.2,
-    "cents_per_contract": 3.0,
-    "t": 2.07,
-    "profit_dollars": 59.2
+    "open": 4,
+    "fill_rate": 0.5095986038394416,
+    "fills_settled": 292,
+    "bankroll": 555.04,
+    "cents_per_contract": 2.68,
+    "t": 1.82,
+    "profit_dollars": 55.04
   },
   "KXNASCARTOP10": {
     "orders": 367,
@@ -150,9 +150,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS+model": {
-    "orders": 1426,
-    "vetoed": 4318,
-    "open": 0,
+    "orders": 1461,
+    "vetoed": 4653,
+    "open": 35,
     "fill_rate": 0.511921458625526,
     "fills_settled": 730,
     "bankroll": 201.39,
@@ -173,5 +173,5 @@
     "t": -1.99,
     "profit_dollars": -226.64
   },
-  "updated_utc": "2026-12-06T02:12+00:00"
+  "updated_utc": "2026-12-06T11:40+00:00"
 }
