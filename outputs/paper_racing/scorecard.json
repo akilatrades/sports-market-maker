@@ -1,49 +1,66 @@
 {
- "updated_utc": "2026-12-07T19:09+00:00",
- "series_checked": 35,
- "series_found_open": 4,
- "open_events_listed": 16829,
+ "updated_utc": "2026-12-07T20:08+00:00",
+ "series_checked": 36,
+ "series_found_open": 6,
+ "open_events_listed": 16857,
  "open_events_complete": true,
  "mentions_category_series": 0,
  "sports_talk_series_open": [],
  "series_added_since_plan": [
   "KXF1ACTION",
   "KXF1CHINA",
+  "KXF1CONSTRUCTORS",
   "KXF1NEXTTEAM",
   "KXF1RETIRE"
  ],
  "series_with_markets": {
+  "KXF1": {
+   "open": 22,
+   "posted": 0,
+   "two_sided": 13,
+   "in_window": 0,
+   "hours_to_expiry_min": 8898.9,
+   "hours_to_expiry_median": 8898.9
+  },
   "KXF1ACTION": {
    "open": 23,
    "posted": 0,
    "two_sided": 2,
    "in_window": 0,
-   "hours_to_expiry_min": 571.8,
-   "hours_to_expiry_median": 571.8
+   "hours_to_expiry_min": 570.9,
+   "hours_to_expiry_median": 570.9
   },
   "KXF1CHINA": {
    "open": 1,
    "posted": 0,
    "two_sided": 0,
    "in_window": 0,
-   "hours_to_expiry_min": 595.8,
-   "hours_to_expiry_median": 595.8
+   "hours_to_expiry_min": 594.9,
+   "hours_to_expiry_median": 594.9
+  },
+  "KXF1CONSTRUCTORS": {
+   "open": 11,
+   "posted": 0,
+   "two_sided": 10,
+   "in_window": 0,
+   "hours_to_expiry_min": 8898.9,
+   "hours_to_expiry_median": 8898.9
   },
   "KXF1NEXTTEAM": {
    "open": 12,
    "posted": 0,
    "two_sided": 2,
    "in_window": 0,
-   "hours_to_expiry_min": 2275.8,
-   "hours_to_expiry_median": 2275.8
+   "hours_to_expiry_min": 2274.9,
+   "hours_to_expiry_median": 2274.9
   },
   "KXF1RETIRE": {
    "open": 4,
    "posted": 0,
    "two_sided": 3,
    "in_window": 0,
-   "hours_to_expiry_min": 29058.8,
-   "hours_to_expiry_median": 29058.8
+   "hours_to_expiry_min": 29057.9,
+   "hours_to_expiry_median": 29057.9
   }
  },
  "kind": "PAPER (no orders sent); fills from public trades, first in line",
