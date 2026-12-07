@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T15:14+00:00",
+ "updated_utc": "2026-12-07T16:14+00:00",
  "kind": "PAPER (no orders sent); 1 contract per order; fills from public trades",
  "series": {
   "KXNBAPTS": {
@@ -7,28 +7,28 @@
    "fitted_strikes": 155,
    "ladders": 38,
    "posted_outlier": 0,
-   "posted_control": 4
+   "posted_control": 1
   },
   "KXNBAREB": {
    "open": 240,
    "fitted_strikes": 210,
    "ladders": 49,
-   "posted_outlier": 0,
-   "posted_control": 7
+   "posted_outlier": 1,
+   "posted_control": 6
   },
   "KXNBAAST": {
    "open": 190,
    "fitted_strikes": 106,
    "ladders": 25,
    "posted_outlier": 0,
-   "posted_control": 12
+   "posted_control": 8
   },
   "KXNBA3PT": {
    "open": 238,
    "fitted_strikes": 230,
    "ladders": 47,
-   "posted_outlier": 0,
-   "posted_control": 6
+   "posted_outlier": 1,
+   "posted_control": 2
   }
  },
  "state": "collecting",
@@ -57,7 +57,7 @@
   "t_after_haircut": -1.49
  },
  "orders": {
-  "control": 8269,
-  "outlier": 1154
+  "control": 8286,
+  "outlier": 1156
  }
 }
