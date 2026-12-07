@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T02:26+00:00",
+ "updated_utc": "2026-12-07T02:32+00:00",
  "paper": {
   "ledgers": [
    {
@@ -2945,7 +2945,7 @@
   "dollars_resting": 0.0
  },
  "live_nfl": {
-  "run_utc": "2026-12-06T21:03+00:00",
+  "run_utc": "2026-12-07T02:32+00:00",
   "mode": "dry",
   "env": "prod",
   "rule": "no_seller_bookline",
@@ -2956,13 +2956,11 @@
   "pilot_total_cap": null,
   "bankroll": 250.0,
   "injury_cancels": 0,
-  "candidates": 30,
-  "placed": 6,
-  "rejected": 24,
-  "rejections": {
-   "6 orders already in game 26DEC06HOUPIT": 24
-  },
-  "open_exposure": 13.26,
+  "candidates": 0,
+  "placed": 0,
+  "rejected": 0,
+  "rejections": {},
+  "open_exposure": 0.0,
   "orders_by_status": {
    "rejected": 3826,
    "dry": 731
