@@ -1,63 +1,63 @@
 {
- "updated_utc": "2026-12-08T02:02+00:00",
+ "updated_utc": "2026-12-08T03:01+00:00",
  "kind": "PAPER (no orders sent); 1 contract per order; fills from public trades",
  "series": {
   "KXNBAPTS": {
-   "open": 328,
-   "fitted_strikes": 46,
-   "ladders": 11,
+   "open": 261,
+   "fitted_strikes": 54,
+   "ladders": 13,
    "posted_outlier": 0,
-   "posted_control": 0
+   "posted_control": 8
   },
   "KXNBAREB": {
-   "open": 356,
-   "fitted_strikes": 95,
-   "ladders": 22,
-   "posted_outlier": 1,
-   "posted_control": 3
+   "open": 290,
+   "fitted_strikes": 107,
+   "ladders": 25,
+   "posted_outlier": 0,
+   "posted_control": 4
   },
   "KXNBAAST": {
-   "open": 265,
-   "fitted_strikes": 47,
-   "ladders": 11,
+   "open": 213,
+   "fitted_strikes": 51,
+   "ladders": 12,
    "posted_outlier": 0,
-   "posted_control": 2
+   "posted_control": 3
   },
   "KXNBA3PT": {
-   "open": 351,
-   "fitted_strikes": 94,
-   "ladders": 20,
+   "open": 289,
+   "fitted_strikes": 100,
+   "ladders": 21,
    "posted_outlier": 0,
    "posted_control": 3
   }
  },
  "state": "collecting",
  "primary_queue_5": {
-  "fills": 44,
-  "games": 29,
-  "cents": -7.17,
-  "t": -1.01,
-  "cents_after_haircut": -9.17,
-  "t_after_haircut": -1.29
+  "fills": 45,
+  "games": 30,
+  "cents": -7.78,
+  "t": -1.12,
+  "cents_after_haircut": -9.78,
+  "t_after_haircut": -1.41
  },
  "outlier_first_in_line": {
-  "fills": 50,
-  "games": 33,
-  "cents": -9.69,
-  "t": -1.55,
-  "cents_after_haircut": -11.69,
-  "t_after_haircut": -1.87
+  "fills": 51,
+  "games": 34,
+  "cents": -10.18,
+  "t": -1.66,
+  "cents_after_haircut": -12.18,
+  "t_after_haircut": -1.98
  },
  "control_queue_5": {
-  "fills": 358,
-  "games": 64,
-  "cents": -1.79,
-  "t": -0.73,
-  "cents_after_haircut": -3.79,
-  "t_after_haircut": -1.55
+  "fills": 365,
+  "games": 67,
+  "cents": -2.35,
+  "t": -0.95,
+  "cents_after_haircut": -4.35,
+  "t_after_haircut": -1.76
  },
  "orders": {
-  "control": 8507,
+  "control": 8525,
   "outlier": 1172
  }
 }
