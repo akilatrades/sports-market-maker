@@ -1,8 +1,8 @@
 {
   "model_side": {
     "orders": 1467,
-    "resting_or_awaiting_result": 32,
-    "fill_rate": 0.29825783972125436,
+    "resting_or_awaiting_result": 15,
+    "fill_rate": 0.29476584022038566,
     "fills_settled": 428,
     "bankroll": 423.11,
     "cents_per_contract": -2.33,
@@ -11,8 +11,8 @@
   },
   "no_seller": {
     "orders": 1489,
-    "resting_or_awaiting_result": 33,
-    "fill_rate": 0.46153846153846156,
+    "resting_or_awaiting_result": 21,
+    "fill_rate": 0.45776566757493187,
     "fills_settled": 672,
     "bankroll": 330.28,
     "cents_per_contract": -3.46,
@@ -20,9 +20,9 @@
     "profit_dollars": -169.72
   },
   "no_seller_late": {
-    "orders": 1358,
-    "resting_or_awaiting_result": 0,
-    "fill_rate": 0.3446244477172312,
+    "orders": 1393,
+    "resting_or_awaiting_result": 16,
+    "fill_rate": 0.33986928104575165,
     "fills_settled": 468,
     "bankroll": 240.79,
     "cents_per_contract": -7.19,
@@ -31,8 +31,8 @@
   },
   "no_seller_edge_sized": {
     "orders": 1004,
-    "resting_or_awaiting_result": 22,
-    "fill_rate": 0.45213849287169044,
+    "resting_or_awaiting_result": 12,
+    "fill_rate": 0.4475806451612903,
     "fills_settled": 444,
     "bankroll": 442.87,
     "cents_per_contract": -1.99,
@@ -41,8 +41,8 @@
   },
   "no_seller_veto2": {
     "orders": 1482,
-    "resting_or_awaiting_result": 33,
-    "fill_rate": 0.4582470669427191,
+    "resting_or_awaiting_result": 21,
+    "fill_rate": 0.4544832306639288,
     "fills_settled": 664,
     "bankroll": 333.34,
     "cents_per_contract": -3.15,
@@ -51,8 +51,8 @@
   },
   "no_seller_stat_veto": {
     "orders": 1487,
-    "resting_or_awaiting_result": 34,
-    "fill_rate": 0.45973847212663455,
+    "resting_or_awaiting_result": 22,
+    "fill_rate": 0.4559726962457338,
     "fills_settled": 668,
     "bankroll": 335.17,
     "cents_per_contract": -3.15,
@@ -61,23 +61,23 @@
   },
   "no_seller_bookline": {
     "orders": 1498,
-    "resting_or_awaiting_result": 35,
-    "fill_rate": 0.4388243335611757,
-    "fills_settled": 642,
-    "bankroll": 244.97,
-    "cents_per_contract": -5.35,
-    "t": -2.77,
-    "profit_dollars": -255.03
+    "resting_or_awaiting_result": 24,
+    "fill_rate": 0.4362279511533243,
+    "fills_settled": 643,
+    "bankroll": 242.51,
+    "cents_per_contract": -5.36,
+    "t": -2.78,
+    "profit_dollars": -257.49
   },
   "no_seller_book_primary": {
     "orders": 471,
-    "resting_or_awaiting_result": 33,
-    "fill_rate": 0.3698630136986301,
+    "resting_or_awaiting_result": 21,
+    "fill_rate": 0.36,
     "fills_settled": 162,
     "bankroll": 436.93,
     "cents_per_contract": -2.8,
     "t": -0.62,
     "profit_dollars": -63.07
   },
-  "updated_utc": "2026-12-09T01:24+00:00"
+  "updated_utc": "2026-12-09T03:52+00:00"
 }
