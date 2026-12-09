@@ -4,8 +4,8 @@ v1 rules (RESEARCH_LOG.md, 2026-10-15) and v2 variants (2026-10-16), each from a
 
 | Measure | model_side | no_seller | no_seller_late | no_seller_edge_sized | no_seller_veto2 | no_seller_stat_veto | no_seller_bookline | no_seller_book_primary |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| orders | 1435 | 1456 | 1358 | 982 | 1449 | 1453 | 1463 | 438 |
-| resting or awaiting result | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| orders | 1467 | 1489 | 1358 | 1004 | 1482 | 1487 | 1498 | 471 |
+| resting or awaiting result | 32 | 33 | 0 | 22 | 33 | 34 | 35 | 33 |
 | fill rate | 0.29825783972125436 | 0.46153846153846156 | 0.3446244477172312 | 0.45213849287169044 | 0.4582470669427191 | 0.45973847212663455 | 0.4388243335611757 | 0.3698630136986301 |
 | fills settled | 428 | 672 | 468 | 444 | 664 | 668 | 642 | 162 |
 | bankroll | 423.11 | 330.28 | 240.79 | 442.87 | 333.34 | 335.17 | 244.97 | 436.93 |
