@@ -24,7 +24,11 @@ file is the short version for an AI helping them.
   cent inside 10¢+ spreads and YES bids only at 20¢+. NBA and NFL were switched off with
   Go live / Stop on 16 November; NBA v9 runs once the owner presses
   `GO_LIVE` again (that starts NFL's timer too, but NFL places no new
-  orders since 19 November: `nfl_policy.NEW_ORDERS`). **You cannot
+  orders since 19 November: `nfl_policy.NEW_ORDERS`). **All three bots
+  have been stopped since 30 November – 1 December 2026** (spread maker
+  switched off, open orders cancelled); first-month live result +$3.04 on
+  1,756 contracts, and live NBA fills won 4.3 points less often than the
+  replay (RESEARCH_LOG, 19 and 24 November). **You cannot
   see the server, the account or its private journals**; only the public
   files here. Questions
   about live results go to the owner. If the owner has added the private

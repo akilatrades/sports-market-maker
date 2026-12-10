@@ -24,9 +24,12 @@ then a walkthrough with the owner.
   inside wide spreads (8¢ or more) in 61 smaller series, only before the
   event starts. A filled YES+NO pair pays $1 for less than $1; a
   one-sided fill is held to settlement.
-- **The current phase.** Since October 2026 three bots (NBA, NFL, spread)
-  trade real money under small, fixed limits. The goal is to find out
-  whether real fills earn what the replays say. Nothing is proven yet.
+- **The current phase.** From October 2026 three bots (NBA, NFL, spread)
+  traded real money under small, fixed limits. The first month broke even
+  (+$3.04 on 1,756 contracts, live), and live NBA fills won about 4 points
+  less often than the replay. All three were stopped on 30 November – 1
+  December 2026. The project now collects data and runs paper tests;
+  nothing is proven yet.
 
 ## Reading order (about an hour)
 
@@ -89,7 +92,9 @@ will run there.
 ## Current live limits
 
 These come straight from the code. If they disagree with any document, the
-code is right.
+code is right. **All bots have been stopped since 30 November – 1 December
+2026;** these are the limits they would run under if the owner restarts
+them.
 
 | Limit | NBA ([`prod_nba_auto.py`](../live/prod_nba_auto.py)) | NFL ([`nfl_policy.py`](../live/nfl_policy.py)) |
 |---|---:|---:|
