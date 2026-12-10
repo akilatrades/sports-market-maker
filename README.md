@@ -53,17 +53,25 @@ and live and simulated results are never added together.
   correcting for how many series I tested (a 10% false-discovery-rate
   check). The spread maker trades 64 of the series that passed at 8¢+
   spreads. (Simulated, in-sample.)
-- **It is live, and small on purpose.** The NBA and NFL bots have traded
-  real money since 19–20 October 2026 and the spread maker since 22
-  October. A signed NBA account audit on 21 October recorded
-  nine accepted orders, one filled order and one positively settled market.
-  That proves the plumbing works; it is **not a statistically established
-  edge**.
-- **What I am measuring now.** Whether live fills earn what the backtests
-  say. The headline number is the **live fill share**: of the contracts
-  that traded at my price while an order rested, how many I actually got
-  (the backtests assume all of them). The NBA and spread bots are each
-  judged at a checkpoint I wrote down before they went live.
+- **It traded real money for six weeks, and broke even.** The NBA and NFL
+  bots traded from 19–20 October 2026 and the spread maker from 22
+  October, under small fixed limits. In the first month (to 19 November,
+  live, after fees) the three bots made **+$3.04 on 1,756 contracts
+  (+0.2¢ each)**: NBA −$2.27, spread maker +$7.87, NFL −$2.57. None is
+  distinguishable from zero, so this is **not a statistically established
+  edge**. (A signed NBA account audit on 21 October, nine accepted orders
+  and one filled, first proved the plumbing.)
+  ([Review](RESEARCH_LOG.md#2026-11-19-one-month-live-and-spread-maker-v8-wide-spreads-only-owner-pre-registered)).
+- **Live fills were worse than the replay.** On NBA orders that filled, NO
+  won **4.3 points less often** than the replay said it would (−7.4 to
+  −1.3, 90% range), which is the cost of being filled when the other side
+  knows more. The replay's +2 to +3¢ edge is roughly cancelled by it
+  ([measurement](RESEARCH_LOG.md#2026-11-24-does-the-replay-match-live-fills-open-question-1-measured)).
+- **All three bots are stopped (30 November – 1 December 2026).** No new
+  orders are being placed. The repository keeps collecting public market
+  data and runs paper (no-money) tests: mention markets, ladder outliers,
+  a fair-value and line-movement audit, and a spread-floor shadow test.
+  Any return to live trading needs a pre-registered test that passes first.
 
 ## How to read this repo
 
@@ -279,8 +287,9 @@ No credentials are stored in this repository.
 - The NBA rule that lets orders rest until tip-off is
   not yet independently verified on a live order; the first verified NBA
   fill came from an earlier rule version.
-- Live results so far are a small pilot. Profitability and capacity are
-  unproven.
+- Live results are a six-week pilot (about $650 of contracts in the first
+  month) that broke even. Profitability and capacity are unproven, and the
+  live fill-quality gap above means the replays overstate the edge.
 
 ## About
 
