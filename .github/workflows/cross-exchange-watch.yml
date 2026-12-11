@@ -4,17 +4,25 @@ on:
     paths:
       - "live/compare_polymarket_us.py"
       - "tests/test_compare_polymarket_us.py"
+      - "research/cross_venue_*.py"
+      - "tests/test_cross_venue_lines.py"
       - ".github/workflows/cross-exchange-watch.yml"
   schedule:
     - cron: "25 */4 * * *"
   workflow_dispatch:
+    inputs:
+      capture_minutes:
+        description: "NBA line research duration (1–330 minutes). Zero runs the regular prop watch."
+        type: number
+        default: 0
 permissions:
   contents: write
-concurrency:
-  group: repo-writes
-  cancel-in-progress: false
 jobs:
   compare:
+    if: github.event_name != 'workflow_dispatch' || inputs.capture_minutes == 0
+    concurrency:
+      group: repo-writes
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -85,3 +93,49 @@ jobs:
           git commit -m "Cross-exchange public prop snapshot: $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs
           git push
+
+  capture:
+    if: github.event_name == 'workflow_dispatch' && inputs.capture_minutes > 0
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: read
+    concurrency:
+      group: cross-venue-line-capture
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Capture matched NBA lines (public GETs)
+        env:
+          CAPTURE_MINUTES: ${{ inputs.capture_minutes }}
+        run: |
+          set -euo pipefail
+          [[ "$CAPTURE_MINUTES" =~ ^[1-9][0-9]{0,2}$ ]]
+          [[ "$CAPTURE_MINUTES" -le 330 ]]
+          python -m research.cross_venue_capture \
+            --out "$RUNNER_TEMP/line-capture" --games 3 --props-per-game 1 \
+            --seconds "$((CAPTURE_MINUTES * 60))"
+      - name: Analyze synchronized quote samples
+        if: always()
+        run: |
+          set -euo pipefail
+          if [[ -f "$RUNNER_TEMP/line-capture/quotes.jsonl" && -f "$RUNNER_TEMP/line-capture/tape.jsonl" ]]; then
+            python -m research.cross_venue_line_report "$RUNNER_TEMP/line-capture" > "$RUNNER_TEMP/line-report.json"
+            jq '{contract_count, quote_status, quote_mean_latency_ms, public_prints, coverage}' \
+              "$RUNNER_TEMP/line-report.json"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nba-cross-venue-line-report
+          path: |
+            ${{ runner.temp }}/line-report.json
+            ${{ runner.temp }}/line-capture/capture_summary.json
+          if-no-files-found: ignore
+          retention-days: 7
