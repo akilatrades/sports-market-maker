@@ -1,12 +1,12 @@
 {
-  "retrieved": "2026-12-10",
+  "retrieved": "2026-12-11",
   "seasons": [
     2012,
     2026
   ],
   "last_completed_week": {
     "season": 2026,
-    "week": 13
+    "week": 14
   },
   "sources": {
     "games": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -15,12 +15,12 @@
   },
   "rows": {
     "games": 3935,
-    "player_week": 84523,
-    "injuries": 24247
+    "player_week": 84544,
+    "injuries": 24318
   },
   "sha256": {
-    "games.csv": "1ad932aa32bcacc3326c8af3f195fd7f81cf78ae1a1f40885572977100f04481",
-    "player_week.csv.gz": "c2a68ccd9afbd8e517408fdc8d2269d7bd64b052e9b9032583ea8bf2a26dfac7",
-    "injuries.csv.gz": "32bfe90777f23bb638fae62c860303d5d7a5927a7a901d624b8b1aacfcc50df9"
+    "games.csv": "6e955bea037f710004d490f0cd57ec97b8e30fe077fdc15ffdba93543b819c96",
+    "player_week.csv.gz": "31fc643b00fdd68e6350d69179cde5d0653aa5a69dfd7d7bcf61b1077f9c19fa",
+    "injuries.csv.gz": "921820413738f3c3ccc3fdf8ab58e0266e9a9505f5d4a293d6bd98a179135581"
   }
 }
