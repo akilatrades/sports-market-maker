@@ -442,3 +442,129 @@ def test_individual_book_and_trade_receipt_times_across_midnight(tmp_path, monke
     assert trade["received_at"] == "2026-11-29T00:00:02+00:00"
     assert trade["source_timestamp"] == "2026-11-28T23:59:57+00:00"
     assert trade["exchange_trade_time_provided"] is True
+
+
+def _mentions_source(monkeypatch, listing, lookups, tmp_path=None):
+    import research.live_kalshi_collector as C
+
+    monkeypatch.setattr(C, "discover_category", lambda category: listing())
+    calls = []
+
+    def get_json(path, params=None):
+        ticker = path.rsplit("/", 1)[-1]
+        calls.append(ticker)
+        return {"market": lookups[ticker]}
+
+    monkeypatch.setattr(C, "get_json", get_json)
+    state = None if tmp_path is None else tmp_path / "collector_state_mentions.json"
+    src = C.CategorySource(
+        "Mentions", 168, 0, 200, "earliest", 0, refresh_minutes=30, state_path=state
+    )
+    return C, src, calls
+
+
+def test_category_keeps_a_market_whose_event_time_moves_earlier(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+
+    now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+    call = now + timedelta(hours=27)
+    market = {
+        "ticker": "FED-X",
+        "event_ticker": "FED",
+        "status": "active",
+        "occurrence_datetime": call.isoformat(),
+        "close_time": "2027-03-31T14:00:00Z",
+    }
+    state = {"listing": [dict(market)]}
+    C, src, calls = _mentions_source(monkeypatch, lambda: state["listing"], {})
+    got, _ = src.markets(now)
+    assert [m["ticker"] for m in got] == ["FED-X"]
+    # Kalshi moves the occurrence into the past; the plain rule would drop it.
+    moved = dict(market, occurrence_datetime=(now - timedelta(hours=1)).isoformat())
+    state["listing"] = [moved]
+    got, _ = src.markets(now + timedelta(hours=1))
+    assert [m["ticker"] for m in got] == ["FED-X"]
+    assert calls == []  # still listed, so no extra lookup
+    got, _ = src.markets(call + timedelta(minutes=1))
+    assert got == [] and "FED-X" in src.awaiting
+
+
+def test_category_keeps_a_market_that_leaves_the_listing_while_open(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+
+    now = datetime(2026, 12, 2, 12, tzinfo=timezone.utc)
+    market = {
+        "ticker": "CBRL-AI",
+        "status": "active",
+        "occurrence_datetime": (now + timedelta(days=6)).isoformat(),
+        "close_time": "2027-03-31T14:00:00Z",
+    }
+    state = {"listing": [market]}
+    lookups = {"CBRL-AI": dict(market)}
+    C, src, calls = _mentions_source(monkeypatch, lambda: state["listing"], lookups)
+    src.markets(now)
+    state["listing"] = []
+    got, _ = src.markets(now + timedelta(minutes=31))
+    assert [m["ticker"] for m in got] == ["CBRL-AI"] and calls == ["CBRL-AI"]
+    got, fresh = src.markets(now + timedelta(minutes=40))  # between refreshes
+    assert [m["ticker"] for m in got] == ["CBRL-AI"] and calls == ["CBRL-AI"]
+    lookups["CBRL-AI"] = dict(market, status="closed")
+    got, _ = src.markets(now + timedelta(minutes=62))
+    assert got == [] and "CBRL-AI" in src.awaiting
+
+
+def test_category_writes_results_once_settled_and_gives_up_later(monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+
+    now = datetime(2026, 12, 3, 12, tzinfo=timezone.utc)
+    soon = {
+        "ticker": "KR-TARIFF",
+        "event_ticker": "KR",
+        "status": "active",
+        "occurrence_datetime": (now + timedelta(hours=1)).isoformat(),
+        "close_time": "2027-03-31T14:00:00Z",
+    }
+    lookups = {"KR-TARIFF": dict(soon, status="closed", result="")}
+    C, src, calls = _mentions_source(monkeypatch, lambda: [soon], lookups, tmp_path)
+    src.markets(now)
+    src.markets(now + timedelta(hours=2))
+    assert "KR-TARIFF" in src.awaiting
+    assert src.results(now + timedelta(hours=2)) == []  # not settled yet
+    assert src.results(now + timedelta(hours=2, minutes=10)) == []  # not due
+    lookups["KR-TARIFF"] = dict(soon, status="finalized", result="yes")
+    (rec,) = src.results(now + timedelta(hours=3))
+    assert rec["event_type"] == "market_result" and rec["result"] == "yes"
+    assert rec["event_id"] == "KR" and rec["result_unavailable"] is False
+    assert src.awaiting == {}
+    # State survives a restart.
+    src.awaiting["LATE"] = {"when": now, "market": {"ticker": "LATE"}}
+    src.save_state()
+    lookups["LATE"] = {"ticker": "LATE", "status": "closed", "result": ""}
+    again = C.CategorySource(
+        "Mentions",
+        168,
+        0,
+        200,
+        "earliest",
+        0,
+        state_path=tmp_path / "collector_state_mentions.json",
+    )
+    assert "LATE" in again.awaiting
+    (gave_up,) = again.results(now + timedelta(days=22))
+    assert gave_up["result_unavailable"] is True and gave_up["result"] is None
+
+
+def test_category_does_not_keep_a_tracked_market_after_it_closes(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+
+    now = datetime(2026, 12, 10, 12, tzinfo=timezone.utc)
+    market = {
+        "ticker": "COST-X",
+        "status": "active",
+        "occurrence_datetime": (now + timedelta(hours=10)).isoformat(),
+        "close_time": (now + timedelta(hours=2)).isoformat(),
+    }
+    C, src, calls = _mentions_source(monkeypatch, lambda: [market], {})
+    src.markets(now)
+    got, _ = src.markets(now + timedelta(hours=3))
+    assert got == [] and "COST-X" in src.awaiting
