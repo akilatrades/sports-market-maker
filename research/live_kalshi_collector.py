@@ -287,11 +287,37 @@ def discover_category(category: str, max_pages: int = 200) -> list[dict]:
     return list(found.values())
 
 
+RESULT_GIVE_UP = timedelta(days=21)
+MAX_RESULT_LOOKUPS = 300
+
+
+def result_record(market: dict, observed_at: str, final: bool) -> dict:
+    ticker = market.get("ticker", "")
+    return {
+        "event_id": market.get("event_ticker", ticker),
+        "market_id": ticker,
+        "event_type": "market_result",
+        "source_timestamp": observed_at,
+        "source": "kalshi_public_rest",
+        "status": market.get("status"),
+        "result": market.get("result") if final else None,
+        "result_unavailable": not final,
+        "settlement_value_dollars": market.get(
+            "settlement_value_dollars", market.get("settlement_value")
+        ),
+        "expiration_value": market.get("expiration_value"),
+        "settlement_ts": market.get("settlement_ts"),
+        "close_time": market.get("close_time"),
+        "occurrence_datetime": market.get("occurrence_datetime"),
+        "raw_ticker": ticker,
+    }
+
+
 class CategorySource:
     """Cache open candidates, select by the existing event clock each cycle."""
 
     def __init__(self, category, within_hours, in_game_hours, cap, rule, offset_hours,
-                 refresh_minutes=30, horizon_hours=48):  # fmt: skip
+                 refresh_minutes=30, horizon_hours=48, state_path=None):  # fmt: skip
         self.category, self.within, self.in_game, self.cap = (
             category,
             within_hours,
@@ -305,6 +331,119 @@ class CategorySource:
         self.candidates: list[dict] = []
         self.last: datetime | None = None
         self.day = None
+        # Once selected, a market is recorded until the event time first seen
+        # for it, even if Kalshi later moves that time earlier or the market
+        # drops out of the event listing; afterwards it waits for its result.
+        self.tracked: dict[str, dict] = {}
+        self.awaiting: dict[str, dict] = {}
+        self.last_results: datetime | None = None
+        self.state_path = Path(state_path) if state_path else None
+        self.load_state()
+
+    def load_state(self) -> None:
+        if self.state_path is None or not self.state_path.exists():
+            return
+        try:
+            raw = json.loads(self.state_path.read_text())
+            for name in ("tracked", "awaiting"):
+                for ticker, info in raw.get(name, {}).items():
+                    when = datetime.fromisoformat(info["when"])
+                    getattr(self, name)[ticker] = {
+                        "when": when,
+                        "market": info["market"],
+                    }
+        except Exception as exc:  # noqa: BLE001 - start empty rather than stop
+            print(f"[warn] collector state {self.state_path} unreadable: {exc}")
+            self.tracked, self.awaiting = {}, {}
+
+    def save_state(self) -> None:
+        if self.state_path is None:
+            return
+        raw = {
+            name: {
+                t: {"when": i["when"].isoformat(), "market": i["market"]}
+                for t, i in getattr(self, name).items()
+            }
+            for name in ("tracked", "awaiting")
+        }
+        tmp = self.state_path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(raw))
+        os.replace(tmp, self.state_path)
+
+    def until(self, market: dict) -> datetime | None:
+        tip = event_time(market, self.rule, self.offset)
+        return None if tip is None else tip + timedelta(hours=self.in_game)
+
+    def lookup(self, ticker: str) -> dict | None:
+        try:
+            return get_json(f"/markets/{ticker}").get("market")
+        except Exception as exc:  # noqa: BLE001 - try again next refresh
+            print(f"[warn] market {ticker} lookup failed: {exc}")
+            return None
+
+    def track(self, keep: list[dict], now: datetime, fresh: bool) -> list[dict]:
+        """Add selected markets to the tracked set; return tracked markets the
+        selection dropped before their first-seen event time."""
+        for m in keep:
+            until = self.until(m)
+            if until is None:
+                continue
+            old = self.tracked.get(m["ticker"])
+            if old is not None:
+                until = max(until, old["when"])
+            self.tracked[m["ticker"]] = {"when": until, "market": m}
+        chosen = {m["ticker"] for m in keep}
+        listed = {m["ticker"]: m for m in self.candidates if m.get("ticker")}
+        extra = []
+        for ticker, info in list(self.tracked.items()):
+            if ticker in chosen:
+                continue
+            if now > info["when"]:
+                self.awaiting.setdefault(
+                    ticker, {"when": now, "market": info["market"]}
+                )
+                del self.tracked[ticker]
+                continue
+            market = listed.get(ticker)
+            if market is None and fresh:
+                market = self.lookup(ticker)
+            market = market or info["market"]
+            close = _parse(market.get("close_time"))
+            if market.get("status") not in ("active", "open") or (
+                close is not None and close <= now
+            ):
+                self.awaiting.setdefault(ticker, {"when": now, "market": market})
+                del self.tracked[ticker]
+                continue
+            if fresh:
+                print(
+                    f"keeping {ticker} until {info['when'].isoformat()}: dropped by "
+                    f"selection (event time now {self.until(market)}, "
+                    f"listed {ticker in listed})"
+                )
+            info["market"] = market
+            extra.append(market)
+        return extra
+
+    def results(self, now: datetime) -> list[dict]:
+        """Result records for markets whose event has passed, checked once a
+        refresh. Gives up (and says so) after RESULT_GIVE_UP."""
+        if not self.awaiting or (
+            self.last_results is not None and now - self.last_results < self.refresh
+        ):
+            return []
+        self.last_results = now
+        out = []
+        for ticker, info in list(self.awaiting.items())[:MAX_RESULT_LOOKUPS]:
+            market = self.lookup(ticker)
+            if market is None:
+                continue
+            final = str(market.get("result") or "").lower() in ("yes", "no")
+            if final or now - info["when"] > RESULT_GIVE_UP:
+                out.append(result_record(market, now_iso(), final))
+                del self.awaiting[ticker]
+        self.save_state()
+        return out
 
     def due(self, now: datetime) -> bool:
         return self.last is None or now - self.last >= self.refresh
@@ -331,6 +470,9 @@ class CategorySource:
             self.rule,
             self.offset,
         )
+        keep = keep + self.track(keep, now, fresh)
+        if fresh:
+            self.save_state()
         old = {m["ticker"] for m in self.chosen}
         new = {m["ticker"] for m in keep}
         fresh = fresh or bool(new - old) or self.day != now.date()
@@ -614,6 +756,10 @@ def main() -> None:
             args.event_offset_hours,
             args.refresh_minutes,
             args.close_horizon_hours,
+            state_path=os.path.join(
+                os.path.dirname(args.output) or ".",
+                f"collector_state_{args.category.casefold()}.json",
+            ),
         )
         if args.category
         else None
@@ -659,6 +805,18 @@ def main() -> None:
         )
         stats["errors"] += discovery_errors
         stats["discovery_errors"] = discovery_errors
+        if source is not None:
+            now = datetime.now(timezone.utc)
+            try:
+                finished = source.results(now)
+                if finished:
+                    stats["records"] += append_records(
+                        dated(args.output, now), finished
+                    )
+                stats["results"] = len(finished)
+            except Exception as exc:  # noqa: BLE001 - retried next refresh
+                print(f"[warn] result check failed: {exc}")
+                stats["errors"] += 1
         cycle += 1
         if len(seen) > 300_000:  # bounded memory on a small server
             seen.clear()
