@@ -1,63 +1,63 @@
 {
- "updated_utc": "2026-12-13T04:53+00:00",
+ "updated_utc": "2026-12-13T05:53+00:00",
  "kind": "PAPER (no orders sent); 1 contract per order; fills from public trades",
  "series": {
   "KXNBAPTS": {
-   "open": 113,
-   "fitted_strikes": 16,
-   "ladders": 4,
-   "posted_outlier": 0,
-   "posted_control": 7
+   "open": 173,
+   "fitted_strikes": 99,
+   "ladders": 24,
+   "posted_outlier": 1,
+   "posted_control": 68
   },
   "KXNBAREB": {
-   "open": 138,
-   "fitted_strikes": 26,
-   "ladders": 6,
-   "posted_outlier": 0,
-   "posted_control": 13
+   "open": 223,
+   "fitted_strikes": 190,
+   "ladders": 45,
+   "posted_outlier": 6,
+   "posted_control": 81
   },
   "KXNBAAST": {
-   "open": 96,
-   "fitted_strikes": 12,
-   "ladders": 3,
-   "posted_outlier": 2,
-   "posted_control": 4
+   "open": 193,
+   "fitted_strikes": 106,
+   "ladders": 26,
+   "posted_outlier": 3,
+   "posted_control": 51
   },
   "KXNBA3PT": {
-   "open": 150,
-   "fitted_strikes": 25,
-   "ladders": 5,
-   "posted_outlier": 2,
-   "posted_control": 11
+   "open": 200,
+   "fitted_strikes": 200,
+   "ladders": 41,
+   "posted_outlier": 11,
+   "posted_control": 90
   }
  },
  "state": "collecting",
  "primary_queue_5": {
-  "fills": 58,
+  "fills": 60,
   "games": 38,
-  "cents": -7.07,
-  "t": -1.19,
-  "cents_after_haircut": -9.07,
-  "t_after_haircut": -1.52
+  "cents": -5.08,
+  "t": -0.87,
+  "cents_after_haircut": -7.08,
+  "t_after_haircut": -1.22
  },
  "outlier_first_in_line": {
-  "fills": 65,
+  "fills": 68,
   "games": 43,
-  "cents": -7.95,
-  "t": -1.45,
-  "cents_after_haircut": -9.95,
-  "t_after_haircut": -1.81
+  "cents": -4.94,
+  "t": -0.87,
+  "cents_after_haircut": -6.94,
+  "t_after_haircut": -1.23
  },
  "control_queue_5": {
-  "fills": 480,
-  "games": 89,
-  "cents": -2.85,
-  "t": -1.35,
-  "cents_after_haircut": -4.85,
-  "t_after_haircut": -2.3
+  "fills": 487,
+  "games": 91,
+  "cents": -2.83,
+  "t": -1.36,
+  "cents_after_haircut": -4.83,
+  "t_after_haircut": -2.33
  },
  "orders": {
-  "control": 11162,
-  "outlier": 1808
+  "control": 11452,
+  "outlier": 1829
  }
 }
