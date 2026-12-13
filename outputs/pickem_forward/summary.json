@@ -1,99 +1,99 @@
 {
  "status": "forward check; live lines, public results; not a forecast",
  "counted_from": "2026-11-24",
- "picks_made": 7084,
- "picks_made_at_the_bar": 320,
+ "picks_made": 7216,
+ "picks_made_at_the_bar": 325,
  "results": {
-  "win": 3140,
-  "loss": 3097,
-  "pending": 676,
-  "tie": 116,
-  "void": 55
+  "win": 3378,
+  "loss": 3346,
+  "pending": 311,
+  "tie": 122,
+  "void": 59
  },
  "primary": {
-  "picks": 266,
+  "picks": 286,
   "bar": 0.54,
   "break_even": 0.5421,
-  "win_rate": 0.5113,
-  "over_break_even": -0.0308,
-  "t": -0.85,
-  "status": "first look done (266 of 600)"
+  "win_rate": 0.5105,
+  "over_break_even": -0.0316,
+  "t": -0.92,
+  "status": "first look done (286 of 600)"
  },
  "primary_3_or_more_books": {
-  "picks": 210,
+  "picks": 223,
   "bar": 0.54,
   "break_even": 0.5421,
-  "win_rate": 0.5095,
-  "over_break_even": -0.0326,
-  "t": -0.84,
-  "status": "first look done (210 of 600)"
+  "win_rate": 0.5067,
+  "over_break_even": -0.0354,
+  "t": -0.95,
+  "status": "first look done (223 of 600)"
  },
  "calibration_all_picks": {
-  "picks": 6237,
-  "games": 122,
-  "win_rate": 0.5034,
+  "picks": 6724,
+  "games": 132,
+  "win_rate": 0.5024,
   "stated_chance": 0.5159,
-  "won_less_stated": -0.0125,
-  "t": -1.62
+  "won_less_stated": -0.0135,
+  "t": -1.82
  },
  "by_stated_chance": {
   "under 52%": {
-   "picks": 4285,
-   "games": 122,
-   "win_rate": 0.4964,
+   "picks": 4629,
+   "games": 132,
+   "win_rate": 0.4954,
    "stated_chance": 0.5093,
-   "won_less_stated": -0.0129,
-   "t": -1.35
+   "won_less_stated": -0.0139,
+   "t": -1.51
   },
   "52 to 53%": {
-   "picks": 1236,
-   "games": 121,
-   "win_rate": 0.5089,
+   "picks": 1330,
+   "games": 131,
+   "win_rate": 0.5075,
    "stated_chance": 0.5245,
-   "won_less_stated": -0.0156,
-   "t": -1.0
+   "won_less_stated": -0.017,
+   "t": -1.14
   },
   "53 to 54%": {
-   "picks": 450,
-   "games": 112,
+   "picks": 479,
+   "games": 121,
    "win_rate": 0.5511,
    "stated_chance": 0.5339,
-   "won_less_stated": 0.0172,
-   "t": 0.6
+   "won_less_stated": 0.0173,
+   "t": 0.63
   },
   "54 to 55%": {
-   "picks": 148,
-   "games": 83,
-   "win_rate": 0.5135,
+   "picks": 157,
+   "games": 89,
+   "win_rate": 0.5159,
    "stated_chance": 0.5441,
-   "won_less_stated": -0.0306,
-   "t": -0.67
+   "won_less_stated": -0.0282,
+   "t": -0.64
   },
   "55% or more": {
-   "picks": 118,
-   "games": 67,
-   "win_rate": 0.5085,
-   "stated_chance": 0.5641,
-   "won_less_stated": -0.0556,
-   "t": -1.01
+   "picks": 129,
+   "games": 72,
+   "win_rate": 0.5039,
+   "stated_chance": 0.5632,
+   "won_less_stated": -0.0593,
+   "t": -1.16
   }
  },
  "by_app": {
   "PrizePicks": {
-   "picks": 3989,
-   "games": 122,
-   "win_rate": 0.5049,
-   "stated_chance": 0.5167,
-   "won_less_stated": -0.0118,
-   "t": -1.54
+   "picks": 4296,
+   "games": 132,
+   "win_rate": 0.5054,
+   "stated_chance": 0.5166,
+   "won_less_stated": -0.0113,
+   "t": -1.55
   },
   "Underdog": {
-   "picks": 2248,
-   "games": 113,
-   "win_rate": 0.5009,
-   "stated_chance": 0.5147,
-   "won_less_stated": -0.0138,
-   "t": -1.32
+   "picks": 2428,
+   "games": 123,
+   "win_rate": 0.4971,
+   "stated_chance": 0.5146,
+   "won_less_stated": -0.0175,
+   "t": -1.72
   }
  },
  "before_the_plan_not_tested": {
