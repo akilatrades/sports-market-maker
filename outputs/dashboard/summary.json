@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T05:09+00:00",
+ "updated_utc": "2026-12-13T05:49+00:00",
  "paper": {
   "ledgers": [
    {
@@ -3087,7 +3087,7 @@
   "90": 19
  },
  "live": {
-  "run_utc": "2026-12-12T13:39+00:00",
+  "run_utc": "2026-12-13T05:49+00:00",
   "mode": "dry",
   "env": "prod",
   "rule": "no_seller_bookline",
@@ -3097,7 +3097,7 @@
   "pilot_day_cap": null,
   "pilot_total_cap": null,
   "bankroll": 250.0,
-  "injury_cancels": 0,
+  "injury_cancels": 3,
   "candidates": 0,
   "placed": 0,
   "rejected": 0,
@@ -3105,8 +3105,8 @@
   "open_exposure": 0.0,
   "orders_by_status": {
    "rejected": 13426,
-   "cancelled": 2197,
-   "dry": 160
+   "cancelled": 2200,
+   "dry": 157
   },
   "dollars_resting": 0.0
  },
