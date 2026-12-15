@@ -465,17 +465,17 @@
       ]
     }
   },
-  "generated_at": "2026-12-15T10:15:26.082812+00:00",
+  "generated_at": "2026-12-15T12:09:15.658387+00:00",
   "input_quality": {
     "issues": {
-      "fresh_two_book_consensus_missing": 380,
+      "fresh_two_book_consensus_missing": 382,
       "fully_verified_rows": 0,
-      "lineup_unverified": 380,
+      "lineup_unverified": 382,
       "reported_injury_status": 17,
-      "tonight_minutes_unverified": 380
+      "tonight_minutes_unverified": 382
     },
     "meaning": "Freshly generated predictions do not establish confirmed lineups or tonight-specific minutes. Missing inputs remain unverified.",
-    "rows": 380
+    "rows": 382
   },
   "next_requirements": [
     "Fresh prospective games under the fixed equal-size protocol.",
