@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T11:51+00:00",
+ "updated_utc": "2026-12-15T11:57+00:00",
  "paper": {
   "ledgers": [
    {
@@ -94,39 +94,39 @@
    },
    {
     "ledger": "KXITFMATCH",
-    "orders": 3585,
-    "open": 12,
-    "fill_rate": 0.7248810523369718,
-    "fills": 2590,
-    "contracts": 23197,
-    "profit": -325.03,
-    "cents_per_contract": -0.96,
-    "cents_weighted": -1.4,
+    "orders": 3622,
+    "open": 47,
+    "fill_rate": 0.7247552447552448,
+    "fills": 2591,
+    "contracts": 23199,
+    "profit": -326.26,
+    "cents_per_contract": -0.98,
+    "cents_weighted": -1.41,
     "se_cents": 0.37,
-    "t": -2.56,
-    "hit_rate": 0.485,
+    "t": -2.62,
+    "hit_rate": 0.484,
     "max_drawdown": 361.03,
     "days": 60,
-    "bankroll": 174.97,
+    "bankroll": 173.74,
     "group": "other markets (model-free unless +model)",
     "backtest_cents": 4.62
    },
    {
     "ledger": "KXITFMATCH+no30",
-    "orders": 2925,
-    "open": 16,
-    "fill_rate": 0.7411481608800276,
-    "fills": 2156,
-    "contracts": 12846,
-    "profit": -215.08,
-    "cents_per_contract": -1.14,
-    "cents_weighted": -1.67,
-    "se_cents": 0.62,
-    "t": -1.83,
+    "orders": 2958,
+    "open": 47,
+    "fill_rate": 0.7409824802473377,
+    "fills": 2157,
+    "contracts": 12850,
+    "profit": -217.54,
+    "cents_per_contract": -1.17,
+    "cents_weighted": -1.69,
+    "se_cents": 0.63,
+    "t": -1.88,
     "hit_rate": 0.636,
     "max_drawdown": 310.8,
     "days": 59,
-    "bankroll": 284.92,
+    "bankroll": 282.46,
     "group": "other markets (model-free unless +model)",
     "backtest_cents": 4.62
    },
@@ -797,10 +797,10 @@
    {
     "ledger": "KXITFMATCH",
     "day": "2026-12-14",
-    "profit": -0.09,
-    "fills": 6,
-    "contracts": 9,
-    "expected": 0.42
+    "profit": -1.32,
+    "fills": 7,
+    "contracts": 11,
+    "expected": 0.51
    },
    {
     "ledger": "KXITFMATCH+no30",
@@ -1269,10 +1269,10 @@
    {
     "ledger": "KXITFMATCH+no30",
     "day": "2026-12-14",
-    "profit": -0.09,
-    "fills": 6,
-    "contracts": 16,
-    "expected": 0.74
+    "profit": -2.55,
+    "fills": 7,
+    "contracts": 20,
+    "expected": 0.92
    },
    {
     "ledger": "KXLALIGASPREAD",
@@ -3147,8 +3147,8 @@
     "expected": 7.42
    }
   ],
-  "total_profit": -1411.73,
-  "total_fills": 8215,
+  "total_profit": -1415.42,
+  "total_fills": 8217,
   "best": "KXUCLCORNERS",
   "worst": "KXNCAAMB1HSPREAD"
  },
@@ -3156,7 +3156,7 @@
   "-100": 105,
   "-90": 212,
   "-80": 369,
-  "-70": 559,
+  "-70": 561,
   "-60": 694,
   "-50": 927,
   "-40": 1036,
