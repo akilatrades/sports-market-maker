@@ -4,7 +4,7 @@ One $500 paper bankroll per series; rule in kalshi/paper_markets.py. Series mark
 
 | Series | Orders | Open | Fill rate | Fills settled | ¢/contract | t | Bankroll |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| KXITFMATCH | 3727 | 48 | 71% | 2626 | -0.97 | -2.57 | $175.31 |
+| KXITFMATCH | 3757 | 41 | 71% | 2640 | -0.91 | -2.42 | $176.21 |
 | KXNASCARRACE | 295 | 0 | 72% | 213 | -0.22 | -0.45 | $499.77 |
 | KXLIGAMXSPREAD | 352 | 0 | 57% | 201 | -3.86 | -0.96 | $457.92 |
 | KXLALIGASPREAD | 269 | 0 | 47% | 126 | -2.12 | -0.44 | $471.01 |
@@ -20,4 +20,4 @@ One $500 paper bankroll per series; rule in kalshi/paper_markets.py. Series mark
 | KXNASCARTOP10 | 367 | 0 | 73% | 268 | 2.8 | 1.82 | $470.28 |
 | KXNFLANYTD+model | 0 | 0 |  | 0 |  |  | $500.00 |
 | KXNFLRECYDS+model | 1530 | 0 | 50% | 770 | -4.77 | -1.66 | $201.67 |
-| KXITFMATCH+no30 | 3033 | 39 | 73% | 2195 | -1.18 | -1.9 | $274.10 |
+| KXITFMATCH+no30 | 3051 | 33 | 73% | 2206 | -1.08 | -1.74 | $281.33 |
