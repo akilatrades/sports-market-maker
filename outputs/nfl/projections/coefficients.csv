@@ -1,11 +1,11 @@
 stat,feature,coefficient
 receiving_yards,log expected targets,0.7065
 receiving_yards,log yards per target,0.4433
-receiving_yards,log implied team points,0.3601
-receiving_yards,win probability,-0.1088
+receiving_yards,log implied team points,0.36
+receiving_yards,win probability,-0.1087
 receiving_yards,is TE,-0.0416
 receiving_yards,is RB,-0.1137
-receiving_yards,is RB x win probability,-0.0561
+receiving_yards,is RB x win probability,-0.056
 receiving_yards,log games played,-0.0409
 receiving_yards,log recent receiving yards,0.252
 receiving_yards,log opponent pass yards allowed,0.2025
@@ -13,9 +13,9 @@ receiving_yards,"teammates out, same position: targets to redistribute",1.0251
 receiving_yards,"teammates out, other positions: targets to redistribute",0.3095
 receptions,log expected targets,0.5172
 receptions,log catch rate,0.3168
-receptions,log implied team points,0.1846
+receptions,log implied team points,0.1847
 receptions,win probability,-0.1058
-receptions,is TE,0.0264
+receptions,is TE,0.0265
 receptions,is RB,0.0562
 receptions,is RB x win probability,-0.0871
 receptions,log recent receptions,0.5128
