@@ -1,63 +1,63 @@
 {
- "updated_utc": "2026-12-18T02:33+00:00",
+ "updated_utc": "2026-12-18T03:33+00:00",
  "kind": "PAPER (no orders sent); 1 contract per order; fills from public trades",
  "series": {
   "KXNBAPTS": {
-   "open": 216,
-   "fitted_strikes": 74,
-   "ladders": 18,
-   "posted_outlier": 0,
-   "posted_control": 37
+   "open": 275,
+   "fitted_strikes": 149,
+   "ladders": 36,
+   "posted_outlier": 1,
+   "posted_control": 52
   },
   "KXNBAREB": {
-   "open": 288,
-   "fitted_strikes": 119,
-   "ladders": 28,
+   "open": 335,
+   "fitted_strikes": 250,
+   "ladders": 59,
    "posted_outlier": 1,
-   "posted_control": 28
+   "posted_control": 59
   },
   "KXNBAAST": {
-   "open": 234,
-   "fitted_strikes": 62,
-   "ladders": 15,
+   "open": 255,
+   "fitted_strikes": 115,
+   "ladders": 28,
    "posted_outlier": 0,
-   "posted_control": 15
+   "posted_control": 33
   },
   "KXNBA3PT": {
-   "open": 257,
-   "fitted_strikes": 121,
-   "ladders": 25,
-   "posted_outlier": 2,
-   "posted_control": 50
+   "open": 300,
+   "fitted_strikes": 240,
+   "ladders": 49,
+   "posted_outlier": 7,
+   "posted_control": 63
   }
  },
  "state": "collecting",
  "primary_queue_5": {
-  "fills": 74,
-  "games": 51,
-  "cents": -4.07,
-  "t": -0.76,
-  "cents_after_haircut": -6.07,
-  "t_after_haircut": -1.13
+  "fills": 75,
+  "games": 52,
+  "cents": -4.68,
+  "t": -0.88,
+  "cents_after_haircut": -6.68,
+  "t_after_haircut": -1.26
  },
  "outlier_first_in_line": {
-  "fills": 86,
-  "games": 58,
-  "cents": -4.42,
-  "t": -0.89,
-  "cents_after_haircut": -6.42,
-  "t_after_haircut": -1.29
+  "fills": 87,
+  "games": 59,
+  "cents": -4.95,
+  "t": -1.0,
+  "cents_after_haircut": -6.95,
+  "t_after_haircut": -1.4
  },
  "control_queue_5": {
-  "fills": 686,
-  "games": 125,
+  "fills": 695,
+  "games": 126,
   "cents": -2.87,
-  "t": -1.51,
+  "t": -1.52,
   "cents_after_haircut": -4.87,
-  "t_after_haircut": -2.56
+  "t_after_haircut": -2.58
  },
  "orders": {
-  "control": 15644,
-  "outlier": 2074
+  "control": 15851,
+  "outlier": 2083
  }
 }
