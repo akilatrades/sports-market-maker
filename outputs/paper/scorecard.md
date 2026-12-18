@@ -5,14 +5,14 @@ It goes to real money only after the test in RESEARCH_LOG.md is met.
 
 | Measure | Value |
 |---|---:|
-| positions | 2840 |
-| open | 66 |
-| games | 281 |
-| profit dollars | -383.62 |
-| risked dollars | 8717.15 |
-| return per dollar pct | -4.4 |
-| cents per contract | -2.32 |
+| positions | 2906 |
+| open | 0 |
+| games | 284 |
+| profit dollars | -367.34 |
+| risked dollars | 8780.87 |
+| return per dollar pct | -4.18 |
+| cents per contract | -2.29 |
 | t | -2.58 |
-| bankroll | 116.38 |
+| bankroll | 132.66 |
 | players who sat | 17 |
-| updated utc | 2026-12-18T00:56+00:00 |
+| updated utc | 2026-12-18T17:48+00:00 |
