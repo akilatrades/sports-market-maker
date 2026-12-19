@@ -1,12 +1,12 @@
 # Live trader
 
-Updated 2026-12-19 19:00 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
+Updated 2026-12-19 21:59 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
 
 | Status | Orders | Dollars |
 |---|---:|---:|
-| cancelled | 2333 | $5,173.02 |
-| dry | 131 | $285.71 |
-| rejected | 13870 | $29,499.75 |
+| cancelled | 2340 | $5,189.00 |
+| dry | 142 | $311.54 |
+| rejected | 13962 | $29,696.69 |
 
 Rejections:
 
@@ -32,6 +32,7 @@ Rejections:
 - 6 orders already in game 401909962: 143
 - 6 orders already in game 401909940: 139
 - 6 orders already in game 401909965: 138
+- 6 orders already in game 401910146: 136
 - 6 orders already in game 401909859: 133
 - 6 orders already in game 401909893: 131
 - 6 orders already in game 401909895: 129
@@ -62,7 +63,6 @@ Rejections:
 - 6 orders already in game 401909936: 93
 - 6 orders already in game 401909850: 92
 - 6 orders already in game 401909961: 92
-- 6 orders already in game 401910146: 92
 - 6 orders already in game 401909979: 91
 - 6 orders already in game 401909847: 90
 - 6 orders already in game 401909837: 89
@@ -74,6 +74,7 @@ Rejections:
 - 6 orders already in game 401909843: 85
 - 6 orders already in game 401909943: 82
 - 6 orders already in game 401909978: 82
+- 6 orders already in game 401910147: 82
 - 6 orders already in game 401909879: 81
 - 6 orders already in game 401909088: 80
 - 6 orders already in game 401909935: 79
@@ -89,7 +90,6 @@ Rejections:
 - 6 orders already in game 401909323: 70
 - 6 orders already in game 401909982: 69
 - 6 orders already in game 401909316: 69
-- 6 orders already in game 401910147: 69
 - 6 orders already in game 401909991: 68
 - 6 orders already in game 401910048: 65
 - 6 orders already in game 401910025: 64
@@ -125,6 +125,7 @@ Rejections:
 - 6 orders already in game 401909285: 36
 - 6 orders already in game 401909838: 35
 - 6 orders already in game 401909906: 35
+- 6 orders already in game 401910148: 35
 - 6 orders already in game 401909845: 31
 - 6 orders already in game 401909292: 30
 - 6 orders already in game 401910089: 30
