@@ -61,7 +61,10 @@
 | Sat 8:00 PM | Norman Powell | NO 20+ points | 40¢ | 48% | 7¢ | 3 | $1.26 | paper |
 | Sat 8:00 PM | Santi Aldama | NO 2+ assists | 37¢ | 45% | 6¢ | 3 | $1.16 | paper |
 | Sat 9:00 PM | Austin Reaves | YES 30+ points | 43¢ | 62% | 18¢ | 2 | $0.90 | paper |
+| Sat 9:00 PM | Cameron Johnson | YES 2+ assists | 63¢ | 70% | 5¢ | 1 | $0.65 | paper |
 | Sat 9:00 PM | Collin Sexton | NO 4+ assists | 61¢ | 69% | 7¢ | 2 | $1.26 | paper |
+| Sat 9:00 PM | Collin Sexton | NO 2+ threes | 46¢ | 65% | 17¢ | 2 | $0.96 | paper |
+| Sat 9:00 PM | Collin Sexton | NO 15+ points | 55¢ | 63% | 6¢ | 2 | $1.14 | paper |
 | Sat 9:00 PM | Derrick Jones Jr. | YES 4+ rebounds | 47¢ | 55% | 7¢ | 2 | $0.98 | paper |
 | Sat 9:00 PM | Derrick Jones Jr. | YES 10+ points | 38¢ | 46% | 6¢ | 3 | $1.19 | paper |
 | Sat 9:00 PM | Jamal Murray | NO 6+ assists | 46¢ | 57% | 9¢ | 2 | $0.96 | paper |
