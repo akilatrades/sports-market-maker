@@ -1,12 +1,12 @@
 {
  "status": "forward check; live lines, public results; not a forecast",
  "counted_from": "2026-11-24",
- "picks_made": 10235,
- "picks_made_at_the_bar": 485,
+ "picks_made": 10299,
+ "picks_made_at_the_bar": 486,
  "results": {
   "win": 4892,
   "loss": 4617,
-  "pending": 424,
+  "pending": 488,
   "tie": 182,
   "void": 120
  },
@@ -38,20 +38,20 @@
  },
  "by_stated_chance": {
   "under 52%": {
-   "picks": 6433,
+   "picks": 6432,
    "games": 188,
-   "win_rate": 0.5099,
+   "win_rate": 0.51,
    "stated_chance": 0.5094,
-   "won_less_stated": 0.0005,
-   "t": 0.07
+   "won_less_stated": 0.0006,
+   "t": 0.08
   },
   "52 to 53%": {
-   "picks": 1936,
+   "picks": 1937,
    "games": 187,
-   "win_rate": 0.5088,
+   "win_rate": 0.5085,
    "stated_chance": 0.5245,
-   "won_less_stated": -0.0157,
-   "t": -1.28
+   "won_less_stated": -0.016,
+   "t": -1.31
   },
   "53 to 54%": {
    "picks": 721,
