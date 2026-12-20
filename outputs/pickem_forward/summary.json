@@ -4,8 +4,8 @@
  "picks_made": 10369,
  "picks_made_at_the_bar": 489,
  "results": {
-  "win": 4892,
-  "loss": 4617,
+  "win": 4891,
+  "loss": 4618,
   "pending": 558,
   "tie": 182,
   "void": 120
@@ -31,19 +31,19 @@
  "calibration_all_picks": {
   "picks": 9509,
   "games": 188,
-  "win_rate": 0.5145,
+  "win_rate": 0.5144,
   "stated_chance": 0.5162,
-  "won_less_stated": -0.0018,
-  "t": -0.28
+  "won_less_stated": -0.0019,
+  "t": -0.3
  },
  "by_stated_chance": {
   "under 52%": {
    "picks": 6432,
    "games": 188,
-   "win_rate": 0.51,
+   "win_rate": 0.5098,
    "stated_chance": 0.5094,
-   "won_less_stated": 0.0006,
-   "t": 0.08
+   "won_less_stated": 0.0004,
+   "t": 0.06
   },
   "52 to 53%": {
    "picks": 1937,
@@ -82,10 +82,10 @@
   "PrizePicks": {
    "picks": 6067,
    "games": 188,
-   "win_rate": 0.5159,
+   "win_rate": 0.5157,
    "stated_chance": 0.5171,
-   "won_less_stated": -0.0012,
-   "t": -0.19
+   "won_less_stated": -0.0014,
+   "t": -0.22
   },
   "Underdog": {
    "picks": 3442,
