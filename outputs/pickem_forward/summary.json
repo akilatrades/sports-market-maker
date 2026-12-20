@@ -1,12 +1,12 @@
 {
  "status": "forward check; live lines, public results; not a forecast",
  "counted_from": "2026-11-24",
- "picks_made": 10316,
- "picks_made_at_the_bar": 485,
+ "picks_made": 10369,
+ "picks_made_at_the_bar": 489,
  "results": {
-  "win": 4893,
-  "loss": 4616,
-  "pending": 505,
+  "win": 4892,
+  "loss": 4617,
+  "pending": 558,
   "tie": 182,
   "void": 120
  },
@@ -31,27 +31,27 @@
  "calibration_all_picks": {
   "picks": 9509,
   "games": 188,
-  "win_rate": 0.5146,
+  "win_rate": 0.5145,
   "stated_chance": 0.5162,
-  "won_less_stated": -0.0017,
-  "t": -0.27
+  "won_less_stated": -0.0018,
+  "t": -0.28
  },
  "by_stated_chance": {
   "under 52%": {
-   "picks": 6433,
+   "picks": 6432,
    "games": 188,
    "win_rate": 0.51,
    "stated_chance": 0.5094,
-   "won_less_stated": 0.0007,
-   "t": 0.09
+   "won_less_stated": 0.0006,
+   "t": 0.08
   },
   "52 to 53%": {
-   "picks": 1936,
+   "picks": 1937,
    "games": 187,
-   "win_rate": 0.5088,
+   "win_rate": 0.5085,
    "stated_chance": 0.5245,
-   "won_less_stated": -0.0157,
-   "t": -1.28
+   "won_less_stated": -0.016,
+   "t": -1.31
   },
   "53 to 54%": {
    "picks": 721,
@@ -82,10 +82,10 @@
   "PrizePicks": {
    "picks": 6067,
    "games": 188,
-   "win_rate": 0.5161,
+   "win_rate": 0.5159,
    "stated_chance": 0.5171,
-   "won_less_stated": -0.001,
-   "t": -0.17
+   "won_less_stated": -0.0012,
+   "t": -0.19
   },
   "Underdog": {
    "picks": 3442,
