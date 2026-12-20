@@ -1,11 +1,11 @@
 # Live trader
 
-Updated 2026-12-18 10:50 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
+Updated 2026-12-20 17:36 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
 
 | Status | Orders | Dollars |
 |---|---:|---:|
-| dry | 737 | $1,601.48 |
-| rejected | 3886 | $8,073.38 |
+| dry | 755 | $1,642.55 |
+| rejected | 4060 | $8,443.70 |
 
 Rejections:
 
@@ -30,15 +30,18 @@ Rejections:
 - 6 orders already in game 26NOV22MINSF: 70
 - 6 orders already in game 26NOV08HOULAC: 69
 - 6 orders already in game 26NOV19INDHOU: 69
+- 6 orders already in game 26DEC20DALLAR: 67
 - 6 orders already in game 26NOV02CHISEA: 66
 - 6 orders already in game 26NOV01KCDEN: 62
 - 6 orders already in game 26OCT25INDMIN: 61
 - 6 orders already in game 26NOV01PHIWAS: 61
 - 6 orders already in game 26DEC17SFLAC: 60
+- 6 orders already in game 26DEC20NYJARI: 60
 - 6 orders already in game 26NOV15SFDAL: 56
 - 6 orders already in game 26NOV08ARISEA: 51
 - 6 orders already in game 26NOV26KCBUF: 50
 - 6 orders already in game 26NOV29LVCLE: 48
+- 6 orders already in game 26DEC20DENLV: 47
 - 6 orders already in game 26NOV05JACBAL: 46
 - 6 orders already in game 26OCT18ARILAR: 45
 - 6 orders already in game 26OCT25SFATL: 41
