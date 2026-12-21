@@ -1,6 +1,6 @@
 # Bet card, 2026-12-20
 
-**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $113.70.
+**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $114.30.
 
 | Tip-off (ET) | Player | Bet | Price | Model | Edge | Contracts | Risk | Mode |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -77,3 +77,25 @@
 | Sun 8:00 PM | Paul George | NO 2+ assists | 14¢ | 25% | 10¢ | 8 | $1.19 | paper |
 | Sun 8:00 PM | Tyler Herro | NO 25+ points | 66¢ | 79% | 12¢ | 1 | $0.68 | paper |
 | Sun 8:00 PM | Yaxel Lendeborg | NO 20+ points | 52¢ | 64% | 10¢ | 2 | $1.08 | paper |
+| Sun 10:00 PM | Aaron Nesmith | YES 15+ points | 45¢ | 59% | 12¢ | 2 | $0.94 | paper |
+| Sun 10:00 PM | Aaron Nesmith | YES 4+ assists | 22¢ | 33% | 10¢ | 5 | $1.17 | paper |
+| Sun 10:00 PM | Andrew Nembhard | YES 10+ assists | 27¢ | 44% | 15¢ | 4 | $1.14 | paper |
+| Sun 10:00 PM | Darius Garland | NO 4+ rebounds | 73¢ | 82% | 8¢ | 1 | $0.75 | paper |
+| Sun 10:00 PM | Darius Garland | NO 3+ threes | 57¢ | 65% | 6¢ | 2 | $1.18 | paper |
+| Sun 10:00 PM | Darius Garland | NO 8+ assists | 66¢ | 73% | 5¢ | 1 | $0.68 | paper |
+| Sun 10:00 PM | Ivica Zubac | NO 8+ rebounds | 17¢ | 24% | 6¢ | 6 | $1.08 | paper |
+| Sun 10:00 PM | Ivica Zubac | NO 10+ points | 21¢ | 28% | 5¢ | 5 | $1.11 | paper |
+| Sun 10:00 PM | Keaton Wagler | NO 2+ assists | 27¢ | 44% | 16¢ | 4 | $1.14 | paper |
+| Sun 10:00 PM | Keaton Wagler | NO 4+ rebounds | 52¢ | 67% | 13¢ | 2 | $1.08 | paper |
+| Sun 10:00 PM | Keaton Wagler | NO 15+ points | 64¢ | 75% | 9¢ | 1 | $0.66 | paper |
+| Sun 10:00 PM | Kelly Oubre Jr. | YES 20+ points | 16¢ | 25% | 8¢ | 7 | $1.19 | paper |
+| Sun 10:00 PM | Kobe Sanders | NO 2+ assists | 37¢ | 63% | 24¢ | 3 | $1.16 | paper |
+| Sun 10:00 PM | Kobe Sanders | NO 2+ rebounds | 20¢ | 45% | 24¢ | 5 | $1.06 | paper |
+| Sun 10:00 PM | Kobe Sanders | NO 10+ points | 54¢ | 78% | 22¢ | 2 | $1.12 | paper |
+| Sun 10:00 PM | Kobe Sanders | NO 2+ threes | 48¢ | 65% | 15¢ | 2 | $1.00 | paper |
+| Sun 10:00 PM | Max Strus | NO 5+ points | 20¢ | 39% | 18¢ | 5 | $1.06 | paper |
+| Sun 10:00 PM | Max Strus | NO 4+ rebounds | 34¢ | 53% | 18¢ | 3 | $1.07 | paper |
+| Sun 10:00 PM | Max Strus | NO 4+ assists | 69¢ | 81% | 10¢ | 1 | $0.71 | paper |
+| Sun 10:00 PM | Max Strus | NO 3+ threes | 64¢ | 71% | 5¢ | 1 | $0.66 | paper |
+| Sun 10:00 PM | Obi Toppin | YES 2+ threes | 45¢ | 53% | 6¢ | 2 | $0.94 | paper |
+| Sun 10:00 PM | Pascal Siakam | YES 4+ assists | 43¢ | 54% | 10¢ | 2 | $0.90 | paper |
