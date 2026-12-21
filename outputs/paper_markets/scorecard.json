@@ -1,8 +1,8 @@
 {
   "KXITFMATCH": {
-    "orders": 3891,
+    "orders": 3895,
     "vetoed": 0,
-    "open": 10,
+    "open": 14,
     "fill_rate": 0.7034269518165421,
     "fills_settled": 2730,
     "bankroll": 169.79,
@@ -35,13 +35,13 @@
   "KXLALIGASPREAD": {
     "orders": 329,
     "vetoed": 0,
-    "open": 4,
-    "fill_rate": 0.48923076923076925,
-    "fills_settled": 159,
-    "bankroll": 445.15,
-    "cents_per_contract": -3.68,
-    "t": -0.92,
-    "profit_dollars": -54.85
+    "open": 0,
+    "fill_rate": 0.48632218844984804,
+    "fills_settled": 160,
+    "bankroll": 446.8,
+    "cents_per_contract": -3.48,
+    "t": -0.87,
+    "profit_dollars": -53.2
   },
   "KXNFLANYTD": {
     "orders": 0,
@@ -52,9 +52,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS": {
-    "orders": 2090,
+    "orders": 2128,
     "vetoed": 0,
-    "open": 0,
+    "open": 38,
     "fill_rate": 0.5645933014354066,
     "fills_settled": 1180,
     "bankroll": 89.64,
@@ -109,9 +109,9 @@
     "bankroll": 500.0
   },
   "KXNCAAMB1HSPREAD": {
-    "orders": 1525,
+    "orders": 1559,
     "vetoed": 0,
-    "open": 0,
+    "open": 34,
     "fill_rate": 0.1901639344262295,
     "fills_settled": 290,
     "bankroll": 373.65,
@@ -120,9 +120,9 @@
     "profit_dollars": -126.35
   },
   "KXNBA3D": {
-    "orders": 762,
+    "orders": 798,
     "vetoed": 0,
-    "open": 4,
+    "open": 40,
     "fill_rate": 0.4472295514511873,
     "fills_settled": 339,
     "bankroll": 564.12,
@@ -150,9 +150,9 @@
     "bankroll": 500.0
   },
   "KXNFLRECYDS+model": {
-    "orders": 1715,
-    "vetoed": 5594,
-    "open": 0,
+    "orders": 1749,
+    "vetoed": 5671,
+    "open": 34,
     "fill_rate": 0.4880466472303207,
     "fills_settled": 837,
     "bankroll": 192.01,
@@ -163,9 +163,9 @@
     "vetoed_settled": 2469
   },
   "KXITFMATCH+no30": {
-    "orders": 3145,
+    "orders": 3148,
     "vetoed": 0,
-    "open": 14,
+    "open": 17,
     "fill_rate": 0.7243692111146599,
     "fills_settled": 2268,
     "bankroll": 291.83,
@@ -173,5 +173,5 @@
     "t": -1.54,
     "profit_dollars": -208.17
   },
-  "updated_utc": "2026-12-21T14:50+00:00"
+  "updated_utc": "2026-12-21T22:28+00:00"
 }
