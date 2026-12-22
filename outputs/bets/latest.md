@@ -39,3 +39,14 @@
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 2+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 40+ points | 18¢ | 27% | 8¢ | 5 | $0.96 | paper |
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 6+ rebounds | 25¢ | 32% | 5¢ | 4 | $1.06 | paper |
+| Tue 10:30 PM | Brandin Podziemski | YES 20+ points | 38¢ | 64% | 24¢ | 2 | $0.80 | paper |
+| Tue 10:30 PM | Brandon Williams | YES 20+ points | 17¢ | 24% | 6¢ | 6 | $1.08 | paper |
+| Tue 10:30 PM | Brandon Williams | NO 4+ assists | 61¢ | 68% | 6¢ | 1 | $0.63 | paper |
+| Tue 10:30 PM | Caleb Martin | NO 4+ rebounds | 45¢ | 53% | 6¢ | 2 | $0.94 | paper |
+| Tue 10:30 PM | Daniel Gafford | NO 8+ rebounds | 61¢ | 70% | 7¢ | 1 | $0.63 | paper |
+| Tue 10:30 PM | Morez Johnson Jr. | NO 10+ points | 47¢ | 63% | 14¢ | 2 | $0.98 | paper |
+| Tue 10:30 PM | Morez Johnson Jr. | NO 6+ rebounds | 41¢ | 54% | 12¢ | 2 | $0.86 | paper |
+| Tue 10:30 PM | Santi Aldama | NO 10+ points | 39¢ | 54% | 13¢ | 2 | $0.82 | paper |
+| Tue 10:30 PM | Santi Aldama | NO 6+ rebounds | 62¢ | 70% | 6¢ | 1 | $0.64 | paper |
+| Tue 10:30 PM | Yaxel Lendeborg | YES 6+ rebounds | 70¢ | 77% | 6¢ | 1 | $0.72 | paper |
+| Tue 10:30 PM | Zaccharie Risacher | NO 10+ points | 36¢ | 43% | 5¢ | 2 | $0.76 | paper |
