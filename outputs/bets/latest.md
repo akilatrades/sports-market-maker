@@ -27,6 +27,7 @@
 | Tue 8:00 PM | Isaiah Joe | NO 2+ threes | 21¢ | 29% | 7¢ | 5 | $1.11 | paper |
 | Tue 8:00 PM | Jared McCain | YES 20+ points | 32¢ | 42% | 8¢ | 3 | $1.01 | paper |
 | Tue 8:00 PM | Kenrich Williams | NO 6+ rebounds | 61¢ | 68% | 5¢ | 1 | $0.63 | paper |
+| Tue 8:00 PM | Kenrich Williams | YES 15+ points | 19¢ | 27% | 7¢ | 5 | $1.01 | paper |
 | Tue 8:00 PM | Nikola Topić | NO 5+ points | 35¢ | 54% | 18¢ | 3 | $1.10 | paper |
 | Tue 8:00 PM | Nikola Topić | NO 2+ assists | 27¢ | 45% | 16¢ | 3 | $0.86 | paper |
 | Tue 8:00 PM | Nikola Topić | NO 1+ threes | 60¢ | 73% | 11¢ | 1 | $0.62 | paper |
@@ -37,3 +38,4 @@
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 6+ assists | 44¢ | 59% | 13¢ | 2 | $0.92 | paper |
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 2+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
 | Tue 8:00 PM | Shai Gilgeous-Alexander | YES 40+ points | 18¢ | 27% | 8¢ | 5 | $0.96 | paper |
+| Tue 8:00 PM | Shai Gilgeous-Alexander | YES 6+ rebounds | 25¢ | 32% | 5¢ | 4 | $1.06 | paper |
