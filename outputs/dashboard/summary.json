@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T19:31+00:00",
+ "updated_utc": "2026-12-23T20:31+00:00",
  "paper": {
   "ledgers": [
    {
@@ -94,27 +94,27 @@
    },
    {
     "ledger": "KXITFMATCH",
-    "orders": 3967,
-    "open": 17,
-    "fill_rate": 0.6954430379746835,
-    "fills": 2747,
-    "contracts": 23990,
-    "profit": -335.56,
-    "cents_per_contract": -0.8,
-    "cents_weighted": -1.4,
+    "orders": 3981,
+    "open": 30,
+    "fill_rate": 0.6955201214882308,
+    "fills": 2748,
+    "contracts": 23995,
+    "profit": -331.98,
+    "cents_per_contract": -0.77,
+    "cents_weighted": -1.38,
     "se_cents": 0.37,
-    "t": -2.15,
+    "t": -2.08,
     "hit_rate": 0.489,
     "max_drawdown": 361.03,
     "days": 69,
-    "bankroll": 164.44,
+    "bankroll": 168.02,
     "group": "other markets (model-free unless +model)",
     "backtest_cents": 4.62
    },
    {
     "ledger": "KXITFMATCH+no30",
-    "orders": 3202,
-    "open": 19,
+    "orders": 3211,
+    "open": 28,
     "fill_rate": 0.7172478793590952,
     "fills": 2283,
     "contracts": 13364,
@@ -208,8 +208,8 @@
    },
    {
     "ledger": "KXNBA3D",
-    "orders": 808,
-    "open": 4,
+    "orders": 853,
+    "open": 49,
     "fill_rate": 0.43407960199004975,
     "fills": 349,
     "contracts": 1829,
@@ -227,9 +227,9 @@
    },
    {
     "ledger": "KXNCAAMB1HSPREAD",
-    "orders": 1676,
-    "open": 13,
-    "fill_rate": 0.19122068550811785,
+    "orders": 1708,
+    "open": 34,
+    "fill_rate": 0.18996415770609318,
     "fills": 318,
     "contracts": 2257,
     "profit": -125.8,
@@ -869,10 +869,10 @@
    {
     "ledger": "KXITFMATCH",
     "day": "2026-12-23",
-    "profit": -3.23,
-    "fills": 2,
-    "contracts": 9,
-    "expected": 0.42
+    "profit": 0.35,
+    "fills": 3,
+    "contracts": 14,
+    "expected": 0.65
    },
    {
     "ledger": "KXITFMATCH+no30",
@@ -3507,8 +3507,8 @@
     "expected": 7.42
    }
   ],
-  "total_profit": -1446.25,
-  "total_fills": 8844,
+  "total_profit": -1442.67,
+  "total_fills": 8845,
   "best": "KXUCLCORNERS",
   "worst": "KXNFLRECYDS"
  },
@@ -3530,7 +3530,7 @@
   "40": 850,
   "50": 687,
   "60": 570,
-  "70": 256,
+  "70": 257,
   "80": 118,
   "90": 19
  },
@@ -3614,7 +3614,7 @@
   "account_total_loss_stop": 100.0,
   "daily_loss_stop": 20.0,
   "total_loss_stop": 100.0,
-  "odds_snapshot_utc": "2026-12-23T19:27+00:00",
+  "odds_snapshot_utc": "2026-12-23T20:27+00:00",
   "trade_prints_through": "2026-12-22",
   "spread": {
    "rules": "spread-maker-v9-early-quotes",
