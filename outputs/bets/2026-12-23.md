@@ -82,4 +82,44 @@
 | Wed 8:00 PM | Zach Edey | NO 10+ points | 48¢ | 62% | 12¢ | 1 | $0.50 | paper |
 | Wed 9:00 PM | Andrew Nembhard | NO 15+ points | 52¢ | 63% | 9¢ | 1 | $0.54 | paper |
 | Wed 9:00 PM | Dejounte Murray | NO 15+ points | 41¢ | 52% | 9¢ | 2 | $0.86 | paper |
+| Wed 9:00 PM | Jordan Goodwin | NO 6+ rebounds | 59¢ | 71% | 11¢ | 1 | $0.61 | paper |
+| Wed 9:00 PM | Obi Toppin | NO 4+ rebounds | 38¢ | 52% | 12¢ | 2 | $0.80 | paper |
+| Wed 9:00 PM | Oso Ighodaro | NO 6+ rebounds | 48¢ | 63% | 13¢ | 1 | $0.50 | paper |
+| Wed 9:00 PM | Pascal Siakam | NO 2+ assists | 17¢ | 25% | 7¢ | 1 | $0.18 | paper |
 | Wed 9:00 PM | Ryan Dunn | NO 1+ threes | 44¢ | 57% | 12¢ | 2 | $0.92 | paper |
+| Wed 10:00 PM | Caleb Martin | NO 4+ rebounds | 47¢ | 60% | 12¢ | 2 | $0.98 | paper |
+| Wed 10:00 PM | Cooper Flagg | NO 35+ points | 74¢ | 83% | 8¢ | 1 | $0.76 | paper |
+| Wed 10:00 PM | Darius Acuff Jr. | NO 25+ points | 54¢ | 66% | 10¢ | 1 | $0.56 | paper |
+| Wed 10:00 PM | DeMar DeRozan | YES 10+ points | 34¢ | 49% | 14¢ | 2 | $0.72 | paper |
+| Wed 10:00 PM | DeMar DeRozan | YES 4+ rebounds | 12¢ | 21% | 8¢ | 7 | $0.90 | paper |
+| Wed 10:00 PM | Derrick Jones Jr. | YES 4+ rebounds | 42¢ | 55% | 12¢ | 2 | $0.88 | paper |
+| Wed 10:00 PM | Derrick Jones Jr. | YES 10+ points | 34¢ | 47% | 11¢ | 2 | $0.72 | paper |
+| Wed 10:00 PM | Domantas Sabonis | NO 10+ points | 22¢ | 32% | 9¢ | 4 | $0.93 | paper |
+| Wed 10:00 PM | Jamal Murray | NO 6+ assists | 39¢ | 60% | 19¢ | 2 | $0.82 | paper |
+| Wed 10:00 PM | Jamal Murray | NO 3+ threes | 49¢ | 61% | 10¢ | 1 | $0.51 | paper |
+| Wed 10:00 PM | Morez Johnson Jr. | NO 10+ points | 37¢ | 58% | 19¢ | 2 | $0.78 | paper |
+| Wed 10:00 PM | Morez Johnson Jr. | NO 8+ rebounds | 58¢ | 72% | 12¢ | 1 | $0.60 | paper |
+| Wed 10:00 PM | Morez Johnson Jr. | NO 2+ assists | 35¢ | 44% | 8¢ | 2 | $0.74 | paper |
+| Wed 10:00 PM | Nikola Jokić | NO 20+ points | 29¢ | 42% | 12¢ | 3 | $0.92 | paper |
+| Wed 10:00 PM | Nikola Jokić | NO 10+ rebounds | 43¢ | 56% | 12¢ | 2 | $0.90 | paper |
+| Wed 10:00 PM | Precious Achiuwa | NO 6+ rebounds | 33¢ | 50% | 16¢ | 2 | $0.70 | paper |
+| Wed 10:00 PM | Quentin Grimes | YES 15+ points | 19¢ | 32% | 12¢ | 4 | $0.81 | paper |
+| Wed 10:00 PM | Quentin Grimes | YES 2+ assists | 64¢ | 75% | 9¢ | 1 | $0.66 | paper |
+| Wed 10:00 PM | Zaccharie Risacher | NO 4+ rebounds | 34¢ | 45% | 9¢ | 2 | $0.72 | paper |
+| Wed 10:00 PM | Ziaire Williams | YES 2+ assists | 33¢ | 42% | 8¢ | 2 | $0.70 | paper |
+| Wed 10:30 PM | Aaron Gordon | NO 10+ points | 30¢ | 52% | 21¢ | 3 | $0.95 | paper |
+| Wed 10:30 PM | Aaron Gordon | NO 6+ rebounds | 56¢ | 68% | 10¢ | 1 | $0.58 | paper |
+| Wed 10:30 PM | Aaron Gordon | NO 2+ threes | 67¢ | 76% | 8¢ | 1 | $0.69 | paper |
+| Wed 10:30 PM | Brandon Ingram | NO 20+ points | 53¢ | 75% | 20¢ | 1 | $0.55 | paper |
+| Wed 10:30 PM | Brandon Ingram | NO 4+ rebounds | 27¢ | 45% | 16¢ | 3 | $0.86 | paper |
+| Wed 10:30 PM | Brandon Ingram | NO 4+ assists | 48¢ | 61% | 11¢ | 1 | $0.50 | paper |
+| Wed 10:30 PM | Brandon Ingram | NO 2+ threes | 51¢ | 63% | 10¢ | 1 | $0.53 | paper |
+| Wed 10:30 PM | Gradey Dick | NO 10+ points | 64¢ | 77% | 12¢ | 1 | $0.66 | paper |
+| Wed 10:30 PM | Kobe Sanders | NO 2+ rebounds | 27¢ | 45% | 17¢ | 3 | $0.86 | paper |
+| Wed 10:30 PM | Kobe Sanders | NO 10+ points | 62¢ | 76% | 12¢ | 1 | $0.64 | paper |
+| Wed 10:30 PM | Kobe Sanders | NO 2+ assists | 41¢ | 54% | 12¢ | 2 | $0.86 | paper |
+| Wed 10:30 PM | Kobe Sanders | NO 2+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
+| Wed 10:30 PM | Max Strus | NO 10+ points | 53¢ | 66% | 11¢ | 1 | $0.55 | paper |
+| Wed 10:30 PM | Max Strus | NO 4+ rebounds | 41¢ | 53% | 10¢ | 2 | $0.86 | paper |
+| Wed 10:30 PM | Max Strus | NO 4+ assists | 71¢ | 81% | 8¢ | 1 | $0.73 | paper |
+| Wed 10:30 PM | Yaxel Lendeborg | NO 20+ points | 58¢ | 69% | 9¢ | 1 | $0.60 | paper |
