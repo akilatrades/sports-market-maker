@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T11:49+00:00",
+ "updated_utc": "2026-12-25T18:37+00:00",
  "paper": {
   "ledgers": [
    {
@@ -94,27 +94,27 @@
    },
    {
     "ledger": "KXITFMATCH",
-    "orders": 4011,
-    "open": 11,
-    "fill_rate": 0.69475,
-    "fills": 2779,
-    "contracts": 24165,
-    "profit": -337.34,
-    "cents_per_contract": -0.75,
+    "orders": 4015,
+    "open": 14,
+    "fill_rate": 0.6948262934266434,
+    "fills": 2780,
+    "contracts": 24173,
+    "profit": -338.97,
+    "cents_per_contract": -0.76,
     "cents_weighted": -1.4,
     "se_cents": 0.37,
-    "t": -2.02,
+    "t": -2.04,
     "hit_rate": 0.489,
     "max_drawdown": 361.03,
     "days": 71,
-    "bankroll": 162.66,
+    "bankroll": 161.03,
     "group": "other markets (model-free unless +model)",
     "backtest_cents": 4.62
    },
    {
     "ledger": "KXITFMATCH+no30",
-    "orders": 3231,
-    "open": 14,
+    "orders": 3234,
+    "open": 17,
     "fill_rate": 0.7165060615480261,
     "fills": 2305,
     "contracts": 13462,
@@ -208,9 +208,9 @@
    },
    {
     "ledger": "KXNBA3D",
-    "orders": 867,
-    "open": 9,
-    "fill_rate": 0.42074592074592077,
+    "orders": 873,
+    "open": 10,
+    "fill_rate": 0.4183082271147161,
     "fills": 361,
     "contracts": 1900,
     "profit": 71.27,
@@ -246,8 +246,8 @@
    },
    {
     "ledger": "KXNFLRECYDS",
-    "orders": 2166,
-    "open": 0,
+    "orders": 2203,
+    "open": 37,
     "fill_rate": 0.5627885503231763,
     "fills": 1219,
     "contracts": 4749,
@@ -265,8 +265,8 @@
    },
    {
     "ledger": "KXNFLRECYDS+model",
-    "orders": 7500,
-    "open": 0,
+    "orders": 7640,
+    "open": 38,
     "fill_rate": 0.4899328859060403,
     "fills": 876,
     "contracts": 5550,
@@ -885,10 +885,10 @@
    {
     "ledger": "KXITFMATCH",
     "day": "2026-12-25",
-    "profit": -2.15,
-    "fills": 4,
-    "contracts": 20,
-    "expected": 0.92
+    "profit": -3.78,
+    "fills": 5,
+    "contracts": 28,
+    "expected": 1.29
    },
    {
     "ledger": "KXITFMATCH+no30",
@@ -3563,8 +3563,8 @@
     "expected": 7.42
    }
   ],
-  "total_profit": -1418.89,
-  "total_fills": 8954,
+  "total_profit": -1420.52,
+  "total_fills": 8955,
   "best": "KXUCLCORNERS",
   "worst": "KXNFLRECYDS"
  },
@@ -3576,7 +3576,7 @@
   "-60": 754,
   "-50": 1024,
   "-40": 1198,
-  "-30": 947,
+  "-30": 948,
   "-20": 805,
   "-10": 461,
   "0": 1539,
@@ -3670,7 +3670,7 @@
   "account_total_loss_stop": 100.0,
   "daily_loss_stop": 20.0,
   "total_loss_stop": 100.0,
-  "odds_snapshot_utc": "2026-12-25T11:46+00:00",
+  "odds_snapshot_utc": "2026-12-25T18:30+00:00",
   "trade_prints_through": "2026-12-23",
   "spread": {
    "rules": "spread-maker-v9-early-quotes",
