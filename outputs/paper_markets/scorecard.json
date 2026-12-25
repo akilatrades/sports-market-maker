@@ -2,13 +2,13 @@
   "KXITFMATCH": {
     "orders": 4011,
     "vetoed": 0,
-    "open": 22,
-    "fill_rate": 0.6946603158686387,
-    "fills_settled": 2771,
-    "bankroll": 165.34,
-    "cents_per_contract": -0.76,
-    "t": -2.05,
-    "profit_dollars": -334.66
+    "open": 11,
+    "fill_rate": 0.69475,
+    "fills_settled": 2779,
+    "bankroll": 162.66,
+    "cents_per_contract": -0.75,
+    "t": -2.02,
+    "profit_dollars": -337.34
   },
   "KXNASCARRACE": {
     "orders": 295,
@@ -54,13 +54,13 @@
   "KXNFLRECYDS": {
     "orders": 2166,
     "vetoed": 0,
-    "open": 18,
-    "fill_rate": 0.5591247672253259,
-    "fills_settled": 1201,
-    "bankroll": 77.81,
-    "cents_per_contract": -6.64,
-    "t": -3.06,
-    "profit_dollars": -422.19
+    "open": 0,
+    "fill_rate": 0.5627885503231763,
+    "fills_settled": 1219,
+    "bankroll": 80.34,
+    "cents_per_contract": -6.23,
+    "t": -2.86,
+    "profit_dollars": -419.66
   },
   "KXCLUBFBTTS": {
     "orders": 0,
@@ -120,9 +120,9 @@
     "profit_dollars": -118.22
   },
   "KXNBA3D": {
-    "orders": 862,
+    "orders": 867,
     "vetoed": 0,
-    "open": 4,
+    "open": 9,
     "fill_rate": 0.42074592074592077,
     "fills_settled": 361,
     "bankroll": 571.27,
@@ -152,26 +152,26 @@
   "KXNFLRECYDS+model": {
     "orders": 1788,
     "vetoed": 5712,
-    "open": 18,
-    "fill_rate": 0.4847457627118644,
-    "fills_settled": 858,
-    "bankroll": 174.12,
-    "cents_per_contract": -4.9,
-    "t": -1.83,
-    "profit_dollars": -325.88,
-    "vetoed_would_have_made_cents": -8.6,
-    "vetoed_settled": 2518
+    "open": 0,
+    "fill_rate": 0.4899328859060403,
+    "fills_settled": 876,
+    "bankroll": 180.4,
+    "cents_per_contract": -4.46,
+    "t": -1.68,
+    "profit_dollars": -319.6,
+    "vetoed_would_have_made_cents": -8.45,
+    "vetoed_settled": 2543
   },
   "KXITFMATCH+no30": {
     "orders": 3231,
     "vetoed": 0,
-    "open": 23,
-    "fill_rate": 0.7166458852867831,
-    "fills_settled": 2299,
-    "bankroll": 304.4,
-    "cents_per_contract": -0.81,
-    "t": -1.32,
-    "profit_dollars": -195.6
+    "open": 14,
+    "fill_rate": 0.7165060615480261,
+    "fills_settled": 2305,
+    "bankroll": 306.09,
+    "cents_per_contract": -0.79,
+    "t": -1.28,
+    "profit_dollars": -193.91
   },
-  "updated_utc": "2026-12-25T01:12+00:00"
+  "updated_utc": "2026-12-25T10:07+00:00"
 }
