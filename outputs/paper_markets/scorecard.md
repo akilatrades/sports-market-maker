@@ -4,20 +4,20 @@ One $500 paper bankroll per series; rule in kalshi/paper_markets.py. Series mark
 
 | Series | Orders | Open | Fill rate | Fills settled | ¢/contract | t | Bankroll |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| KXITFMATCH | 4019 | 17 | 69% | 2780 | -0.76 | -2.04 | $161.03 |
+| KXITFMATCH | 4019 | 10 | 69% | 2785 | -0.77 | -2.08 | $157.15 |
 | KXNASCARRACE | 295 | 0 | 72% | 213 | -0.22 | -0.45 | $499.77 |
 | KXLIGAMXSPREAD | 352 | 0 | 57% | 201 | -3.86 | -0.96 | $457.92 |
 | KXLALIGASPREAD | 329 | 0 | 49% | 160 | -3.48 | -0.87 | $446.80 |
 | KXNFLANYTD | 0 | 0 |  | 0 |  |  | $500.00 |
-| KXNFLRECYDS | 2203 | 10 | 56% | 1219 | -6.23 | -2.86 | $80.34 |
+| KXNFLRECYDS | 2203 | 0 | 56% | 1229 | -6.25 | -2.9 | $78.87 |
 | KXCLUBFBTTS | 0 | 0 |  | 0 |  |  | $500.00 |
 | KXUCLCORNERS | 192 | 0 | 49% | 94 | 3.9 | 0.49 | $558.41 |
 | KXUFCMOF | 353 | 0 | 43% | 152 | -1.21 | -0.55 | $465.39 |
 | KXNBAFTM | 0 | 0 |  | 0 |  |  | $500.00 |
 | KXNCAAMENTION | 0 | 0 |  | 0 |  |  | $500.00 |
 | KXNCAAMB1HSPREAD | 1708 | 0 | 19% | 326 | -3.44 | -1.08 | $381.78 |
-| KXNBA3D | 878 | 10 | 42% | 361 | 2.81 | 2.15 | $571.27 |
+| KXNBA3D | 878 | 4 | 42% | 363 | 2.61 | 1.99 | $565.93 |
 | KXNASCARTOP10 | 367 | 0 | 73% | 268 | 2.8 | 1.82 | $470.28 |
 | KXNFLANYTD+model | 0 | 0 |  | 0 |  |  | $500.00 |
-| KXNFLRECYDS+model | 1826 | 8 | 48% | 876 | -4.46 | -1.68 | $180.40 |
-| KXITFMATCH+no30 | 3237 | 19 | 72% | 2305 | -0.79 | -1.28 | $306.09 |
+| KXNFLRECYDS+model | 1826 | 0 | 48% | 884 | -4.65 | -1.76 | $174.87 |
+| KXITFMATCH+no30 | 3237 | 14 | 72% | 2308 | -0.78 | -1.28 | $304.68 |
