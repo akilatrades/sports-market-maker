@@ -35,6 +35,7 @@
 | Sat 5:00 PM | Pascal Siakam | NO 20+ points | 35¢ | 44% | 8¢ | 1 | $0.37 | paper |
 | Sat 5:00 PM | Pascal Siakam | NO 6+ rebounds | 52¢ | 61% | 8¢ | 1 | $0.54 | paper |
 | Sat 6:00 PM | Derik Queen | NO 10+ points | 48¢ | 56% | 7¢ | 1 | $0.50 | paper |
+| Sat 6:00 PM | Derik Queen | NO 2+ assists | 35¢ | 45% | 8¢ | 1 | $0.37 | paper |
 | Sat 6:00 PM | Jalen Green | NO 4+ assists | 46¢ | 57% | 10¢ | 1 | $0.48 | paper |
 | Sat 6:00 PM | Jalen Green | NO 15+ points | 41¢ | 48% | 6¢ | 1 | $0.43 | paper |
 | Sat 6:00 PM | Jeremiah Fears | NO 6+ assists | 53¢ | 60% | 5¢ | 1 | $0.55 | paper |
@@ -43,3 +44,40 @@
 | Sat 6:00 PM | Mikel Brown Jr. | YES 4+ rebounds | 33¢ | 40% | 6¢ | 2 | $0.70 | paper |
 | Sat 6:00 PM | Zion Williamson | NO 20+ points | 39¢ | 51% | 10¢ | 1 | $0.41 | paper |
 | Sat 6:00 PM | Zion Williamson | NO 1+ threes | 67¢ | 77% | 8¢ | 1 | $0.69 | paper |
+| Sat 7:00 PM | Allen Graves | NO 5+ points | 22¢ | 40% | 17¢ | 3 | $0.70 | paper |
+| Sat 7:00 PM | Collin Murray-Boyles | NO 6+ rebounds | 40¢ | 58% | 16¢ | 1 | $0.42 | paper |
+| Sat 7:00 PM | Collin Murray-Boyles | NO 1+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
+| Sat 7:00 PM | Collin Murray-Boyles | NO 15+ points | 60¢ | 69% | 7¢ | 1 | $0.62 | paper |
+| Sat 7:00 PM | Immanuel Quickley | NO 15+ points | 27¢ | 47% | 18¢ | 2 | $0.57 | paper |
+| Sat 7:00 PM | Ja'Kobe Walter | NO 10+ points | 45¢ | 57% | 10¢ | 1 | $0.47 | paper |
+| Sat 7:00 PM | Jalen Suggs | NO 15+ points | 34¢ | 50% | 15¢ | 2 | $0.72 | paper |
+| Sat 7:00 PM | Jamal Shead | NO 6+ assists | 48¢ | 63% | 13¢ | 1 | $0.50 | paper |
+| Sat 7:00 PM | Jamal Shead | NO 5+ points | 18¢ | 32% | 13¢ | 3 | $0.58 | paper |
+| Sat 7:00 PM | Jamal Shead | NO 2+ threes | 67¢ | 76% | 8¢ | 1 | $0.69 | paper |
+| Sat 7:00 PM | Kevin Porter Jr. | NO 1+ threes | 51¢ | 65% | 12¢ | 1 | $0.53 | paper |
+| Sat 7:00 PM | Nikola Vučević | NO 10+ points | 45¢ | 64% | 17¢ | 1 | $0.47 | paper |
+| Sat 7:00 PM | Nikola Vučević | NO 6+ rebounds | 30¢ | 42% | 10¢ | 2 | $0.63 | paper |
+| Sat 7:00 PM | RJ Barrett | NO 20+ points | 50¢ | 62% | 10¢ | 1 | $0.52 | paper |
+| Sat 7:00 PM | Wendell Carter Jr. | YES 10+ rebounds | 31¢ | 42% | 10¢ | 2 | $0.65 | paper |
+| Sat 8:00 PM | Ausar Thompson | NO 10+ points | 30¢ | 42% | 10¢ | 2 | $0.63 | paper |
+| Sat 8:00 PM | Caleb Martin | NO 4+ assists | 62¢ | 73% | 9¢ | 1 | $0.64 | paper |
+| Sat 8:00 PM | Cooper Flagg | NO 30+ points | 49¢ | 61% | 10¢ | 1 | $0.51 | paper |
+| Sat 8:00 PM | Daniss Jenkins | NO 4+ assists | 27¢ | 46% | 17¢ | 2 | $0.57 | paper |
+| Sat 8:00 PM | Dejounte Murray | NO 15+ points | 52¢ | 72% | 18¢ | 1 | $0.54 | paper |
+| Sat 8:00 PM | Dejounte Murray | NO 4+ rebounds | 43¢ | 53% | 9¢ | 1 | $0.45 | paper |
+| Sat 8:00 PM | Dejounte Murray | NO 4+ assists | 41¢ | 50% | 7¢ | 1 | $0.43 | paper |
+| Sat 8:00 PM | Devin Booker | NO 30+ points | 50¢ | 71% | 19¢ | 1 | $0.52 | paper |
+| Sat 8:00 PM | Isaac Okoro | YES 10+ points | 27¢ | 38% | 10¢ | 2 | $0.57 | paper |
+| Sat 8:00 PM | Isaac Okoro | YES 4+ rebounds | 29¢ | 40% | 9¢ | 2 | $0.61 | paper |
+| Sat 8:00 PM | Isaiah Joe | NO 15+ points | 46¢ | 61% | 14¢ | 1 | $0.48 | paper |
+| Sat 8:00 PM | John Collins | NO 6+ rebounds | 43¢ | 57% | 13¢ | 1 | $0.45 | paper |
+| Sat 8:00 PM | John Collins | NO 10+ points | 24¢ | 33% | 8¢ | 2 | $0.51 | paper |
+| Sat 8:00 PM | Josh Giddey | NO 10+ points | 41¢ | 52% | 10¢ | 1 | $0.43 | paper |
+| Sat 8:00 PM | Morez Johnson Jr. | NO 10+ points | 38¢ | 56% | 16¢ | 1 | $0.40 | paper |
+| Sat 8:00 PM | Morez Johnson Jr. | NO 8+ rebounds | 54¢ | 71% | 15¢ | 1 | $0.56 | paper |
+| Sat 8:00 PM | Nic Claxton | NO 6+ rebounds | 44¢ | 53% | 8¢ | 1 | $0.46 | paper |
+| Sat 8:00 PM | Norman Powell | NO 2+ threes | 30¢ | 41% | 10¢ | 2 | $0.63 | paper |
+| Sat 8:00 PM | Norman Powell | NO 20+ points | 44¢ | 53% | 7¢ | 1 | $0.46 | paper |
+| Sat 8:00 PM | Paul Reed | NO 2+ assists | 45¢ | 58% | 11¢ | 1 | $0.47 | paper |
+| Sat 8:00 PM | Ryan Dunn | NO 1+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
+| Sat 8:00 PM | Santi Aldama | NO 10+ points | 53¢ | 65% | 10¢ | 1 | $0.55 | paper |

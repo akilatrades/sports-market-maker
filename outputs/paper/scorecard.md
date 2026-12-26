@@ -6,7 +6,7 @@ It goes to real money only after the test in RESEARCH_LOG.md is met.
 | Measure | Value |
 |---|---:|
 | positions | 3342 |
-| open | 0 |
+| open | 39 |
 | games | 329 |
 | profit dollars | -431.8 |
 | risked dollars | 9171.0 |
@@ -15,4 +15,4 @@ It goes to real money only after the test in RESEARCH_LOG.md is met.
 | t | -3.35 |
 | bankroll | 68.2 |
 | players who sat | 18 |
-| updated utc | 2026-12-26T17:48+00:00 |
+| updated utc | 2026-12-26T19:33+00:00 |
