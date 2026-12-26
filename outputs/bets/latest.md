@@ -67,17 +67,51 @@
 | Sat 8:00 PM | Dejounte Murray | NO 4+ rebounds | 43¢ | 53% | 9¢ | 1 | $0.45 | paper |
 | Sat 8:00 PM | Dejounte Murray | NO 4+ assists | 41¢ | 50% | 7¢ | 1 | $0.43 | paper |
 | Sat 8:00 PM | Devin Booker | NO 30+ points | 50¢ | 71% | 19¢ | 1 | $0.52 | paper |
+| Sat 8:00 PM | Duncan Robinson | NO 2+ rebounds | 31¢ | 39% | 7¢ | 2 | $0.65 | paper |
 | Sat 8:00 PM | Isaac Okoro | YES 10+ points | 27¢ | 38% | 10¢ | 2 | $0.57 | paper |
 | Sat 8:00 PM | Isaac Okoro | YES 4+ rebounds | 29¢ | 40% | 9¢ | 2 | $0.61 | paper |
 | Sat 8:00 PM | Isaiah Joe | NO 15+ points | 46¢ | 61% | 14¢ | 1 | $0.48 | paper |
+| Sat 8:00 PM | Isaiah Joe | NO 2+ rebounds | 23¢ | 30% | 6¢ | 2 | $0.49 | paper |
 | Sat 8:00 PM | John Collins | NO 6+ rebounds | 43¢ | 57% | 13¢ | 1 | $0.45 | paper |
 | Sat 8:00 PM | John Collins | NO 10+ points | 24¢ | 33% | 8¢ | 2 | $0.51 | paper |
 | Sat 8:00 PM | Josh Giddey | NO 10+ points | 41¢ | 52% | 10¢ | 1 | $0.43 | paper |
+| Sat 8:00 PM | Josh Giddey | NO 6+ rebounds | 31¢ | 40% | 7¢ | 2 | $0.65 | paper |
+| Sat 8:00 PM | Josh Giddey | NO 6+ assists | 22¢ | 30% | 6¢ | 3 | $0.70 | paper |
+| Sat 8:00 PM | Kevin Huerter | NO 4+ rebounds | 60¢ | 67% | 5¢ | 1 | $0.62 | paper |
+| Sat 8:00 PM | Khaman Maluach | NO 10+ points | 62¢ | 70% | 6¢ | 1 | $0.64 | paper |
+| Sat 8:00 PM | Matas Buzelis | NO 4+ rebounds | 28¢ | 36% | 7¢ | 2 | $0.59 | paper |
+| Sat 8:00 PM | Miles Bridges | NO 2+ assists | 32¢ | 39% | 5¢ | 2 | $0.68 | paper |
 | Sat 8:00 PM | Morez Johnson Jr. | NO 10+ points | 38¢ | 56% | 16¢ | 1 | $0.40 | paper |
 | Sat 8:00 PM | Morez Johnson Jr. | NO 8+ rebounds | 54¢ | 71% | 15¢ | 1 | $0.56 | paper |
+| Sat 8:00 PM | Morez Johnson Jr. | NO 2+ assists | 36¢ | 45% | 7¢ | 1 | $0.38 | paper |
 | Sat 8:00 PM | Nic Claxton | NO 6+ rebounds | 44¢ | 53% | 8¢ | 1 | $0.46 | paper |
+| Sat 8:00 PM | Nic Claxton | NO 2+ assists | 50¢ | 58% | 6¢ | 1 | $0.52 | paper |
 | Sat 8:00 PM | Norman Powell | NO 2+ threes | 30¢ | 41% | 10¢ | 2 | $0.63 | paper |
 | Sat 8:00 PM | Norman Powell | NO 20+ points | 44¢ | 53% | 7¢ | 1 | $0.46 | paper |
 | Sat 8:00 PM | Paul Reed | NO 2+ assists | 45¢ | 58% | 11¢ | 1 | $0.47 | paper |
+| Sat 8:00 PM | Paul Reed | NO 8+ rebounds | 67¢ | 79% | 11¢ | 1 | $0.69 | paper |
+| Sat 8:00 PM | Paul Reed | NO 10+ points | 46¢ | 56% | 8¢ | 1 | $0.48 | paper |
 | Sat 8:00 PM | Ryan Dunn | NO 1+ threes | 55¢ | 65% | 8¢ | 1 | $0.57 | paper |
+| Sat 8:00 PM | Ryan Dunn | NO 4+ rebounds | 44¢ | 52% | 6¢ | 1 | $0.46 | paper |
+| Sat 8:00 PM | Ryan Dunn | NO 5+ points | 55¢ | 62% | 5¢ | 1 | $0.57 | paper |
 | Sat 8:00 PM | Santi Aldama | NO 10+ points | 53¢ | 65% | 10¢ | 1 | $0.55 | paper |
+| Sat 10:30 PM | Aaron Gordon | NO 4+ rebounds | 26¢ | 36% | 9¢ | 2 | $0.55 | paper |
+| Sat 10:30 PM | Aaron Gordon | NO 15+ points | 60¢ | 70% | 8¢ | 1 | $0.62 | paper |
+| Sat 10:30 PM | Baba Miller | NO 4+ rebounds | 35¢ | 52% | 16¢ | 1 | $0.37 | paper |
+| Sat 10:30 PM | Brandon Ingram | NO 20+ points | 55¢ | 69% | 12¢ | 1 | $0.57 | paper |
+| Sat 10:30 PM | Brandon Ingram | NO 1+ threes | 24¢ | 31% | 5¢ | 2 | $0.51 | paper |
+| Sat 10:30 PM | Brook Lopez | YES 10+ points | 51¢ | 67% | 14¢ | 1 | $0.53 | paper |
+| Sat 10:30 PM | Brook Lopez | YES 4+ rebounds | 55¢ | 64% | 7¢ | 1 | $0.57 | paper |
+| Sat 10:30 PM | Cam Spencer | NO 2+ threes | 31¢ | 40% | 8¢ | 2 | $0.65 | paper |
+| Sat 10:30 PM | Cameron Boozer | YES 6+ assists | 17¢ | 28% | 10¢ | 4 | $0.72 | paper |
+| Sat 10:30 PM | Cameron Boozer | YES 8+ rebounds | 33¢ | 43% | 8¢ | 2 | $0.70 | paper |
+| Sat 10:30 PM | Cedric Coward | NO 15+ points | 24¢ | 33% | 8¢ | 2 | $0.51 | paper |
+| Sat 10:30 PM | Cedric Coward | NO 2+ assists | 16¢ | 23% | 6¢ | 4 | $0.68 | paper |
+| Sat 10:30 PM | Keaton Wagler | NO 15+ points | 47¢ | 67% | 18¢ | 1 | $0.49 | paper |
+| Sat 10:30 PM | Keaton Wagler | NO 4+ rebounds | 44¢ | 60% | 15¢ | 1 | $0.46 | paper |
+| Sat 10:30 PM | Keaton Wagler | NO 4+ assists | 62¢ | 73% | 9¢ | 1 | $0.64 | paper |
+| Sat 10:30 PM | Keaton Wagler | NO 2+ threes | 50¢ | 57% | 6¢ | 1 | $0.52 | paper |
+| Sat 10:30 PM | Kobe Sanders | NO 2+ rebounds | 32¢ | 45% | 11¢ | 2 | $0.68 | paper |
+| Sat 10:30 PM | Kobe Sanders | NO 5+ points | 23¢ | 29% | 5¢ | 2 | $0.49 | paper |
+| Sat 10:30 PM | Yanic Konan Niederhäuser | NO 6+ rebounds | 60¢ | 69% | 7¢ | 1 | $0.62 | paper |
+| Sat 10:30 PM | Yanic Konan Niederhäuser | NO 10+ points | 67¢ | 75% | 7¢ | 1 | $0.69 | paper |
