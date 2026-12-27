@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T11:21+00:00",
+ "updated_utc": "2026-12-27T12:58+00:00",
  "paper": {
   "ledgers": [
    {
@@ -95,27 +95,27 @@
    {
     "ledger": "KXITFMATCH",
     "orders": 4025,
-    "open": 14,
-    "fill_rate": 0.6945898778359512,
-    "fills": 2786,
-    "contracts": 24198,
-    "profit": -341.43,
-    "cents_per_contract": -0.75,
-    "cents_weighted": -1.41,
+    "open": 10,
+    "fill_rate": 0.6941469489414694,
+    "fills": 2787,
+    "contracts": 24203,
+    "profit": -337.8,
+    "cents_per_contract": -0.73,
+    "cents_weighted": -1.4,
     "se_cents": 0.37,
-    "t": -2.03,
+    "t": -1.95,
     "hit_rate": 0.489,
     "max_drawdown": 361.03,
-    "days": 72,
-    "bankroll": 158.57,
+    "days": 73,
+    "bankroll": 162.2,
     "group": "other markets (model-free unless +model)",
     "backtest_cents": 4.62
    },
    {
     "ledger": "KXITFMATCH+no30",
     "orders": 3242,
-    "open": 17,
-    "fill_rate": 0.715968992248062,
+    "open": 14,
+    "fill_rate": 0.7153035935563816,
     "fills": 2309,
     "contracts": 13482,
     "profit": -192.95,
@@ -246,8 +246,8 @@
    },
    {
     "ledger": "KXNFLRECYDS",
-    "orders": 2254,
-    "open": 2,
+    "orders": 2291,
+    "open": 39,
     "fill_rate": 0.5581705150976909,
     "fills": 1257,
     "contracts": 4805,
@@ -265,8 +265,8 @@
    },
    {
     "ledger": "KXNFLRECYDS+model",
-    "orders": 7767,
-    "open": 2,
+    "orders": 8053,
+    "open": 45,
     "fill_rate": 0.4816781731279873,
     "fills": 907,
     "contracts": 5636,
@@ -897,6 +897,14 @@
     "fills": 3,
     "contracts": 13,
     "expected": 0.6
+   },
+   {
+    "ledger": "KXITFMATCH",
+    "day": "2026-12-27",
+    "profit": 3.63,
+    "fills": 1,
+    "contracts": 5,
+    "expected": 0.23
    },
    {
     "ledger": "KXITFMATCH+no30",
@@ -3627,8 +3635,8 @@
     "expected": 7.42
    }
   ],
-  "total_profit": -1441.52,
-  "total_fills": 9039,
+  "total_profit": -1437.89,
+  "total_fills": 9040,
   "best": "KXUCLCORNERS",
   "worst": "KXNFLRECYDS"
  },
@@ -3650,7 +3658,7 @@
   "40": 871,
   "50": 746,
   "60": 588,
-  "70": 276,
+  "70": 277,
   "80": 120,
   "90": 19
  },
