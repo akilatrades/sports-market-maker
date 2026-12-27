@@ -1,6 +1,6 @@
 # Bet card, 2026-12-26
 
-**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $68.20.
+**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $68.37.
 
 | Tip-off (ET) | Player | Bet | Price | Model | Edge | Contracts | Risk | Mode |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -98,6 +98,7 @@
 | Sat 10:30 PM | Aaron Gordon | NO 4+ rebounds | 26¢ | 36% | 9¢ | 2 | $0.55 | paper |
 | Sat 10:30 PM | Aaron Gordon | NO 15+ points | 60¢ | 70% | 8¢ | 1 | $0.62 | paper |
 | Sat 10:30 PM | Baba Miller | NO 4+ rebounds | 35¢ | 52% | 16¢ | 1 | $0.37 | paper |
+| Sat 10:30 PM | Baba Miller | NO 5+ points | 23¢ | 29% | 5¢ | 2 | $0.49 | paper |
 | Sat 10:30 PM | Brandon Ingram | NO 20+ points | 55¢ | 69% | 12¢ | 1 | $0.57 | paper |
 | Sat 10:30 PM | Brandon Ingram | NO 1+ threes | 24¢ | 31% | 5¢ | 2 | $0.51 | paper |
 | Sat 10:30 PM | Brook Lopez | YES 10+ points | 51¢ | 67% | 14¢ | 1 | $0.53 | paper |
@@ -115,3 +116,4 @@
 | Sat 10:30 PM | Kobe Sanders | NO 5+ points | 23¢ | 29% | 5¢ | 2 | $0.49 | paper |
 | Sat 10:30 PM | Yanic Konan Niederhäuser | NO 6+ rebounds | 60¢ | 69% | 7¢ | 1 | $0.62 | paper |
 | Sat 10:30 PM | Yanic Konan Niederhäuser | NO 10+ points | 67¢ | 75% | 7¢ | 1 | $0.69 | paper |
+| Sat 10:30 PM | Zach Edey | NO 5+ points | 14¢ | 21% | 6¢ | 4 | $0.60 | paper |
