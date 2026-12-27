@@ -1,14 +1,14 @@
 {
   "KXITFMATCH": {
-    "orders": 4021,
+    "orders": 4025,
     "vetoed": 0,
-    "open": 12,
-    "fill_rate": 0.6946869543527064,
-    "fills_settled": 2785,
-    "bankroll": 157.15,
-    "cents_per_contract": -0.77,
-    "t": -2.08,
-    "profit_dollars": -342.85
+    "open": 14,
+    "fill_rate": 0.6945898778359512,
+    "fills_settled": 2786,
+    "bankroll": 158.57,
+    "cents_per_contract": -0.75,
+    "t": -2.03,
+    "profit_dollars": -341.43
   },
   "KXNASCARRACE": {
     "orders": 295,
@@ -54,13 +54,13 @@
   "KXNFLRECYDS": {
     "orders": 2254,
     "vetoed": 0,
-    "open": 37,
-    "fill_rate": 0.5543527289129454,
-    "fills_settled": 1229,
-    "bankroll": 78.87,
-    "cents_per_contract": -6.25,
-    "t": -2.9,
-    "profit_dollars": -421.13
+    "open": 2,
+    "fill_rate": 0.5581705150976909,
+    "fills_settled": 1257,
+    "bankroll": 83.52,
+    "cents_per_contract": -6.15,
+    "t": -2.91,
+    "profit_dollars": -416.48
   },
   "KXCLUBFBTTS": {
     "orders": 0,
@@ -122,13 +122,13 @@
   "KXNBA3D": {
     "orders": 901,
     "vetoed": 0,
-    "open": 17,
-    "fill_rate": 0.4106334841628959,
-    "fills_settled": 363,
-    "bankroll": 565.93,
-    "cents_per_contract": 2.61,
-    "t": 1.99,
-    "profit_dollars": 65.93
+    "open": 4,
+    "fill_rate": 0.4080267558528428,
+    "fills_settled": 366,
+    "bankroll": 567.3,
+    "cents_per_contract": 2.65,
+    "t": 2.03,
+    "profit_dollars": 67.3
   },
   "KXNASCARTOP10": {
     "orders": 367,
@@ -152,26 +152,26 @@
   "KXNFLRECYDS+model": {
     "orders": 1885,
     "vetoed": 5882,
-    "open": 40,
-    "fill_rate": 0.47913279132791325,
-    "fills_settled": 884,
-    "bankroll": 174.87,
-    "cents_per_contract": -4.65,
-    "t": -1.76,
-    "profit_dollars": -325.13,
-    "vetoed_would_have_made_cents": -8.13,
-    "vetoed_settled": 2612
+    "open": 2,
+    "fill_rate": 0.4816781731279873,
+    "fills_settled": 907,
+    "bankroll": 161.69,
+    "cents_per_contract": -5.11,
+    "t": -1.95,
+    "profit_dollars": -338.31,
+    "vetoed_would_have_made_cents": -7.78,
+    "vetoed_settled": 2658
   },
   "KXITFMATCH+no30": {
-    "orders": 3239,
+    "orders": 3242,
     "vetoed": 0,
-    "open": 16,
-    "fill_rate": 0.7161030096183679,
-    "fills_settled": 2308,
-    "bankroll": 304.68,
-    "cents_per_contract": -0.78,
-    "t": -1.28,
-    "profit_dollars": -195.32
+    "open": 17,
+    "fill_rate": 0.715968992248062,
+    "fills_settled": 2309,
+    "bankroll": 307.05,
+    "cents_per_contract": -0.76,
+    "t": -1.24,
+    "profit_dollars": -192.95
   },
-  "updated_utc": "2026-12-26T21:38+00:00"
+  "updated_utc": "2026-12-27T05:18+00:00"
 }
