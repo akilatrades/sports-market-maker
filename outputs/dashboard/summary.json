@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T00:59+00:00",
+ "updated_utc": "2026-12-27T02:17+00:00",
  "paper": {
   "ledgers": [
    {
@@ -3639,7 +3639,7 @@
   "90": 19
  },
  "live": {
-  "run_utc": "2026-12-26T22:56+00:00",
+  "run_utc": "2026-12-27T02:17+00:00",
   "mode": "dry",
   "env": "prod",
   "rule": "no_seller_bookline",
@@ -3649,19 +3649,16 @@
   "pilot_day_cap": null,
   "pilot_total_cap": null,
   "bankroll": 250.0,
-  "injury_cancels": 6,
-  "candidates": 146,
-  "placed": 12,
-  "rejected": 134,
-  "rejections": {
-   "6 orders already in game 401910194": 97,
-   "6 orders already in game 401910193": 37
-  },
-  "open_exposure": 27.47,
+  "injury_cancels": 12,
+  "candidates": 0,
+  "placed": 0,
+  "rejected": 0,
+  "rejections": {},
+  "open_exposure": 0.0,
   "orders_by_status": {
    "rejected": 14923,
-   "cancelled": 2420,
-   "dry": 181
+   "cancelled": 2432,
+   "dry": 169
   },
   "dollars_resting": 0.0
  },
@@ -3721,7 +3718,7 @@
   "account_total_loss_stop": 100.0,
   "daily_loss_stop": 20.0,
   "total_loss_stop": 100.0,
-  "odds_snapshot_utc": "2026-12-27T00:55+00:00",
+  "odds_snapshot_utc": "2026-12-27T02:07+00:00",
   "trade_prints_through": "2026-12-25",
   "spread": {
    "rules": "spread-maker-v9-early-quotes",
