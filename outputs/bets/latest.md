@@ -24,12 +24,16 @@
 | Mon 9:00 PM | Will Richard | NO 2+ assists | 54¢ | 63% | 7¢ | 1 | $0.56 | paper |
 | Mon 9:00 PM | Yaxel Lendeborg | YES 8+ rebounds | 39¢ | 52% | 12¢ | 1 | $0.41 | paper |
 | Mon 9:00 PM | Yaxel Lendeborg | YES 2+ threes | 50¢ | 60% | 8¢ | 1 | $0.52 | paper |
+| Mon 10:30 PM | Ayo Dosunmu | YES 20+ points | 43¢ | 50% | 5¢ | 1 | $0.45 | paper |
 | Mon 10:30 PM | Christian Braun | NO 4+ rebounds | 41¢ | 60% | 18¢ | 1 | $0.43 | paper |
 | Mon 10:30 PM | Christian Braun | NO 10+ points | 40¢ | 55% | 13¢ | 1 | $0.42 | paper |
+| Mon 10:30 PM | Christian Braun | NO 2+ assists | 36¢ | 45% | 7¢ | 1 | $0.38 | paper |
+| Mon 10:30 PM | Derrick Jones Jr. | NO 10+ points | 43¢ | 50% | 6¢ | 1 | $0.45 | paper |
 | Mon 10:30 PM | Donte DiVincenzo | YES 4+ threes | 26¢ | 38% | 10¢ | 2 | $0.55 | paper |
 | Mon 10:30 PM | Donte DiVincenzo | YES 10+ points | 54¢ | 63% | 7¢ | 1 | $0.56 | paper |
 | Mon 10:30 PM | Jaden McDaniels | YES 8+ rebounds | 26¢ | 37% | 10¢ | 2 | $0.55 | paper |
 | Mon 10:30 PM | Jaden McDaniels | YES 6+ assists | 18¢ | 27% | 8¢ | 3 | $0.58 | paper |
+| Mon 10:30 PM | Jamal Murray | NO 6+ assists | 52¢ | 60% | 6¢ | 1 | $0.54 | paper |
 | Mon 10:30 PM | Julian Strawther | NO 2+ rebounds | 24¢ | 32% | 7¢ | 2 | $0.51 | paper |
 | Mon 10:30 PM | LaMelo Ball | YES 5+ threes | 29¢ | 40% | 10¢ | 2 | $0.61 | paper |
 | Mon 10:30 PM | LaMelo Ball | YES 25+ points | 37¢ | 47% | 8¢ | 1 | $0.39 | paper |
