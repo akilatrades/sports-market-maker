@@ -1,50 +1,50 @@
 stat,feature,coefficient
-receiving_yards,log expected targets,0.6996
-receiving_yards,log yards per target,0.4225
-receiving_yards,log implied team points,0.3758
-receiving_yards,win probability,-0.1272
-receiving_yards,is TE,-0.0395
-receiving_yards,is RB,-0.1206
-receiving_yards,is RB x win probability,-0.0445
-receiving_yards,log games played,-0.0416
-receiving_yards,log recent receiving yards,0.2613
-receiving_yards,log opponent pass yards allowed,0.1955
-receiving_yards,"teammates out, same position: targets to redistribute",1.031
-receiving_yards,"teammates out, other positions: targets to redistribute",0.2976
-receptions,log expected targets,0.5204
-receptions,log catch rate,0.3127
-receptions,log implied team points,0.1901
-receptions,win probability,-0.112
-receptions,is TE,0.0293
-receptions,is RB,0.0562
-receptions,is RB x win probability,-0.0829
-receptions,log recent receptions,0.5104
-receptions,log opponent pass yards allowed,0.2355
-receptions,"teammates out, same position: targets to redistribute",0.9966
-receptions,"teammates out, other positions: targets to redistribute",0.2797
-rushing_yards,log expected carries,0.3476
-rushing_yards,log yards per carry,0.1012
-rushing_yards,log implied team points,-0.0972
-rushing_yards,win probability,0.2419
-rushing_yards,log recent rushing yards,0.6047
-rushing_yards,log opponent rush yards allowed,0.3891
-rushing_yards,"teammates out, same position: carries to redistribute",0.6511
-rushing_yards,"teammates out, other positions: carries to redistribute",0.2751
-passing_yards,log team pass attempts,0.2925
-passing_yards,log yards per attempt,0.0979
-passing_yards,log implied team points,0.6438
-passing_yards,win probability,-0.2291
-passing_yards,log recent passing yards,0.1203
-passing_yards,log opponent pass yards allowed,0.1908
-passing_tds,log team pass attempts,0.33
-passing_tds,log TD rate per attempt,0.1641
-passing_tds,log implied team points,1.4981
-passing_tds,win probability,-0.2138
-passing_tds,log opponent pass yards allowed,-0.0211
-skill_tds,log expected targets,0.4816
-skill_tds,log expected carries,0.154
-skill_tds,log TDs per touch,-0.1296
-skill_tds,log implied team points,1.0392
-skill_tds,is TE,0.114
-skill_tds,is RB,-0.0213
-skill_tds,log recent TDs,0.3818
+receiving_yards,log expected targets,0.6973
+receiving_yards,log yards per target,0.4136
+receiving_yards,log implied team points,0.3753
+receiving_yards,win probability,-0.1315
+receiving_yards,is TE,-0.0394
+receiving_yards,is RB,-0.1242
+receiving_yards,is RB x win probability,-0.0396
+receiving_yards,log games played,-0.0422
+receiving_yards,log recent receiving yards,0.2654
+receiving_yards,log opponent pass yards allowed,0.2002
+receiving_yards,"teammates out, same position: targets to redistribute",1.0533
+receiving_yards,"teammates out, other positions: targets to redistribute",0.2708
+receptions,log expected targets,0.5207
+receptions,log catch rate,0.3096
+receptions,log implied team points,0.1912
+receptions,win probability,-0.1145
+receptions,is TE,0.0288
+receptions,is RB,0.0555
+receptions,is RB x win probability,-0.0789
+receptions,log recent receptions,0.5107
+receptions,log opponent pass yards allowed,0.238
+receptions,"teammates out, same position: targets to redistribute",1.0196
+receptions,"teammates out, other positions: targets to redistribute",0.2553
+rushing_yards,log expected carries,0.3355
+rushing_yards,log yards per carry,0.0857
+rushing_yards,log implied team points,-0.1132
+rushing_yards,win probability,0.2608
+rushing_yards,log recent rushing yards,0.6166
+rushing_yards,log opponent rush yards allowed,0.3958
+rushing_yards,"teammates out, same position: carries to redistribute",0.6304
+rushing_yards,"teammates out, other positions: carries to redistribute",0.203
+passing_yards,log team pass attempts,0.2967
+passing_yards,log yards per attempt,0.101
+passing_yards,log implied team points,0.6405
+passing_yards,win probability,-0.231
+passing_yards,log recent passing yards,0.1196
+passing_yards,log opponent pass yards allowed,0.197
+passing_tds,log team pass attempts,0.3483
+passing_tds,log TD rate per attempt,0.1624
+passing_tds,log implied team points,1.5006
+passing_tds,win probability,-0.2075
+passing_tds,log opponent pass yards allowed,-0.0199
+skill_tds,log expected targets,0.4827
+skill_tds,log expected carries,0.1544
+skill_tds,log TDs per touch,-0.1313
+skill_tds,log implied team points,1.0421
+skill_tds,is TE,0.1128
+skill_tds,is RB,-0.0226
+skill_tds,log recent TDs,0.3843
