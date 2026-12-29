@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T21:54+00:00",
+ "updated_utc": "2026-12-29T23:22+00:00",
  "paper": {
   "ledgers": [
    {
@@ -94,8 +94,8 @@
    },
    {
     "ledger": "KXITFMATCH",
-    "orders": 4083,
-    "open": 10,
+    "orders": 4107,
+    "open": 34,
     "fill_rate": 0.6928553891480481,
     "fills": 2822,
     "contracts": 24322,
@@ -113,8 +113,8 @@
    },
    {
     "ledger": "KXITFMATCH+no30",
-    "orders": 3285,
-    "open": 14,
+    "orders": 3304,
+    "open": 33,
     "fill_rate": 0.7147661265667992,
     "fills": 2338,
     "contracts": 13622,
@@ -208,9 +208,9 @@
    },
    {
     "ledger": "KXNBA3D",
-    "orders": 960,
-    "open": 10,
-    "fill_rate": 0.3936842105263158,
+    "orders": 986,
+    "open": 31,
+    "fill_rate": 0.39162303664921466,
     "fills": 374,
     "contracts": 1974,
     "profit": 71.36,
@@ -227,9 +227,9 @@
    },
    {
     "ledger": "KXNCAAMB1HSPREAD",
-    "orders": 1742,
-    "open": 34,
-    "fill_rate": 0.19086651053864168,
+    "orders": 1811,
+    "open": 70,
+    "fill_rate": 0.18724870763928778,
     "fills": 326,
     "contracts": 2304,
     "profit": -118.22,
@@ -3842,7 +3842,7 @@
   "account_total_loss_stop": 100.0,
   "daily_loss_stop": 20.0,
   "total_loss_stop": 100.0,
-  "odds_snapshot_utc": "2026-12-29T21:47+00:00",
+  "odds_snapshot_utc": "2026-12-29T23:17+00:00",
   "trade_prints_through": "2026-12-28",
   "spread": {
    "rules": "spread-maker-v9-early-quotes",
