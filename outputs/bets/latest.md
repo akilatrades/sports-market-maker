@@ -69,13 +69,28 @@
 | Tue 8:00 PM | Tyler Herro | YES 4+ rebounds | 49¢ | 64% | 14¢ | 1 | $0.51 | paper |
 | Tue 8:00 PM | Zaccharie Risacher | NO 10+ points | 38¢ | 50% | 11¢ | 1 | $0.40 | paper |
 | Tue 10:00 PM | Anfernee Simons | NO 10+ points | 40¢ | 51% | 9¢ | 1 | $0.42 | paper |
+| Tue 10:00 PM | Anfernee Simons | NO 2+ threes | 34¢ | 41% | 6¢ | 1 | $0.36 | paper |
+| Tue 10:00 PM | Damian Lillard | YES 4+ assists | 47¢ | 54% | 6¢ | 1 | $0.49 | paper |
+| Tue 10:00 PM | Danny Wolf | NO 5+ points | 25¢ | 32% | 5¢ | 2 | $0.53 | paper |
+| Tue 10:00 PM | Darius Acuff Jr. | YES 4+ threes | 29¢ | 36% | 5¢ | 2 | $0.61 | paper |
 | Tue 10:00 PM | De'Andre Hunter | YES 3+ threes | 27¢ | 35% | 7¢ | 2 | $0.57 | paper |
+| Tue 10:00 PM | De'Andre Hunter | YES 15+ points | 39¢ | 47% | 6¢ | 1 | $0.41 | paper |
+| Tue 10:00 PM | De'Andre Hunter | YES 6+ rebounds | 31¢ | 38% | 6¢ | 1 | $0.33 | paper |
 | Tue 10:00 PM | Deni Avdija | NO 20+ points | 36¢ | 48% | 10¢ | 1 | $0.38 | paper |
+| Tue 10:00 PM | Deni Avdija | YES 8+ assists | 21¢ | 29% | 7¢ | 2 | $0.45 | paper |
 | Tue 10:00 PM | Ja Morant | YES 20+ points | 36¢ | 48% | 10¢ | 1 | $0.38 | paper |
 | Tue 10:00 PM | Julius Randle | NO 4+ assists | 47¢ | 57% | 9¢ | 1 | $0.49 | paper |
+| Tue 10:00 PM | Julius Randle | NO 6+ rebounds | 35¢ | 42% | 5¢ | 1 | $0.37 | paper |
+| Tue 10:00 PM | Malik Monk | NO 10+ points | 53¢ | 64% | 10¢ | 1 | $0.55 | paper |
 | Tue 10:00 PM | Maxime Raynaud | YES 10+ points | 29¢ | 49% | 19¢ | 2 | $0.61 | paper |
 | Tue 10:00 PM | Maxime Raynaud | YES 2+ assists | 46¢ | 55% | 8¢ | 1 | $0.48 | paper |
+| Tue 10:00 PM | Precious Achiuwa | YES 2+ assists | 40¢ | 48% | 7¢ | 1 | $0.42 | paper |
 | Tue 10:00 PM | Toumani Camara | YES 15+ points | 38¢ | 48% | 9¢ | 1 | $0.40 | paper |
+| Tue 10:00 PM | Tyrese Maxey | NO 3+ threes | 49¢ | 61% | 10¢ | 1 | $0.51 | paper |
 | Tue 10:30 PM | Alperen Sengun | NO 1+ threes | 50¢ | 77% | 25¢ | 1 | $0.52 | paper |
 | Tue 10:30 PM | Alperen Sengun | YES 25+ points | 35¢ | 45% | 8¢ | 1 | $0.37 | paper |
+| Tue 10:30 PM | Austin Reaves | NO 3+ threes | 57¢ | 65% | 6¢ | 1 | $0.59 | paper |
+| Tue 10:30 PM | Jabari Smith Jr. | NO 2+ threes | 44¢ | 53% | 8¢ | 1 | $0.46 | paper |
+| Tue 10:30 PM | Jake LaRavia | NO 5+ points | 31¢ | 40% | 7¢ | 1 | $0.33 | paper |
 | Tue 10:30 PM | Kevin Durant | NO 2+ threes | 49¢ | 58% | 8¢ | 1 | $0.51 | paper |
+| Tue 10:30 PM | Marcus Smart | NO 5+ points | 32¢ | 39% | 5¢ | 1 | $0.34 | paper |
