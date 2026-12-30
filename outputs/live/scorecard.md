@@ -1,11 +1,11 @@
 # Live trader
 
-Updated 2026-12-29 21:45 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
+Updated 2026-12-30 02:17 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
 
 | Status | Orders | Dollars |
 |---|---:|---:|
-| cancelled | 2478 | $5,500.97 |
-| dry | 205 | $446.05 |
+| cancelled | 2480 | $5,505.56 |
+| dry | 203 | $441.46 |
 | rejected | 15081 | $32,106.26 |
 
 Rejections:
