@@ -1,91 +1,35 @@
-# Bet card, 2026-12-30
+# Bet card, 2026-12-31
 
-**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $52.52.
+**Unproven rule.** In 2025-26 it broke even in the regular season and made its money in the playoffs, a finding made after the fact (see RESEARCH_LOG.md). Regular-season positions are paper only. Paper bankroll: $49.64.
 
 | Tip-off (ET) | Player | Bet | Price | Model | Edge | Contracts | Risk | Mode |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| Wed 7:00 PM | Ausar Thompson | YES 10+ rebounds | 33¢ | 45% | 10¢ | 1 | $0.35 | paper |
-| Wed 7:00 PM | Ausar Thompson | YES 6+ assists | 51¢ | 58% | 6¢ | 1 | $0.53 | paper |
-| Wed 7:00 PM | Derik Queen | NO 2+ assists | 35¢ | 44% | 8¢ | 1 | $0.37 | paper |
-| Wed 7:00 PM | Duncan Robinson | NO 2+ threes | 19¢ | 29% | 9¢ | 2 | $0.41 | paper |
-| Wed 7:00 PM | Isaiah Joe | NO 2+ threes | 19¢ | 29% | 9¢ | 2 | $0.41 | paper |
-| Wed 7:00 PM | Jalen Green | NO 15+ points | 43¢ | 54% | 9¢ | 1 | $0.45 | paper |
-| Wed 7:00 PM | Kevin Huerter | YES 15+ points | 25¢ | 34% | 8¢ | 2 | $0.53 | paper |
-| Wed 7:00 PM | Paul Reed | NO 2+ assists | 36¢ | 44% | 7¢ | 1 | $0.38 | paper |
-| Wed 7:30 PM | AJ Dybantsa | YES 8+ rebounds | 36¢ | 60% | 22¢ | 1 | $0.38 | paper |
-| Wed 7:30 PM | AJ Dybantsa | YES 25+ points | 27¢ | 43% | 15¢ | 1 | $0.29 | paper |
-| Wed 7:30 PM | AJ Dybantsa | YES 4+ assists | 46¢ | 54% | 6¢ | 1 | $0.48 | paper |
-| Wed 7:30 PM | AJ Dybantsa | NO 1+ threes | 30¢ | 37% | 5¢ | 1 | $0.32 | paper |
-| Wed 7:30 PM | Allen Graves | NO 5+ points | 27¢ | 41% | 12¢ | 1 | $0.29 | paper |
-| Wed 7:30 PM | Bilal Coulibaly | NO 4+ rebounds | 43¢ | 53% | 9¢ | 1 | $0.45 | paper |
-| Wed 7:30 PM | Bub Carrington | NO 2+ rebounds | 25¢ | 45% | 19¢ | 2 | $0.53 | paper |
-| Wed 7:30 PM | Bub Carrington | NO 2+ threes | 45¢ | 55% | 8¢ | 1 | $0.47 | paper |
-| Wed 7:30 PM | Collin Murray-Boyles | NO 15+ points | 45¢ | 62% | 15¢ | 1 | $0.47 | paper |
-| Wed 7:30 PM | Collin Murray-Boyles | NO 6+ rebounds | 29¢ | 38% | 7¢ | 1 | $0.31 | paper |
-| Wed 7:30 PM | Deandre Ayton | NO 5+ points | 26¢ | 52% | 25¢ | 2 | $0.55 | paper |
-| Wed 7:30 PM | Deandre Ayton | NO 6+ rebounds | 39¢ | 55% | 15¢ | 1 | $0.41 | paper |
-| Wed 7:30 PM | Ja'Kobe Walter | NO 4+ rebounds | 51¢ | 67% | 14¢ | 1 | $0.53 | paper |
-| Wed 7:30 PM | Ja'Kobe Walter | NO 10+ points | 42¢ | 54% | 10¢ | 1 | $0.44 | paper |
-| Wed 7:30 PM | Jamal Shead | NO 5+ points | 23¢ | 32% | 7¢ | 2 | $0.49 | paper |
-| Wed 7:30 PM | RJ Barrett | NO 20+ points | 34¢ | 45% | 9¢ | 1 | $0.36 | paper |
-| Wed 7:30 PM | Trae Young | YES 4+ rebounds | 35¢ | 49% | 13¢ | 1 | $0.37 | paper |
-| Wed 7:30 PM | Trae Young | YES 10+ assists | 39¢ | 47% | 7¢ | 1 | $0.41 | paper |
-| Wed 7:30 PM | Trae Young | YES 20+ points | 50¢ | 57% | 6¢ | 1 | $0.52 | paper |
-| Wed 7:30 PM | Tre Johnson | NO 10+ points | 35¢ | 50% | 13¢ | 1 | $0.37 | paper |
-| Wed 7:30 PM | Tre Johnson | NO 2+ threes | 42¢ | 53% | 9¢ | 1 | $0.44 | paper |
-| Wed 7:30 PM | Tre Johnson | NO 2+ rebounds | 35¢ | 45% | 8¢ | 1 | $0.37 | paper |
-| Wed 8:00 PM | Baylor Scheierman | YES 4+ rebounds | 52¢ | 64% | 10¢ | 1 | $0.54 | paper |
-| Wed 8:00 PM | Baylor Scheierman | YES 2+ assists | 48¢ | 56% | 6¢ | 1 | $0.50 | paper |
-| Wed 8:00 PM | Caleb Wilson | YES 2+ threes | 44¢ | 53% | 7¢ | 1 | $0.46 | paper |
-| Wed 8:00 PM | Jordan Walsh | NO 2+ rebounds | 18¢ | 27% | 8¢ | 2 | $0.39 | paper |
-| Wed 8:00 PM | Jordan Walsh | YES 2+ threes | 27¢ | 35% | 7¢ | 1 | $0.29 | paper |
-| Wed 8:00 PM | Jordan Walsh | YES 10+ points | 22¢ | 30% | 7¢ | 2 | $0.47 | paper |
-| Wed 8:00 PM | Josh Giddey | YES 12+ assists | 11¢ | 21% | 10¢ | 4 | $0.47 | paper |
-| Wed 8:00 PM | Norman Powell | NO 2+ assists | 41¢ | 52% | 9¢ | 1 | $0.43 | paper |
-| Wed 8:00 PM | Norman Powell | NO 2+ rebounds | 31¢ | 40% | 7¢ | 1 | $0.33 | paper |
-| Wed 8:00 PM | Tre Jones | YES 15+ points | 25¢ | 34% | 7¢ | 2 | $0.53 | paper |
-| Wed 9:00 PM | Ace Bailey | YES 20+ points | 19¢ | 25% | 5¢ | 2 | $0.41 | paper |
-| Wed 9:00 PM | Brice Sensabaugh | NO 2+ assists | 50¢ | 62% | 10¢ | 1 | $0.52 | paper |
-| Wed 9:00 PM | Brice Sensabaugh | YES 10+ points | 38¢ | 45% | 5¢ | 1 | $0.40 | paper |
-| Wed 9:00 PM | Cam Thomas | NO 2+ rebounds | 38¢ | 45% | 5¢ | 1 | $0.40 | paper |
-| Wed 9:00 PM | Collin Gillespie | NO 2+ threes | 32¢ | 41% | 8¢ | 1 | $0.34 | paper |
-| Wed 9:00 PM | Collin Gillespie | NO 2+ assists | 15¢ | 23% | 7¢ | 3 | $0.48 | paper |
-| Wed 9:00 PM | Collin Gillespie | NO 10+ points | 45¢ | 53% | 6¢ | 1 | $0.47 | paper |
-| Wed 9:00 PM | Dean Wade | NO 1+ threes | 36¢ | 43% | 6¢ | 1 | $0.38 | paper |
-| Wed 9:00 PM | Dejounte Murray | NO 10+ points | 23¢ | 33% | 9¢ | 2 | $0.49 | paper |
-| Wed 9:00 PM | Devin Booker | NO 30+ points | 52¢ | 62% | 9¢ | 1 | $0.54 | paper |
-| Wed 9:00 PM | Dominick Barlow | YES 15+ points | 14¢ | 22% | 7¢ | 3 | $0.45 | paper |
-| Wed 9:00 PM | Jaylen Brown | NO 4+ assists | 47¢ | 57% | 9¢ | 1 | $0.49 | paper |
-| Wed 9:00 PM | Jaylen Brown | NO 20+ points | 32¢ | 42% | 9¢ | 1 | $0.34 | paper |
-| Wed 9:00 PM | Jordan Goodwin | NO 5+ points | 23¢ | 32% | 8¢ | 2 | $0.49 | paper |
-| Wed 9:00 PM | Jordan Goodwin | NO 4+ rebounds | 36¢ | 45% | 7¢ | 1 | $0.38 | paper |
-| Wed 9:00 PM | Jose Alvarado | NO 2+ assists | 34¢ | 45% | 9¢ | 1 | $0.36 | paper |
-| Wed 9:00 PM | Josh Hart | YES 3+ threes | 20¢ | 30% | 9¢ | 2 | $0.43 | paper |
-| Wed 9:00 PM | Karl-Anthony Towns | NO 2+ threes | 51¢ | 58% | 6¢ | 1 | $0.53 | paper |
-| Wed 9:00 PM | Karl-Anthony Towns | YES 30+ points | 12¢ | 18% | 6¢ | 4 | $0.51 | paper |
-| Wed 9:00 PM | Kentavious Caldwell-Pope | NO 5+ points | 42¢ | 51% | 7¢ | 1 | $0.44 | paper |
-| Wed 9:00 PM | Landry Shamet | YES 10+ points | 49¢ | 58% | 7¢ | 1 | $0.51 | paper |
-| Wed 9:00 PM | Mikal Bridges | YES 4+ assists | 42¢ | 53% | 9¢ | 1 | $0.44 | paper |
-| Wed 9:00 PM | Mikal Bridges | YES 4+ rebounds | 48¢ | 57% | 7¢ | 1 | $0.50 | paper |
-| Wed 9:00 PM | Oso Ighodaro | NO 5+ points | 44¢ | 53% | 7¢ | 1 | $0.46 | paper |
-| Wed 9:00 PM | Ryan Dunn | NO 1+ threes | 47¢ | 65% | 16¢ | 1 | $0.49 | paper |
-| Wed 9:00 PM | Tyrese Maxey | NO 25+ points | 37¢ | 51% | 12¢ | 1 | $0.39 | paper |
-| Wed 9:00 PM | Tyrese Maxey | NO 3+ threes | 52¢ | 61% | 7¢ | 1 | $0.54 | paper |
-| Wed 10:00 PM | Al Horford | NO 2+ assists | 30¢ | 54% | 23¢ | 1 | $0.32 | paper |
-| Wed 10:00 PM | Al Horford | NO 4+ rebounds | 38¢ | 52% | 12¢ | 1 | $0.40 | paper |
-| Wed 10:00 PM | Al Horford | NO 5+ points | 41¢ | 52% | 10¢ | 1 | $0.43 | paper |
-| Wed 10:00 PM | Amen Thompson | NO 8+ rebounds | 50¢ | 61% | 9¢ | 1 | $0.52 | paper |
-| Wed 10:00 PM | Brandin Podziemski | YES 20+ points | 34¢ | 54% | 18¢ | 1 | $0.36 | paper |
-| Wed 10:00 PM | Brandin Podziemski | YES 5+ threes | 15¢ | 22% | 6¢ | 3 | $0.48 | paper |
-| Wed 10:00 PM | Brandon Williams | YES 25+ points | 9¢ | 16% | 6¢ | 5 | $0.48 | paper |
-| Wed 10:00 PM | Charles Bassey | NO 8+ rebounds | 36¢ | 54% | 16¢ | 1 | $0.38 | paper |
-| Wed 10:00 PM | Charles Bassey | NO 2+ assists | 44¢ | 54% | 9¢ | 1 | $0.46 | paper |
-| Wed 10:00 PM | Gui Santos | YES 6+ assists | 12¢ | 19% | 6¢ | 4 | $0.51 | paper |
-| Wed 10:00 PM | Marcus Smart | NO 10+ points | 47¢ | 67% | 18¢ | 1 | $0.49 | paper |
-| Wed 10:00 PM | Marcus Smart | NO 4+ assists | 43¢ | 61% | 16¢ | 1 | $0.45 | paper |
-| Wed 10:00 PM | Marcus Smart | NO 2+ rebounds | 27¢ | 39% | 11¢ | 1 | $0.29 | paper |
-| Wed 10:00 PM | Marcus Smart | NO 2+ threes | 46¢ | 53% | 5¢ | 1 | $0.48 | paper |
-| Wed 10:00 PM | Reed Sheppard | NO 2+ rebounds | 27¢ | 59% | 30¢ | 1 | $0.29 | paper |
-| Wed 10:00 PM | Reed Sheppard | YES 5+ threes | 11¢ | 18% | 7¢ | 4 | $0.47 | paper |
-| Wed 10:00 PM | Reed Sheppard | NO 10+ points | 32¢ | 49% | 15¢ | 1 | $0.34 | paper |
-| Wed 10:00 PM | Yaxel Lendeborg | YES 20+ points | 44¢ | 51% | 5¢ | 1 | $0.46 | paper |
+| Thu 6:00 PM | Darius Acuff Jr. | NO 6+ assists | 28¢ | 38% | 8¢ | 1 | $0.30 | paper |
+| Thu 6:00 PM | Darius Acuff Jr. | YES 4+ threes | 29¢ | 36% | 5¢ | 1 | $0.31 | paper |
+| Thu 6:00 PM | Day'Ron Sharpe | YES 6+ assists | 21¢ | 28% | 6¢ | 2 | $0.45 | paper |
+| Thu 6:00 PM | Julius Randle | NO 4+ assists | 37¢ | 46% | 7¢ | 1 | $0.39 | paper |
+| Thu 6:00 PM | Mikel Brown Jr. | NO 4+ assists | 38¢ | 49% | 9¢ | 1 | $0.40 | paper |
+| Thu 6:00 PM | Mikel Brown Jr. | NO 15+ points | 33¢ | 44% | 9¢ | 1 | $0.35 | paper |
+| Thu 6:00 PM | Mikel Brown Jr. | NO 3+ threes | 44¢ | 52% | 7¢ | 1 | $0.46 | paper |
+| Thu 6:00 PM | Precious Achiuwa | NO 6+ rebounds | 37¢ | 51% | 12¢ | 1 | $0.39 | paper |
+| Thu 6:00 PM | Trey Murphy III | NO 2+ assists | 31¢ | 39% | 6¢ | 1 | $0.33 | paper |
+| Thu 6:00 PM | Zach LaVine | NO 2+ threes | 31¢ | 41% | 9¢ | 1 | $0.33 | paper |
+| Thu 8:00 PM | Andrew Wiggins | NO 2+ rebounds | 40¢ | 59% | 17¢ | 1 | $0.42 | paper |
+| Thu 8:00 PM | Andrew Wiggins | NO 5+ points | 41¢ | 54% | 12¢ | 1 | $0.43 | paper |
+| Thu 8:00 PM | Andrew Wiggins | NO 1+ threes | 39¢ | 48% | 7¢ | 1 | $0.41 | paper |
+| Thu 8:00 PM | Bennett Stirtz | YES 4+ rebounds | 21¢ | 28% | 6¢ | 2 | $0.45 | paper |
+| Thu 8:00 PM | Collin Sexton | NO 2+ rebounds | 47¢ | 59% | 10¢ | 1 | $0.49 | paper |
+| Thu 8:00 PM | Giannis Antetokounmpo | NO 20+ points | 20¢ | 29% | 8¢ | 2 | $0.43 | paper |
+| Thu 8:00 PM | Jalen Green | NO 15+ points | 37¢ | 50% | 11¢ | 1 | $0.39 | paper |
+| Thu 8:00 PM | Jalen Green | NO 2+ threes | 43¢ | 53% | 9¢ | 1 | $0.45 | paper |
+| Thu 8:00 PM | Jeremiah Fears | NO 15+ points | 34¢ | 52% | 16¢ | 1 | $0.36 | paper |
+| Thu 8:00 PM | Pelle Larsson | NO 2+ assists | 32¢ | 39% | 5¢ | 1 | $0.34 | paper |
+| Thu 8:00 PM | Quentin Grimes | YES 15+ points | 28¢ | 46% | 17¢ | 1 | $0.30 | paper |
+| Thu 8:00 PM | Quentin Grimes | YES 4+ rebounds | 32¢ | 44% | 11¢ | 1 | $0.34 | paper |
+| Thu 8:00 PM | Quentin Grimes | YES 3+ threes | 26¢ | 35% | 8¢ | 1 | $0.28 | paper |
+| Thu 8:00 PM | Ryan Conwell | NO 5+ points | 37¢ | 54% | 16¢ | 1 | $0.39 | paper |
+| Thu 8:00 PM | Sandro Mamukelashvili | NO 5+ points | 26¢ | 34% | 7¢ | 1 | $0.28 | paper |
+| Thu 8:00 PM | Shai Gilgeous-Alexander | YES 3+ threes | 31¢ | 39% | 7¢ | 1 | $0.33 | paper |
+| Thu 9:00 PM | Devin Booker | YES 4+ threes | 26¢ | 36% | 8¢ | 1 | $0.28 | paper |
+| Thu 9:00 PM | Karl-Anthony Towns | YES 6+ assists | 20¢ | 28% | 7¢ | 2 | $0.43 | paper |
+| Thu 9:00 PM | Khaman Maluach | NO 5+ points | 29¢ | 39% | 8¢ | 1 | $0.31 | paper |
