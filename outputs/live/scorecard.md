@@ -1,12 +1,12 @@
 # Live trader
 
-Updated 2026-12-31 04:59 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
+Updated 2026-12-31 21:12 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
 
 | Status | Orders | Dollars |
 |---|---:|---:|
-| cancelled | 2528 | $5,614.00 |
-| dry | 188 | $407.96 |
-| rejected | 15172 | $32,265.85 |
+| cancelled | 2541 | $5,641.17 |
+| dry | 193 | $421.69 |
+| rejected | 15433 | $32,827.45 |
 
 Rejections:
 
@@ -49,6 +49,7 @@ Rejections:
 - 6 orders already in game 401909452: 109
 - 6 orders already in game 401909840: 106
 - 6 orders already in game 401910021: 106
+- 6 orders already in game 401910232: 106
 - 6 orders already in game 401909947: 105
 - 6 orders already in game 401910170: 105
 - 6 orders already in game 401909949: 104
@@ -67,6 +68,7 @@ Rejections:
 - 6 orders already in game 401909936: 93
 - 6 orders already in game 401909850: 92
 - 6 orders already in game 401909961: 92
+- 6 orders already in game 401910233: 92
 - 6 orders already in game 401909979: 91
 - 6 orders already in game 401909847: 90
 - 6 orders already in game 401909837: 89
@@ -105,6 +107,7 @@ Rejections:
 - 6 orders already in game 401910048: 65
 - 6 orders already in game 401910025: 64
 - 6 orders already in game 401909963: 63
+- 6 orders already in game 401910234: 63
 - 6 orders already in game 401937102: 62
 - 6 orders already in game 401909984: 61
 - 6 orders already in game 401910027: 60
