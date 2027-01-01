@@ -1,14 +1,14 @@
 {
   "KXITFMATCH": {
-    "orders": 4181,
+    "orders": 4195,
     "vetoed": 0,
-    "open": 19,
-    "fill_rate": 0.6883709754925517,
-    "fills_settled": 2865,
-    "bankroll": 183.62,
-    "cents_per_contract": -0.64,
-    "t": -1.73,
-    "profit_dollars": -316.38
+    "open": 25,
+    "fill_rate": 0.6884892086330935,
+    "fills_settled": 2871,
+    "bankroll": 182.01,
+    "cents_per_contract": -0.63,
+    "t": -1.69,
+    "profit_dollars": -317.99
   },
   "KXNASCARRACE": {
     "orders": 295,
@@ -54,13 +54,13 @@
   "KXNFLRECYDS": {
     "orders": 2395,
     "vetoed": 0,
-    "open": 40,
-    "fill_rate": 0.5528662420382165,
-    "fills_settled": 1302,
-    "bankroll": 77.95,
-    "cents_per_contract": -6.13,
-    "t": -3.0,
-    "profit_dollars": -422.05
+    "open": 2,
+    "fill_rate": 0.5532804011700794,
+    "fills_settled": 1324,
+    "bankroll": 70.78,
+    "cents_per_contract": -6.57,
+    "t": -3.18,
+    "profit_dollars": -429.22
   },
   "KXCLUBFBTTS": {
     "orders": 0,
@@ -111,24 +111,24 @@
   "KXNCAAMB1HSPREAD": {
     "orders": 1836,
     "vetoed": 0,
-    "open": 13,
-    "fill_rate": 0.18431157432803072,
-    "fills_settled": 336,
-    "bankroll": 358.3,
-    "cents_per_contract": -4.19,
-    "t": -1.33,
-    "profit_dollars": -141.7
+    "open": 0,
+    "fill_rate": 0.18518518518518517,
+    "fills_settled": 340,
+    "bankroll": 347.53,
+    "cents_per_contract": -4.77,
+    "t": -1.51,
+    "profit_dollars": -152.47
   },
   "KXNBA3D": {
     "orders": 1012,
     "vetoed": 0,
-    "open": 18,
-    "fill_rate": 0.3822937625754527,
-    "fills_settled": 380,
-    "bankroll": 562.03,
-    "cents_per_contract": 2.26,
-    "t": 1.73,
-    "profit_dollars": 62.03
+    "open": 4,
+    "fill_rate": 0.38392857142857145,
+    "fills_settled": 387,
+    "bankroll": 565.31,
+    "cents_per_contract": 2.36,
+    "t": 1.84,
+    "profit_dollars": 65.31
   },
   "KXNASCARTOP10": {
     "orders": 367,
@@ -152,26 +152,26 @@
   "KXNFLRECYDS+model": {
     "orders": 2038,
     "vetoed": 6373,
-    "open": 42,
-    "fill_rate": 0.48296593186372744,
-    "fills_settled": 964,
-    "bankroll": 144.18,
-    "cents_per_contract": -5.54,
-    "t": -2.2,
-    "profit_dollars": -355.82,
-    "vetoed_would_have_made_cents": -6.63,
-    "vetoed_settled": 2862
+    "open": 2,
+    "fill_rate": 0.4857563850687623,
+    "fills_settled": 989,
+    "bankroll": 127.59,
+    "cents_per_contract": -6.27,
+    "t": -2.45,
+    "profit_dollars": -372.41,
+    "vetoed_would_have_made_cents": -6.73,
+    "vetoed_settled": 2895
   },
   "KXITFMATCH+no30": {
-    "orders": 3361,
+    "orders": 3371,
     "vetoed": 0,
-    "open": 20,
-    "fill_rate": 0.7108650104759054,
-    "fills_settled": 2375,
-    "bankroll": 308.46,
-    "cents_per_contract": -0.69,
-    "t": -1.15,
-    "profit_dollars": -191.54
+    "open": 25,
+    "fill_rate": 0.7112970711297071,
+    "fills_settled": 2380,
+    "bankroll": 308.93,
+    "cents_per_contract": -0.67,
+    "t": -1.1,
+    "profit_dollars": -191.07
   },
-  "updated_utc": "2026-12-31T21:17+00:00"
+  "updated_utc": "2027-01-01T06:18+00:00"
 }
