@@ -1,8 +1,8 @@
 {
   "what": "watch-only sightings, public quotes; not fills, not live P&L",
-  "observation_files": 262,
-  "sightings": 11155,
-  "unsettled_markets": 17,
+  "observation_files": 267,
+  "sightings": 11521,
+  "unsettled_markets": 23,
   "rules": {
     "dead_strict": {
       "markets": 21,
@@ -16,26 +16,26 @@
       "median_contracts_at_price": 100.0
     },
     "dead_loose_only": {
-      "markets": 1505,
-      "games": 149,
-      "nights": 28,
-      "lost": 37,
-      "cents_per_contract_after_fee": 0.245,
-      "game_clustered_t": 0.45,
-      "share_still_there_next_poll": 0.676,
+      "markets": 1527,
+      "games": 153,
+      "nights": 29,
+      "lost": 38,
+      "cents_per_contract_after_fee": 0.215,
+      "game_clustered_t": 0.4,
+      "share_still_there_next_poll": 0.675,
       "median_seconds_quote_stayed": 99.0,
       "median_contracts_at_price": 75.0
     },
     "reached": {
-      "markets": 49,
-      "games": 44,
-      "nights": 22,
+      "markets": 50,
+      "games": 45,
+      "nights": 23,
       "lost": 5,
-      "cents_per_contract_after_fee": -6.661,
+      "cents_per_contract_after_fee": -6.51,
       "game_clustered_t": -1.46,
-      "share_still_there_next_poll": 0.51,
+      "share_still_there_next_poll": 0.52,
       "median_seconds_quote_stayed": 32.0,
-      "median_contracts_at_price": 185.42
+      "median_contracts_at_price": 192.70999999999998
     }
   }
 }
