@@ -1,7 +1,7 @@
 {
   "model_side": {
-    "orders": 1971,
-    "resting_or_awaiting_result": 33,
+    "orders": 1972,
+    "resting_or_awaiting_result": 34,
     "fill_rate": 0.3333333333333333,
     "fills_settled": 646,
     "bankroll": 416.44,
@@ -21,13 +21,13 @@
   },
   "no_seller_late": {
     "orders": 1889,
-    "resting_or_awaiting_result": 37,
-    "fill_rate": 0.3396328293736501,
-    "fills_settled": 629,
-    "bankroll": 226.89,
-    "cents_per_contract": -5.64,
-    "t": -2.57,
-    "profit_dollars": -273.11
+    "resting_or_awaiting_result": 24,
+    "fill_rate": 0.3394101876675603,
+    "fills_settled": 633,
+    "bankroll": 219.63,
+    "cents_per_contract": -5.73,
+    "t": -2.62,
+    "profit_dollars": -280.37
   },
   "no_seller_edge_sized": {
     "orders": 1346,
@@ -79,5 +79,5 @@
     "t": -0.44,
     "profit_dollars": -120.42
   },
-  "updated_utc": "2027-01-01T21:46+00:00"
+  "updated_utc": "2027-01-01T23:58+00:00"
 }

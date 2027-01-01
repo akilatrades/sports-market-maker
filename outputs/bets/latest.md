@@ -46,6 +46,7 @@
 | Fri 9:30 PM | Brice Sensabaugh | NO 4+ rebounds | 45¢ | 53% | 6¢ | 1 | $0.47 | paper |
 | Fri 9:30 PM | Cam Thomas | NO 2+ assists | 28¢ | 45% | 15¢ | 1 | $0.30 | paper |
 | Fri 9:30 PM | Cam Thomas | NO 2+ rebounds | 38¢ | 49% | 10¢ | 1 | $0.40 | paper |
+| Fri 9:30 PM | Cam Thomas | NO 1+ threes | 27¢ | 34% | 6¢ | 1 | $0.29 | paper |
 | Fri 9:30 PM | Jaren Jackson Jr. | YES 15+ points | 34¢ | 44% | 8¢ | 1 | $0.36 | paper |
 | Fri 9:30 PM | Josh Okogie | NO 5+ points | 44¢ | 67% | 22¢ | 1 | $0.46 | paper |
 | Fri 9:30 PM | Josh Okogie | NO 1+ threes | 36¢ | 48% | 10¢ | 1 | $0.38 | paper |
