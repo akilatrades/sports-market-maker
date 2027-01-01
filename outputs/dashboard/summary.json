@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T21:47+00:00",
+ "updated_utc": "2027-01-01T23:27+00:00",
  "paper": {
   "ledgers": [
    {
@@ -94,8 +94,8 @@
    },
    {
     "ledger": "KXITFMATCH",
-    "orders": 4195,
-    "open": 11,
+    "orders": 4199,
+    "open": 15,
     "fill_rate": 0.6888145315487572,
     "fills": 2882,
     "contracts": 24594,
@@ -113,8 +113,8 @@
    },
    {
     "ledger": "KXITFMATCH+no30",
-    "orders": 3371,
-    "open": 15,
+    "orders": 3375,
+    "open": 19,
     "fill_rate": 0.7112634088200238,
     "fills": 2387,
     "contracts": 13840,
@@ -208,9 +208,9 @@
    },
    {
     "ledger": "KXNBA3D",
-    "orders": 1014,
-    "open": 6,
-    "fill_rate": 0.38392857142857145,
+    "orders": 1034,
+    "open": 25,
+    "fill_rate": 0.38354806739345887,
     "fills": 387,
     "contracts": 2045,
     "profit": 65.31,
@@ -3956,7 +3956,7 @@
   "account_total_loss_stop": 100.0,
   "daily_loss_stop": 20.0,
   "total_loss_stop": 100.0,
-  "odds_snapshot_utc": "2027-01-01T21:38+00:00",
+  "odds_snapshot_utc": "2027-01-01T23:25+00:00",
   "trade_prints_through": "2026-12-31",
   "spread": {
    "rules": "spread-maker-v9-early-quotes",
