@@ -1,6 +1,6 @@
 # Live trader
 
-Updated 2027-01-02 02:14 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
+Updated 2027-01-02 04:50 UTC. Risk limits: kalshi/risk.py. Rule: no_seller_bookline.
 
 | Status | Orders | Dollars |
 |---|---:|---:|
