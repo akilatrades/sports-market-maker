@@ -1,63 +1,63 @@
 {
- "updated_utc": "2027-01-02T03:51+00:00",
+ "updated_utc": "2027-01-02T06:03+00:00",
  "kind": "PAPER (no orders sent); 1 contract per order; fills from public trades",
  "series": {
   "KXNBAPTS": {
-   "open": 113,
-   "fitted_strikes": 12,
-   "ladders": 3,
-   "posted_outlier": 0,
-   "posted_control": 11
+   "open": 288,
+   "fitted_strikes": 163,
+   "ladders": 40,
+   "posted_outlier": 2,
+   "posted_control": 114
   },
   "KXNBAREB": {
-   "open": 132,
-   "fitted_strikes": 22,
-   "ladders": 5,
-   "posted_outlier": 0,
-   "posted_control": 9
+   "open": 324,
+   "fitted_strikes": 279,
+   "ladders": 65,
+   "posted_outlier": 2,
+   "posted_control": 139
   },
   "KXNBAAST": {
-   "open": 103,
-   "fitted_strikes": 8,
-   "ladders": 2,
-   "posted_outlier": 0,
-   "posted_control": 8
+   "open": 264,
+   "fitted_strikes": 147,
+   "ladders": 35,
+   "posted_outlier": 1,
+   "posted_control": 72
   },
   "KXNBA3PT": {
-   "open": 154,
-   "fitted_strikes": 30,
-   "ladders": 6,
-   "posted_outlier": 2,
-   "posted_control": 14
+   "open": 348,
+   "fitted_strikes": 344,
+   "ladders": 70,
+   "posted_outlier": 16,
+   "posted_control": 129
   }
  },
  "state": "collecting",
  "primary_queue_5": {
-  "fills": 100,
-  "games": 70,
-  "cents": -1.36,
-  "t": -0.29,
-  "cents_after_haircut": -3.36,
-  "t_after_haircut": -0.73
+  "fills": 101,
+  "games": 71,
+  "cents": -1.08,
+  "t": -0.24,
+  "cents_after_haircut": -3.08,
+  "t_after_haircut": -0.67
  },
  "outlier_first_in_line": {
-  "fills": 119,
-  "games": 83,
-  "cents": -1.92,
-  "t": -0.45,
-  "cents_after_haircut": -3.92,
-  "t_after_haircut": -0.92
+  "fills": 120,
+  "games": 84,
+  "cents": -1.68,
+  "t": -0.4,
+  "cents_after_haircut": -3.68,
+  "t_after_haircut": -0.87
  },
  "control_queue_5": {
-  "fills": 1341,
-  "games": 234,
-  "cents": -3.06,
-  "t": -2.46,
-  "cents_after_haircut": -5.06,
-  "t_after_haircut": -4.06
+  "fills": 1355,
+  "games": 236,
+  "cents": -2.74,
+  "t": -2.18,
+  "cents_after_haircut": -4.74,
+  "t_after_haircut": -3.78
  },
  "orders": {
-  "control": 28324,
-  "outlier": 2649
+  "control": 28778,
+  "outlier": 2670
  }
 }
