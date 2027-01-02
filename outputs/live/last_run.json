@@ -1,5 +1,5 @@
 {
-  "run_utc": "2027-01-01T21:35+00:00",
+  "run_utc": "2027-01-02T02:14+00:00",
   "mode": "dry",
   "env": "prod",
   "rule": "no_seller_bookline",
@@ -9,16 +9,10 @@
   "pilot_day_cap": null,
   "pilot_total_cap": null,
   "bankroll": 250.0,
-  "injury_cancels": 3,
-  "candidates": 364,
-  "placed": 30,
-  "rejected": 334,
-  "rejections": {
-    "6 orders already in game 401910239": 113,
-    "6 orders already in game 401910236": 108,
-    "6 orders already in game 401910238": 41,
-    "6 orders already in game 401910240": 40,
-    "6 orders already in game 401910237": 32
-  },
-  "open_exposure": 69.91
+  "injury_cancels": 19,
+  "candidates": 0,
+  "placed": 0,
+  "rejected": 0,
+  "rejections": {},
+  "open_exposure": 0.0
 }
